@@ -1,91 +1,49 @@
-# Studio Agenda - Reflective Practice & Github Repository Setup
+# COMP7110 Team Meeting Agenda (Meeting 2)
 
-## 1. Topics
-- Reflective practice using **Gibbs’ Reflective Cycle (GRC)**
-- Using **Github + Markdown** to track work beyond source code
+## 1. Meeting Purpose
+- Review results of the first round of interviews  
+- Analyse differences between open and closed questions  
+- Identify common themes and customer segments  
+- Formalise hypotheses as test cards and draft learning cards  
+- Plan tasks for Week 5 submission  
 
----
+## 2. Review of Interview Progress
+- Each member reports number of interviews completed  
+- Confirm audio files are stored in MS Teams  
+- Confirm transcripts are pushed to GitHub with MS Teams links  
 
-## 2. Activities and Exercises
+## 3. Analysis of First Round Results
+- Discuss the analysis report: open vs closed questions  
+  - Length: closed short, open detailed  
+  - Context: closed lacks background, open provides reasoning  
+  - Comfort: closed easier, open requires follow-up  
+  - Perspective: closed confirms behaviour, open shows preferences  
+  - Clarity: closed clear but limited, open reveals decision-making  
+- Conclusion: future interviews should emphasise open questions with follow-ups  
 
-### 2.1 Gibbs’ Reflective Cycle (GRC)
+## 4. Data Analysis
+- Each member reviews their own transcripts and one other member’s  
+- Identify recurring themes and pain points  
+- Compare findings as a group  
+- Consolidate into 8–15 themes with clear descriptions  
 
-** 5 minutes - Class**  
-- Overview of Gibbs’ Reflective Cycle (1988):  
-  1. Description of the experience  
-  2. Feelings and thoughts  
-  3. Evaluation (good and bad)  
-  4. Analysis to make sense of the situation  
-  5. Conclusion (what was learned, what could be improved)  
-  6. Action plan for future situations  
+## 5. Hypotheses and Documentation
+- Convert themes and problems into test cards  
+- Draft learning cards from interview insights  
+- Assign writing responsibilities for cards  
 
----
+## 6. Brainstorming Solutions
+- Generate initial solution ideas  
+- Record possible directions for further development  
 
-** 10 minutes - Individual**  
-- Read the article on GRC  
-- Take notes on the framework and prepare to apply it  
-- Resource: [Edinburgh University - Gibbs’ Reflective Cycle](https://www.ed.ac.uk/reflection/reflectors-toolkit/reflecting-on-experience/gibbs-reflective-cycle)
+## 7. Preparation for Submission
+- Review Week 5 requirements:  
+  - Customer segments and problems  
+  - Test cards and learning cards  
+  - Initial solution directions  
+  - Repository updated and ready  
+- Assign tasks and set internal deadlines before Thursday 16:00  
 
----
-
-** 5 minutes - Group**  
-- Discuss understanding of GRC  
-- Compare notes, generalise common points  
-- Reach consensus on what is essential and what is superfluous
-
----
-
-** 30 minutes - Group, Individual and Pair**  
-- Each member selects 6 “helpful questions” (one per GRC stage) on a post-it note  
-- Odd numbers: move to another table and pair with even numbers  
-- Ask your partner your 6 questions (not their own list)  
-- Answer questions based on experiences in COMP1100  
-- Swap roles, repeat with new partners (3 rounds)  
-- Post your questions on the whiteboard for everyone to review
-
----
-
-### 2.2 Github and Markdown
-
-** 10 minutes - Repository Setup**  
-- Create folder structure:  
-  - `Interviews/`  
-  - `Iteration_1/`  
-  - `Documents/` (business_model_canvas.md, test_cards.md, learning_cards.md)  
-  - `Prototypes/`  
-  - `Meetings/`  
-  - `Code/`  
-- Add empty `.md` files, commit and push  
-- Rename interview transcripts with meaningful names including date/time
-
----
-
-** 25 minutes - Documentation**  
-- Convert existing work into Markdown:  
-  - Business model canvas  
-  - Value proposition canvas  
-  - Test cards  
-  - Learning cards  
-  - Interview transcripts  
-- Example format:  
-
-```markdown
-## Business Model Canvas
-**Customer Segments**  
-- Segment 1  
-- Segment 2  
-
-**Value Propositions**  
-- Value Prop 1  
-- Value Prop 2  
-
-## Test Cards
-### Hypothesis 1: Example
-**HYPOTHESIS**  
-We believe that...  
-**TEST**  
-To verify we will...  
-**METRIC**  
-We measure...  
-**CRITERIA**  
-We are right if...  
+## 8. Next Steps
+- Confirm next meeting time before submission  
+- Review individual responsibilities and deadlines  
