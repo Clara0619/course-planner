@@ -4,7 +4,7 @@
 **Speaker 1**: Hi, my name is KeCai. I’m a student at UQ, and I’m doing an interview for my COMP7110 course. I’d like to record this conversation so I can review it later. You can choose not to answer any question, stop at any time, or ask me to delete the recording. Is that okay?  
 **Speaker 2**: Yes, sure.  
 
-**Speaker 1**: Do you primarily rely on official UQ information (such as course descriptions and course profiles) when deciding whether to enrol in a course?  
+**Speaker 1**: Do you primarily rely on official UQ information such as course descriptions and course profiles when deciding whether to enrol in a course?  
 **Speaker 2**: Yes, mostly. I check the course profile first because it lists assessments and workload clearly.  
 
 **Speaker 1**: If an app could recommend suitable courses based on your interests, career goals, and past enrolment history, would you be willing to consider those recommendations?  
@@ -102,3 +102,4 @@
 
 **Speaker 1**: Does your major match your career path?  
 **Speaker 2**: Not exactly. I’m in information systems, but I’d love to do something more in digital health. Still figuring it out.  
+
