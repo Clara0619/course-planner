@@ -1,18 +1,5 @@
 # Interview Transcripts: Close vs Open Questions
 
-## Close Interview 
-
-**Interviewer**: Hi, thanks for chatting with me. What year are you in and what program are you studying?  
-**Student**: I’m a third-year Bachelor of Engineering student, majoring in Civil Engineering.  
-
-**Interviewer**: When was the last time you had to select courses?  
-**Student**: Just before this semester started, in February.  
-
-**Interviewer**: What are the ways you usually gather information to help you decide which courses to take?  
-**Student**: I use a mix of sources — the course profile for official details, my friends in the year above for advice, and sometimes Facebook groups where people review courses.  
-
-**Interviewer**: Could you give me an example of the last time you collected information before choosing a course?  
-**Student**: Yeah, I was choosing between a transport elective and a water engineering elective. My friend told me the water engineering lecturer is really supportive, so I went with that.  
 
 ---
 
