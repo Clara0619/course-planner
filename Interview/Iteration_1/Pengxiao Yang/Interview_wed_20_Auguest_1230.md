@@ -1,3 +1,4 @@
+https://uq.sharepoint.com/:u:/t/Section_7560_62502/EfF4IiELFbFGgBHmLd4E4_MBI0whYGYmrBmHVKbfQWJ-WA
 1.Do you primarily rely on official UQ information (such as course descriptions and course profiles) when deciding whether to enrol in a course?
     Yes, I use the official course descriptions. They are my main source of truth.
 2.If an app could recommend suitable courses based on your interests, career goals, and past enrolment history, would you be willing to consider those recommendations?
