@@ -1,4 +1,7 @@
+<<<<<<<< HEAD:Interview/Iteration_1/Pengxiao Yang/Interview_thu_14_Auguest_0940.md
 Open： 
+========
+>>>>>>>> e705d1bc0cb8497c14eb1ad99a3a09ba46248b71:Interview/Iteration_1/Pengxiao Yang/Interview_Sun_17_Augusta _1250.md
 Speaker 1: What are the ways you usually gather information to help you decide which courses to take? 
 Speaker 2： I usually start by reading the course outline and checking reviews online. Asking friends or seniors who’ve taken the course is super helpful too. Sometimes I even look up past exam papers if they’re available.  
   
