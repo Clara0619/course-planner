@@ -20,7 +20,7 @@ Do I have your consent to proceed?
 
 Before we begin, could you please tell me your program of study and which semester you are currently in?  
 
-**Interviewee:** I’m in the Master of Computer Science program.  
+**Interviewee:** I’m in the Bachelor of Computer Science program.  
 
 ---
 
