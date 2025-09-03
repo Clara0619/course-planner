@@ -33,7 +33,9 @@
 - On top of the official sequence, add pre-/co-req validation, clash detection, workload estimation to auto-generate adjustable paths.  
 - Supports acceleration, cross-track electives, internship-aligned reordering, offering options with trade-off notes.  
 - Students make plans fitting goals and constraints without breaking faculty rules, reducing graduation risk and email back-and-forth.  
-- (Linked hypotheses: HYP-2, HYP-3)  
+- (Linked hypotheses: [HYP-2](./test_card.md#hyp-2-students-willingness-to-use-a-course-recommendation-app), 
+[HYP-3](./test_card.md#hyp-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))
+  
 
 **VP-3 Real Workload & Assessment-Style Labels**  
 - Standardized labels: assignment/exam/project ratios, heavy group work, practice vs theory leaning, common toolchains.  
