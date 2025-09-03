@@ -1,3 +1,4 @@
+https://uq.sharepoint.com/:u:/t/Section_7560_62502/EZ_8Wm80SHRCtWY6GuKq_xgB0yZedCNKLUyyO2hgnYpc3A
 **Speaker 1:** Do you usually check the course profile or talk to senior students before you choose a course?  
 **Speaker 2:** Yes, I usually check the course profile first. Sometimes I also ask senior students if I want more details.
 
