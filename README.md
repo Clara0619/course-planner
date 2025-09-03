@@ -23,7 +23,7 @@
 
 ## Jiayi Zhang
 - **Week 3**
-  - **[ZhangJiayi_2025_08_16_1](./Interview/Iteration_1/Jiayi%20Zhang/week3/Zhangjiayi_2025_08_16_1.md)**
+  - **[ZhangJiayi_2025_08_16_1](./Interview/Iteration_1/Jiayi%20Zhang/week3/Zhangjiayi_2025_08_16.md)**
   - **[ZhangJiayi_2025_08_16_2](./Interview/Iteration_1/Jiayi%20Zhang/week3/Zhangjiayi_2025_08_16_2.md)**
 - **Week 4**
   - **[ZhangJiayi_2025_08_27_1](./Interview/Iteration_1/Jiayi%20Zhang/week4/Zhangjiayi_2025_08_27_1.md)**
