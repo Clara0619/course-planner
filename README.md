@@ -2,11 +2,11 @@
 
 ###
 ### Document
-- **[Business Model Canvas](/business_model_canvas.md)**
-- **[Value Proposition Canvas](./Value_Proposition_Canvas.md)**
-- **[Interview Analysis](./interview_analysis.md)**
-- **[Learning Cards](./learning_card.md)**
-- **[Test Cards](./test_card.md)**
+- **[Business Model Canvas](Document/business_model_canvas.md)**
+- **[Value Proposition Canvas](Document/Value_Proposition_Canvas.md)**
+- **[Interview Analysis](Document/interview_analysis.md)**
+- **[Learning Cards](Document/learning_card.md)**
+- **[Test Cards](Document/test_card.md)**
 
 ### Interview
 # Interview – Iteration 1
@@ -56,26 +56,16 @@
 - **[LeiGuo 2025-08-25 20:45](Interview/Iteration_1/Lei%20Guo/week4/LeiGuo_2025_08_25_2045.md)**
 - **[LeiGuo 2025-08-27 19:35](Interview/Iteration_1/Lei%20Guo/week4/LeiGuo_2025_08_27_1935.md)**
 
-
-
 ### Pengxiao Yang
 - **Week3**
-- **[Interview Sat 16 August 17:40](Interview/Iteration_1/Pengxiao%20Yang/week3/Interview_Sat_16_Augest_1740.md)**  
-- **[Interview Sun 17 August 12:50](Interview/Iteration_1/Pengxiao%20Yang/week3/Interview_Sun_17_August_1250.md)**
+- **[Interview Sat 16 August 17:40](Interview/Iteration_1/Pengxiao%20Yang/week3/Interview_Sat_08_16_1740.md)**  
+- **[Interview Sun 17 August 12:50](Interview/Iteration_1/Pengxiao%20Yang/week3/Interview_Sun_08_17_1250.md)**
 - **Week4**
-- **[Interview Mon 18 August 18:20](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_Mon_18_Auguest_1820.md)**  
-- [Interview Mon 18 August 20:30](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_Mon_18_August_2030.md)  
-- [Interview Wed 20 August 12:30](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_wed_20_August_1230.md)  
-- [Interview Wed 20 August 16:20](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_wed_20_August_1620.md)  
-- [Interview Wed 20 August 19:10](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_wed_20_August_1910.md)  
-
-
-
-
-
-
-
-
+- **[Interview Mon 18 August 18:20](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_Mon_08_18_1820.md)**
+- **[Interview Mon 18 August 20:30](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_Mon_08_18_2030.md)** 
+- **[Interview Wed 20 August 12:30](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_wed_08_20_1230.md)** 
+- **[Interview Wed 20 August 16:20](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_wed_08_20_1620.md)** 
+- **[Interview Wed 20 August 19:10](Interview/Iteration_1/Pengxiao%20Yang/week4/Interview_wed_08_20_1910.md)**  
 
 ### Team Member Information
 **KeCai s47990058 Kkriver k.cai1@student.uq.edu.au**
