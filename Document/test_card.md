@@ -1,6 +1,6 @@
 # Test Cards
 
-## Hypothesis 1: Official course information as a key basis for student subject choices
+### Hypothesis 1: Official course information as a key basis for student subject choices
 
 ### HYPOTHESIS
 We believe most students rely on official UQ course descriptions and profiles as their main and most trusted reference when making course choices, forming the foundation of their decisions.
@@ -24,7 +24,7 @@ The hypothesis holds if over 50% of students say they first check the official c
 
 ---
 
-## Hypothesis 2: Students’ willingness to use a course recommendation app
+### Hypothesis 2: Students’ willingness to use a course recommendation app
 
 ### HYPOTHESIS
 We believe that students are open to using a course selection recommendation app based on their interests, career goals, and enrolment history, provided it explains the reasoning behind its suggestions and allows flexibility for students to make their own choices.
@@ -46,7 +46,7 @@ The hypothesis holds if more than 50% of students say they would try it, provide
 
 ---
 
-## Hypothesis 3: Course sequence advice as a limited guide for subject selection
+### Hypothesis 3: Course sequence advice as a limited guide for subject selection
 
 ### HYPOTHESIS
 We believe that students often find the school’s course sequence advice too rigid or unclear, offering only limited guidance.
@@ -67,7 +67,7 @@ The hypothesis holds if more than 50% of students report adjusting or ignoring t
 
 ---
 
-## Hypothesis 4: Electives can shape students’ careers
+### Hypothesis 4: Electives can shape students’ careers
 
 ### HYPOTHESIS
 We believe that elective courses can significantly influence students’ academic and career directions. Beyond offering practical skills and portfolio opportunities, electives often open up new interests and career pathways that extend beyond the core degree structure.
@@ -88,7 +88,7 @@ The hypothesis holds if at least 40% of students report that an elective had a m
 
 ---
 
-## Hypothesis 5: Majors don’t always match career goals
+### Hypothesis 5: Majors don’t always match career goals
 
 ### HYPOTHESIS
 We believe that while some electives can significantly shape students’ academic or career direction, many students feel their majors only partly align with their future goals, often lacking practical projects, industry tools, or real workplace experience.
@@ -108,7 +108,7 @@ The hypothesis is supported if at least 40% of students report that their major 
 
 ---
 
-## Hypothesis 6: Course profiles don’t always match reality
+### Hypothesis 6: Course profiles don’t always match reality
 
 ### HYPOTHESIS
 We believe that official course descriptions often fail to reflect the full reality of teaching and assessment, leaving students with gaps between expectations and actual experience.
@@ -129,7 +129,7 @@ The hypothesis is supported if more than half of students can point to mismatche
 
 ---
 
-## Hypothesis 7: Information gaps and communication challenges in course enrolment
+### Hypothesis 7: Information gaps and communication challenges in course enrolment
 
 ### HYPOTHESIS
 We believe that students experience information gaps or poor communication during the course enrolment process.
