@@ -5,7 +5,7 @@
 **Program:** Master of Computer Science, The University of Queensland  
 **Date:** 2025-09-03  
 **Format:** Online (MS Teams)  
-**Recording Link:** [REPLACE_WITH_TEAMS_LINK]  
+**Recording Link:** https://uq.sharepoint.com/:u:/r/teams/Section_7560_62502/Shared%20Documents/Wed_8am_Team_12/interviews/recordings/Jiayi%20Zhang/ZhangJiayi_2025_08_27_5.md.wav?csf=1&web=1&e=H7ryqZ 
 **Consent:** Granted (recording permitted)  
 
 ---
@@ -43,3 +43,4 @@
 ### Q7. Have you ever felt that the information was not transparent or communication was difficult during the course selection process? Please describe a specific experience.  
 **A7:** I once experienced a timetable change that wasn’t communicated clearly. It forced me to drop a course at the last minute. A better notification system could solve that.  
 1
+
