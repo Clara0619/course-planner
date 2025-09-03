@@ -4,19 +4,19 @@
 
 **CS-1 New / Current Students (Undergrad/Postgrad, incl. international)**  
 - Care most about enrolling in the right courses without missing pre-/co-requisites and without being overwhelmed by unexpected workload mid-semester.  
-- Typical flow: read official course profiles/outlines for basics and timing → verify “real workload” and teaching style with seniors, peer groups, or social platforms.  
+- Typical flow: read [official course profiles/outlines](https://my.uq.edu.au/programs-courses/) for basics and timing → verify “real workload” and teaching style with seniors, peer groups, or social platforms.  
 - Core pain: official info is too high-level to predict assignment cadence, exam weightings, and group work intensity, creating a gap between plans and reality. Interviews repeatedly mentioned “check official first, then ask peers,” confirming the need for aggregation plus trustworthy peer insight.  
 
 **CS-2 Students Changing Discipline / Cross-track / Non-standard Progression**  
 - Need stronger personalization: some aim to accelerate, others slow down due to internships or part-time work, some explore cross-disciplinary interests or pivots.  
-- Pains: rigid recommended sequences, insufficient flexibility, frequent pre-req and timetable conflicts. Small mistakes can delay graduation and add cost.  
+- Pains: rigid [recommended study plans](https://my.uq.edu.au/programs-courses/) (faculty sequences), insufficient flexibility, frequent pre-req and timetable conflicts. Small mistakes can delay graduation and add cost.  
 - Interviews consistently voiced a desire to “reorder around internship or interests,” showing that personalized path-planning respecting individual constraints can improve experience and decision efficiency.  
 
 **CS-3 Career-oriented Students (incl. taught Master’s)**  
 - Treat courses as bridges to skills and roles, want clear mapping from learning to jobs.  
 - Open to recommendation tools only if explainable: why a course fits, which skill it adds, and how it links directly to job responsibilities.  
 - Without explanation, trust is low. Interviews showed adoption only if the tool clearly articulates “course → skills → roles.”  
-
+- Related resources: [UQ Career Services](https://careerhub.uq.edu.au/). 
 ---
 
 ## 2. Value Propositions (VP)
