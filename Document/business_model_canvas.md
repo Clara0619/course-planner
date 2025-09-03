@@ -25,7 +25,7 @@
 - Place official profiles/outlines alongside student-reported, tag-based experience in one view—“authoritative data + peer voice.”  
 - Students quickly grasp workload, teaching style, tools, assessment structure, reducing time spent chasing answers.  
 - Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.  
-- (Linked hypotheses: HYP-1, HYP-6)  
+- (Linked hypotheses: [HYP-1](#Hypothesis-1-Official-course-information-as-a-key-basis-for-student-subject-choices), [HYP-6](#Hypothesis-6-Course-profiles-don’t-always-match-reality))
 
 **VP-2 Personalized Sequencing & Study Path Planning**  
 - On top of the official sequence, add pre-/co-req validation, clash detection, workload estimation to auto-generate adjustable paths.  
