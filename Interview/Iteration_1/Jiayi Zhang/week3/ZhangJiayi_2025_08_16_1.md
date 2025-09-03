@@ -1,11 +1,9 @@
 # Interview Transcript
 
 **Interviewer:** Zhang Jiayi  
-**Interviewee:** [Anonymous Student]  
-**Program:** Master of Computer Science, The University of Queensland  
-**Date:** 2025-08-16
-**Format:** Online (MS Teams)  
-**Recording Link:** [MS Teams Recording](https://uq.sharepoint.com/:u:/r/teams/Section_7560_62502/Shared%20Documents/Wed_8am_Team_12/interviews/recordings/Jiayi%20Zhang/ZhangJiayi_2025_08_16_1.md.wav?csf=1&web=1&e=j0xTdN)
+**Interviewee:** Student (Master of Accounting, 1st year)  
+**Date:** 2025-08-16  
+**Recording Link:** [MS Teams Recording](https://uq.sharepoint.com/:u:/r/teams/Section_7560_62502/Shared%20Documents/Wed_8am_Team_12/interviews/recordings/Jiayi%20Zhang/ZhangJiayi_2025_08_16_1.md.wav?csf=1&web=1&e=yUQXQc)
 ---
 
 ## Transcript
