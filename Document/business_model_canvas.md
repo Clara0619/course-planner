@@ -37,15 +37,17 @@
 - Students make plans fitting goals and constraints without breaking faculty rules, reducing graduation risk and email back-and-forth.  
 - (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))
+- Related link: [UQ Timetable Planner](https://timetable.my.uq.edu.au/) 
 
 
-  
 
 **VP-3 Real Workload & Assessment-Style Labels**  
 - Standardized labels: assignment/exam/project ratios, heavy group work, practice vs theory leaning, common toolchains.  
 - Lightweight moderation/correction loop keeps labels reliable.  
 - Students can estimate effort before enrolling and balance study with work, avoiding surprises mid-semester.  
 - (Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
+- Resource: [Course Profiles](https://course-profiles.uq.edu.au/student_section_loader/)  
+
 
 **VP-4 Career Mapping & Explainable Recommendations**  
 - Build a course → skill → role map around target positions.  
