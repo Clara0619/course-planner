@@ -35,13 +35,11 @@
 - On top of the official sequence, add pre-/co-req validation, clash detection, workload estimation to auto-generate adjustable paths.  
 - Supports acceleration, cross-track electives, internship-aligned reordering, offering options with trade-off notes.  
 - Students make plans fitting goals and constraints without breaking faculty rules, reducing graduation risk and email back-and-forth.  
-<<<<<<< HEAD
 - (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))
-=======
 - (Linked hypotheses: [HYP-2](./test_card.md#hyp-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-3](./test_card.md#hyp-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))
->>>>>>> 7792041944bc3a76b736b7a60bbc227d1a7d27a8
+
 
   
 
@@ -49,23 +47,17 @@
 - Standardized labels: assignment/exam/project ratios, heavy group work, practice vs theory leaning, common toolchains.  
 - Lightweight moderation/correction loop keeps labels reliable.  
 - Students can estimate effort before enrolling and balance study with work, avoiding surprises mid-semester.  
-<<<<<<< HEAD
 - (Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
-=======
 - (Linked hypotheses: [HYP-6](./test_card.md#hyp-6-course-profiles-dont-always-match-reality))
->>>>>>> 7792041944bc3a76b736b7a60bbc227d1a7d27a8
 
 **VP-4 Career Mapping & Explainable Recommendations**  
 - Build a course → skill → role map around target positions.  
 - Every recommendation includes reasons: pre-req chains, skill gaps, role responsibility match, and capability bundles.  
 - Explainability is key to trust and helps students choose among multiple viable paths.  
-<<<<<<< HEAD
 - (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))
-=======
 - (Linked hypotheses: [HYP-2](./test_card.md#hyp-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-4](./test_card.md#hyp-4-electives-can-shape-students-careers))
->>>>>>> 7792041944bc3a76b736b7a60bbc227d1a7d27a8
 
 ---
 
