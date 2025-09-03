@@ -1,7 +1,6 @@
 # Test Cards
 
 ## Hypothesis 1: Official course information as a key basis for student subject choices
-[HYP-1](Test_Cards.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices)
 
 ### HYPOTHESIS
 We believe most students rely on official UQ course descriptions and profiles as their main and most trusted reference when making course choices, forming the foundation of their decisions.
