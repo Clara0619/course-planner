@@ -63,8 +63,8 @@
 
 - Delivered primarily via a Web App for frequent search and planning.  
 - Student communities (WeChat, Discord, student societies/chats) amplify word-of-mouth and feedback.  
-- Faculty touchpoints—websites, orientation, advising—help reach newcomers and align rules. Later, explore embedding into faculty pages/advising to reduce friction.  
-
+- Faculty touchpoints—[websites](https://www.uq.edu.au/), [orientation](https://orientation.uq.edu.au/), [advising](https://future-students.uq.edu.au/advisors)—help reach newcomers and align rules.  
+- Later, explore embedding into faculty pages/advising to reduce friction.  
 ---
 
 ## 4. Customer Relationships
@@ -106,17 +106,17 @@
 
 ## 8. Key Partners
 
-- Faculties/course teams for terminology, rule validation, pilots.  
-- Student societies/peer-mentoring teams for reach, feedback, community.  
-- Career services & industry partners for role profiles and skill frameworks.  
-- Tech vendors (transcription, cloud) for cost and risk control.  
+- Faculties/course teams for terminology, rule validation, pilots ([EAIT Faculty](https://eait.uq.edu.au/)).  
+- Student societies/peer-mentoring teams for reach, feedback, community (example: ).  
+- [UQ Career Services](https://careerhub.uq.edu.au/) and industry partners for role profiles and skill frameworks.  
+- Tech vendors (e.g., [AWS](https://aws.amazon.com/), [Azure](https://azure.microsoft.com/)) for cost and risk control.  
 
 ---
 
 ## 9. Cost Structure
 
-- Cloud resources, transcription, system maintenance/monitoring.  
+- Cloud resources ([AWS pricing](https://calculator.aws/#/), [Azure pricing](https://azure.microsoft.com/en-us/pricing/calculator/)), transcription, system maintenance/monitoring.  
 - Staffing: data cleaning, label moderation, risk control.  
 - R&D: prototyping, usability testing, iteration.  
-- Go-to-campus: events, materials, partnerships.  
+- Go-to-campus: [UQ Union](https://www.uqu.com.au/) events, materials, partnerships.  
 - Track balance between governance/support spend and subscription/partnership revenue for sustainability.  
