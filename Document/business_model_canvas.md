@@ -25,8 +25,9 @@
 - Place official profiles/outlines alongside student-reported, tag-based experience in one view—“authoritative data + peer voice.”  
 - Students quickly grasp workload, teaching style, tools, assessment structure, reducing time spent chasing answers.  
 - Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.  
-- (Linked hypotheses: [HYP-1](./test_card.md#hyp-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
-[HYP-6](./test_card.md#hyp-6-course-profiles-dont-always-match-reality))
+- (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
+[HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
+
 
 
 
