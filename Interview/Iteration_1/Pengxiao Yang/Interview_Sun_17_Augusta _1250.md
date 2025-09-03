@@ -1,3 +1,4 @@
+https://uq.sharepoint.com/:u:/t/Section_7560_62502/EfF4IiELFbFGgBHmLd4E4_MBI0whYGYmrBmHVKbfQWJ-WA
 Speaker 1: What are the ways you usually gather information to help you decide which courses to take? 
 Speaker 2： I usually start by reading the course outline and checking reviews online. Asking friends or seniors who’ve taken the course is super helpful too. Sometimes I even look up past exam papers if they’re available.  
   
