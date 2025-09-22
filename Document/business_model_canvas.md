@@ -79,8 +79,7 @@
 
 - **Freemium**: aggregation, basic comparisons, subset of labels.  
 - **Pro subscription**: intelligent scheduling, career mapping, deeper workload details, path export/simulation, change alerts.  
-- **Partnerships/analytics**: B2B2C reports for faculties or societies (non-PII).  
-- Pricing and willingness to pay validated via experiments.  
+
 
 ---
 
