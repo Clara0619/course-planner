@@ -1,6 +1,19 @@
-HYP1: 大多数学生在选课时会 先查看官方课程简介，然后再结合 同辈或社区反馈 做最终决定。 
-HYP2: 学生会倾向于使用平台,当这个平台提供透明的课程信息,例如:官方信息+同辈评价,课程详细信息对比,(作业形式...)
-HYP3: 学生自定义学习路径,例如:学生害怕不能如期毕业，想要提前毕业,更改个人program毕业的学分和必修课程要求，毕业时间计算,(风险预警)
-HYP4:学生希望利用自定义筛选,在planner里面设置优先偏好,例如:预留出实习的时间，休闲时间,
-HYP5:学生认为专业课程教授的内容与实际工作需要的能力只有部分匹配，需要选修课上的内容进行补充（例如job links推荐）
-HYP6:大部分学生认为选修课和未来学业和职业方向存在关联
+## Hypotheses
+
+**HYP-1**  
+Most students, when making course selection decisions, will **first consult the official course profile**, and then combine this with **peer or community feedback** to make their final decision.  
+
+**HYP-2**  
+Students are more likely to use a platform if it **provides transparent and comparable course information**, including: official details, peer reviews, workload, and assessment formats.  
+
+**HYP-3**  
+Many students want the ability to **customize their study pathway**, such as adjusting course sequencing or credit distribution to avoid graduation delays, recalculating expected graduation time, and receiving risk alerts.  
+
+**HYP-4**  
+Students want **custom filters and preference settings** in a course planner, such as reserving time for internships or maintaining a balance between study and personal life.  
+
+**HYP-5**  
+Students generally believe that **core program courses only partially match the skills required in the workplace**, so they rely on **elective courses** to supplement job-related competencies (e.g., through job links or skill mappings).  
+
+**HYP-6**  
+Most students believe that **elective courses are strongly linked to their future academic progress and career direction**, and they make enrollment decisions based on this connection.  
