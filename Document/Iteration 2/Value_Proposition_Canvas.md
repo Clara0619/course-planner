@@ -1,4 +1,4 @@
-# 📌 Value Proposition Canvas – UQ Course Selection Assistant
+# Value Proposition Canvas – UQ Course Selection Assistant
 
 ---
 
@@ -6,7 +6,7 @@
 
 (Corresponding to HYP1, HYP2)
 
-### 🎯 Customer Profile
+### Customer Profile
 
 **Jobs**
 
@@ -25,7 +25,7 @@
 * Want to know workload tags (light/heavy), teaching styles, and assignment types in advance
 * Want a comparative view of courses (theoretical vs practical)
 
-### 🔧 Value Map
+### Value Map
 
 **Products/Services**
 
@@ -57,7 +57,7 @@
 
 (Corresponding to HYP3, HYP4)
 
-### 🎯 Customer Profile
+### Customer Profile
 
 **Jobs**
 
@@ -77,7 +77,7 @@
 * Want multiple path options (fastest graduation / balanced / internship-friendly)
 * Want ability to set personal preferences (max workload, reserved time)
 
-### 🔧 Value Map
+### Value Map
 
 **Products/Services**
 
@@ -108,7 +108,7 @@
 
 (Corresponding to HYP2, HYP4)
 
-### 🎯 Customer Profile
+### Customer Profile
 
 **Jobs**
 
@@ -126,7 +126,7 @@
 * Want a trusted and centralized data source
 * Prefer peer-based insight over vague official outlines
 
-### 🔧 Value Map
+### Value Map
 
 **Products/Services**
 
@@ -150,7 +150,7 @@
 
 (Corresponding to HYP5, HYP6)
 
-### 🎯 Customer Profile
+### Customer Profile
 
 **Jobs**
 
@@ -171,7 +171,7 @@
 * Want course bundles tailored for specific goals (e.g., UX designer = A+B+C)
 * Want structured alumni insights on what helped them in real jobs or grad school
 
-### 🔧 Value Map
+### Value Map
 
 **Products/Services**
 
