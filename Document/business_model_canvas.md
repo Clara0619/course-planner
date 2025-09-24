@@ -75,7 +75,7 @@
 - Student communities (WeChat, Discord, student societies/chats) amplify word-of-mouth and feedback.  
 - Faculty touchpoints—[websites](https://www.uq.edu.au/), [orientation](https://orientation.uq.edu.au/), [advising](https://future-students.uq.edu.au/advisors)—help reach newcomers and align rules.  
 - Later, explore embedding into faculty pages/advising to reduce friction.  
----
+
 ### (v1)Different customer groups are reached through different channels:
 - Core delivery channel: Web application as the main entry point, supporting frequent searches, comparisons, and semester planning.
 - International students: WeChat / Xiaohongshu / Instagram / WhatsApp / Facebook
