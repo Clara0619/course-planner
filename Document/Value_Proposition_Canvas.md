@@ -4,7 +4,10 @@
 
 ## VPC-1 Centralized Course Info Aggregator → CS-1: First-Year / Current Students
 
+(v1 update title)**VPC-1 Information Aggregation & Transparency**
+
 ### Customer Profile
+
 **Jobs**  
 - Choosing the right courses  
 - Planning semester workload  
