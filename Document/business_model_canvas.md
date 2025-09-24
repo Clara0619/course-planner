@@ -24,47 +24,45 @@
 
 ## 2. Value Propositions (VP)
 
-**(v0)VP-1 One-stop Course Intelligence Aggregation**  
- **(v1 update title) VP-1 Information Aggregation & Transparency (HYP1, HYP2)**  
+**(v0)VP-1 One-stop Course Intelligence Aggregation- (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
+[HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**  
+ **(v1 update title) VP-1 Information Aggregation & Transparency (HYP1, HYP2)[HYP1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-1)[HYP2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-2)----accepted(LC1,LC2)[LC-1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-1-the-two-step-verification-process-in-course-selection)[LC-2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-2-the-demand-for-consolidated-and-transparent-information)**  
 - Place official profiles/outlines alongside student-reported, tag-based experience in one view—“authoritative data + peer voice.”  
 - Students quickly grasp workload, teaching style, tools, assessment structure, reducing time spent chasing answers.  
-- Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.  
-- (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
-[HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
+- Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.
+- 
 ***(notes)Reason for update: Use more general terminology***
 
-**(v0)VP-2 Personalized Sequencing & Study Path Planning**  
-**(v1 update)VP-2 Intelligent Path Planning & Preference Setting (HYP3, HYP4)**  
+**(v0)VP-2 Personalized Sequencing & Study Path Planning(Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
+[HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))**  
+**(v1 update)VP-2 Intelligent Path Planning & Preference Setting (HYP3, HYP4)[HYP3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-3)[HYP4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-4)-----Accepted(LC3,LC4)[LC3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-3-the-need-for-dynamic-and-adaptive-study-planning-graduation)[LC4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-4-personalization-driven-by-life-context-and-goals-timetable)**  
 - On top of the official sequence, add pre-/co-req validation, clash detection, workload estimation to auto-generate adjustable paths.  
 - Supports acceleration, cross-track electives, internship-aligned reordering, offering options with trade-off notes.  
 - Students make plans fitting goals and constraints without breaking faculty rules, reducing graduation risk and email back-and-forth.  
-- (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
-[HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))
 - Related link: [UQ Timetable Planner](https://timetable.my.uq.edu.au/) 
 
 ***(notes)Reason for update: Stronger emphasis on preference setting***
 
-**(v0)VP-3 Real Workload & Assessment-Style Labels**  
-**(v1 update)VP-3 Workload Labels & Assessment Transparency (HYP2)**  
+**(v0)VP-3 Real Workload & Assessment-Style Labels- (Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**  
+**(v1 update)VP-3 Workload Labels & Assessment Transparency (HYP2)[HYP2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-2)---*Accepted*(LC2)[LC2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-2-the-demand-for-consolidated-and-transparent-information)**  
 
 - Standardized labels: assignment/exam/project ratios, heavy group work, practice vs theory leaning, common toolchains.  
 - Lightweight moderation/correction loop keeps labels reliable.  
 - Students can estimate effort before enrolling and balance study with work, avoiding surprises mid-semester.  
-- (Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
 - Resource: [Course Profiles](https://course-profiles.uq.edu.au/student_section_loader/)  
 
 ***(notes)Reason for update: More simplified + visualized***
 
-**(v0)VP-4 Career Mapping & Explainable Recommendations** 
-**(v1 update)VP-4 Course → Skills → Career Mapping (HYP5)**  
+**(v0)VP-4 Career Mapping & Explainable Recommendations- (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
+[HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))** 
+**(v1 update)VP-4 Course → Skills → Career Mapping (HYP5)[HYP5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-5)---Accepted (Problem Validated)(LC5)[LC5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-5-the-skill-gap-between-core-curriculum-and-career-readiness)**  
 - Build a course → skill → role map around target positions.  
 - Every recommendation includes reasons: pre-req chains, skill gaps, role responsibility match, and capability bundles.  
 - Explainability is key to trust and helps students choose among multiple viable paths.  
-- (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
-[HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))
+
 ***(notes)Reason for update: More simplified + visualized***
 
-**(v1 add)VP-5 Senior Experience-guided Elective Selection (HYP6)** 
+**(v1 add)VP-5 Senior Experience-guided Elective Selection (HYP6)[HYP6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-6)----Accepted(LC6)[LC6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-6-the-profound-impact-of-electives-on-future-trajectories)** 
 - Present clear evidence like “this elective impacts postgraduate study / career outcomes” to help students select with confidence rather than guesswork.
 ***(notes)Reason for addition: Functional value proposition***
 ---
