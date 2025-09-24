@@ -113,7 +113,7 @@
 - **Lightweight moderation**: System automatically filters irrelevant or inappropriate content to ensure quality.  
 - **Positive incentives**: Contributors can earn badges or unlock extra features (e.g., advanced comparison tools).
 ### 5)Support is low-touch
-robust FAQs, surge response during peak enrolment, and alerts for critical changes (capacity/time shifts).  
+- robust FAQs, surge response during peak enrolment, and alerts for critical changes (capacity/time shifts).  
 ---
 ***(notes)Reason: Greater focus on lowering entry barriers for newcomers and improving onboarding tutorials; stronger emphasis on introducing incentive mechanisms to maintain community engagement***
 ## 5. Revenue Streams
