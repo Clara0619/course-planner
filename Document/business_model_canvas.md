@@ -136,11 +136,11 @@ robust FAQs, surge response during peak enrolment, and alerts for critical chang
 
 ---
 ### (v1)
--Continuously updated UQ course data (course descriptions, timetables, prerequisite chains, historical offerings);
--Student-contributed tags and reviews forming a corpus that reflects real learning experiences (workload, assessment methods, teaching style);
--Explainable recommendation and rules engine for handling constraints and study path trade-offs;
--Label governance and moderation mechanism (ensuring data quality and credibility);
--Infrastructure: cloud storage, logging/monitoring, access control, ensuring compliance and stability during peak enrolment periods and community input.
+- Continuously updated UQ course data (course descriptions, timetables, prerequisite chains, historical offerings);
+- Student-contributed tags and reviews forming a corpus that reflects real learning experiences (workload, assessment methods, teaching style);
+- Explainable recommendation and rules engine for handling constraints and study path trade-offs;
+- Label governance and moderation mechanism (ensuring data quality and credibility);
+- Infrastructure: cloud storage, logging/monitoring, access control, ensuring compliance and stability during peak enrolment periods and community input.
 ***(notes)Reason: Focus on data quality and authenticity***
 ---
 ## notes: Key Activities (7–9), Key Partners, and Cost Structure are not the main focus of this course, so they are removed.
