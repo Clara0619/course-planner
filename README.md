@@ -130,20 +130,20 @@
 - **[Prototype overview](Prototype/prototype.md)**
 
 ## Images
-| **Login Page** | ![Login Page](Prototype/images/login.png) |
-| **Home Dashboard – Course Selection Assistant Overview** | ![Home Dashboard](Prototype/images/search.png) |
-| **Search Courses – Browse & Add to Planner** | ![Search Courses](Prototype/images/search_courses1.png) |
-| **My Semester Planner – Drag & Drop Courses** | ![My Planner](Prototype/images/my_planner.png) |
-| **Career Mapping Dashboard** | ![Career Mapping](Prototype/images/career.png) |
-| **Career Path Explorer – Technology** | ![Career Path Explorer](Prototype/images/career_1.png) |
-| **Course Review Form** | ![Course Review Form](Prototype/images/add_comment.png) |
-| **Course Details** | ![Course Details](Prototype/images/course_details.png) |
-| **Course Reviews (From Students)** | ![Course Reviews](Prototype/images/students_reviews.png) |
-| **Interest & Background Survey - Step 1: Select Interests (1)** | ![Survey Step 1-1](Prototype/images/interest_survey1.png) |
-| **Interest & Background Survey - Step 1: Select Interests (2)** | ![Survey Step 1-2](Prototype/images/interest_survey2.png) |
-| **Interest & Background Survey - Step 2: Set Career Goals** | ![Survey Step 2](Prototype/images/interest_survey3.png) |
-| **Interest & Background Survey - Step 3: Academic Background** | ![Survey Step 3](Prototype/images/interest_survey4.png) |
-| **Interest & Background Survey - Step 4: Learning Preferences** | ![Survey Step 4](Prototype/images/interest_survey5.png) |
+### **Login Page** ![Login Page](Prototype/images/login.png)
+### **Home Dashboard – Course Selection Assistant Overview** ![Home Dashboard](Prototype/images/search.png)
+### **Search Courses – Browse & Add to Planner** ![Search Courses](Prototype/images/search_courses1.png)
+### **My Semester Planner – Drag & Drop Courses** ![My Planner](Prototype/images/my_planner.png)
+### **Career Mapping Dashboard** ![Career Mapping](Prototype/images/career.png)
+### **Career Path Explorer – Technology** ![Career Path Explorer](Prototype/images/career_1.png)
+### **Course Review Form** ![Course Review Form](Prototype/images/add_comment.png)
+### **Course Details** ![Course Details](Prototype/images/course_details.png)
+### **Course Reviews (From Students)** ![Course Reviews](Prototype/images/students_reviews.png)
+### **Interest & Background Survey - Step 1: Select Interests (1)** ![Survey Step 1-1](Prototype/images/interest_survey1.png)
+### **Interest & Background Survey - Step 1: Select Interests (2)** ![Survey Step 1-2](Prototype/images/interest_survey2.png)
+### **Interest & Background Survey - Step 2: Set Career Goals** ![Survey Step 2](Prototype/images/interest_survey3.png)
+### **Interest & Background Survey - Step 3: Academic Background** ![Survey Step 3](Prototype/images/interest_survey4.png)
+### **Interest & Background Survey - Step 4: Learning Preferences** ![Survey Step 4](Prototype/images/interest_survey5.png)
 
 ### Team Member Information
 **KeCai s47990058 Kkriver k.cai1@student.uq.edu.au**
