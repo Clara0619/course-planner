@@ -6,7 +6,7 @@
 - Care most about enrolling in the right courses without missing pre-/co-requisites and without being overwhelmed by unexpected workload mid-semester.  
 - Typical flow: read [official course profiles/outlines](https://my.uq.edu.au/programs-courses/) for basics and timing → verify “real workload” and teaching style with seniors, peer groups, or social platforms.  
 - Core pain: official info is too high-level to predict assignment cadence, exam weightings, and group work intensity, creating a gap between plans and reality. Interviews repeatedly mentioned “check official first, then ask peers,” confirming the need for aggregation plus trustworthy peer insight.  
-- (update)*Need*: Avoid pitfalls when choosing courses, want to know the real workload in advance (study hours, assignment intensity).
+- '(update)'*Need*: Avoid pitfalls when choosing courses, want to know the real workload in advance (study hours, assignment intensity).
 
 **CS-2 Students Changing Discipline / Cross-track / Non-standard Progression**  
 - Need stronger personalization: some aim to accelerate, others slow down due to internships or part-time work, some explore cross-disciplinary interests or pivots.  
