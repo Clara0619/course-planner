@@ -85,12 +85,13 @@
 
 ***(notes)Reason: The new channel strategy is more targeted. It’s no longer just “have a website + post in student communities,” but rather first identify the different groups and then reach them through the right entry points. For example, international students, local students, and first-year students focus on different platforms, so we reach them where they already are. The main entry point is still the web application, used for search, comparison, and semester planning. At the same time, we also bring in the university side: connecting to official course data, supporting campus account logins, and embedding key functions into faculty/program pages when needed—fewer redirects, fewer new accounts. The direct effect is that students see us in familiar places and can use the platform with fewer barriers; because the data has official endorsement and the process is smoother, trust and adoption become more stable. In short: “find the right audience, place the right entry points, and lower barriers.***
 
+---
 ## 4. Customer Relationships
 ### (v0)
 - Self-serve onboarding with first-screen explanations of recommendation logic, data sources, and rule boundaries to reduce black-box concerns.  
 - Keep info fresh and credible via anonymous contributions/corrections with lightweight moderation, versioning, and timestamps.  
 - Support is low-touch: robust FAQs, surge response during peak enrolment, and alerts for critical changes (capacity/time shifts).  
----
+
 ### (v1)Our customer relationships follow the logic of *“reducing uncertainty + building trust + encouraging co-creation”*, with different approaches for each group:
 
 ### 1) First-year & Transfer Students
@@ -115,6 +116,7 @@
 - robust FAQs, surge response during peak enrolment, and alerts for critical changes (capacity/time shifts).  
 ---
 ***(notes)Reason: Greater focus on lowering entry barriers for newcomers and improving onboarding tutorials; stronger emphasis on introducing incentive mechanisms to maintain community engagement***
+---
 ## 5. Revenue Streams
 
 - **Freemium**: aggregation, basic comparisons, subset of labels.  
@@ -125,8 +127,9 @@
 - **Pro subscription (future validation)**: Intelligent scheduling, risk warnings, career path recommendations.  
 - **University partnerships**: Data support or feature licensing (e.g., single sign-on with institutional accounts).
 
----
+
 ***(notes)Reason: Removed the B2B/B2C model as it is not practical; wording is more precise***
+---
 ## 6. Key Resources
 ### (v0)
 - Continuously updated structured course data (descriptions, timetables, pre-req chains, historical offerings).  
@@ -134,7 +137,7 @@
 - Explainable recommendation & rules engine for constraints and path trade-offs.  
 - Infra: cloud storage, logging/monitoring, access control, compliance for peak load and community input.  
 
----
+
 ### (v1)
 - Continuously updated UQ course data (course descriptions, timetables, prerequisite chains, historical offerings);
 - Student-contributed tags and reviews forming a corpus that reflects real learning experiences (workload, assessment methods, teaching style);
@@ -142,5 +145,5 @@
 - Label governance and moderation mechanism (ensuring data quality and credibility);
 - Infrastructure: cloud storage, logging/monitoring, access control, ensuring compliance and stability during peak enrolment periods and community input.
 ***(notes)Reason: Focus on data quality and authenticity***
----
+
 ## notes: Key Activities (7–9), Key Partners, and Cost Structure are not the main focus of this course, so they are removed.
