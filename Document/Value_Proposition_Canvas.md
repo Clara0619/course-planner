@@ -3,7 +3,11 @@
 ---
 
 ## VPC-1 Centralized Course Info Aggregator → CS-1: First-Year / Current Students  
+ **(v1 update title) VP-1 Information Aggregation & Transparency 
+ (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
+[HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**
 `V1 Update Title → VPC-1 Information Aggregation & Transparency`
+ **(v1 update ) [HYP1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-1) [HYP2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-2)----`Accepted`[LC-1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-1-the-two-step-verification-process-in-course-selection)[LC-2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-2-the-demand-for-consolidated-and-transparent-information)**  
 
 ### Customer Profile
 
@@ -54,8 +58,13 @@
 * Goal: Help students understand workload and risk BEFORE enrolling, reducing regret and inefficiency
 ---
 
-## VPC-2 Personalized Course Sequence → CS-2: Transfer / Non-typical Students  
+## VPC-2 Personalized Course Sequence → CS-2: Transfer / Non-typical Students
 `V1 Update Title → VPC-2 Personalized Learning Pathways` 
+[HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
+[HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))**  
+ **(HYP v1 update ) [HYP3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-3) [HYP4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-4)-----`Accepted`[LC3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-3-the-need-for-dynamic-and-adaptive-study-planning-graduation)[LC4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-4-personalization-driven-by-life-context-and-goals-timetable)**
+
+
 
 ### Customer Profile
 **Jobs**  
@@ -95,7 +104,9 @@
 
 ---
 
-## VPC-3 Workload Transparency Labels → CS-1 & CS-2
+## VPC-3 Workload Transparency Labels → CS-1 & CS-2(Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**
+**(HYP v1 update )  [HYP3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-3) [HYP4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-4)-----`Accepted`[LC3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-3-the-need-for-dynamic-and-adaptive-study-planning-graduation)[LC4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-4-personalization-driven-by-life-context-and-goals-timetable)**  
+
 
 ### Customer Profile
 **Jobs**  
@@ -132,10 +143,12 @@
 
 ---
 
-## VPC-4 Career-Oriented Course Mapping → CS-3: Career-Driven Students  
+## VPC-4 Career-Oriented Course Mapping → CS-3: Career-Driven Students   (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
+[HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))** 
 `V1 Update, related iteration2's HYP-6`  
 ## VPC-4 & VPC-5 Career-Oriented Course Mapping & Experience-guided Elective Selection → CS-3: Career-Driven Students  
-`V1 Add`
+
+`V1 Add HYP`[HYP5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-5)---`Accepted`(Problem Validated)[LC5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-5-the-skill-gap-between-core-curriculum-and-career-readiness) [HYP6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-6)---`Accepted`[LC6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-6-the-profound-impact-of-electives-on-future-trajectories)
 
 ### Customer Profile
 **Jobs**  
