@@ -9,8 +9,8 @@ We believe that most students, when making course selection decisions, will firs
 Ask students about their current course selection experience, focusing on the order in which they use official course profiles and peer or community reviews, and what type of information they get from each source.
 
 ### METRIC
-- At least 88% of students mention using both official course information and peer or community feedback.  
-- At least 74% state that they rely on official information mainly for course codes, prerequisites, and formal requirements, while trusting peer or student reviews for details about workload, perceived difficulty, and lecturer style.
+- At least 80% of students mention using both official course information and peer or community feedback.  
+- At least 70% state that they rely on official information mainly for course codes, prerequisites, and formal requirements, while trusting peer or student reviews for details about workload, perceived difficulty, and lecturer style.
 
 ### CRITERIA
 The hypothesis holds if over 60% of students mention using both official information and peer feedback as part of their decision-making.
@@ -30,8 +30,8 @@ We believe that students are more likely to use a platform if it shows transpare
 Ask students about their use of course profiles, focusing on which details they feel are missing or unclear, such as workload, assessment type, or teaching style, and whether more transparent details would make them more likely to use a course tool.
 
 ### METRIC
-- At least 83% of students say that workload, assessment style, and lecturer quality are missing or unclear in the official course profiles. 
-- At least 76% state that they would prefer a platform that combines official information with reviews, workload indicators, and assessment details over a platform that only shows official information.
+- At least 80% of students say that workload, assessment style, and lecturer quality are missing or unclear in the official course profiles. 
+- At least 70% state that they would prefer a platform that combines official information with reviews, workload indicators, and assessment details over a platform that only shows official information.
 
 ### CRITERIA
 The hypothesis holds if over 70% of students say they would adopt or trust a transparent version over a basic one.
@@ -53,9 +53,9 @@ We believe that students want customizable study paths that allow them to adjust
 Ask students about the challenges they face in planning their study sequence, focusing on prerequisites, graduation requirements, and the risk of delay, and whether they would rely on a tool that offers customizable paths and risk alerts.
 
 ### METRIC
-- At least 70% of students say they struggle with prerequisites or graduation planning, and many describe this as the most time-consuming or stressful step.  
-- At least 64% express concern about delayed graduation and confirm they would use a tool that provides customizable paths and risk alerts to reduce this worry.  
-- At least 60% explicitly request supportive features such as a visual prerequisite map or a graduation time calculator.  
+- At least 65% of students say they struggle with prerequisites or graduation planning, and many describe this as the most time-consuming or stressful step.  
+- At least 60% express concern about delayed graduation and confirm they would use a tool that provides customizable paths and risk alerts to reduce this worry.  
+- At least 55% explicitly request supportive features such as a visual prerequisite map or a graduation time calculator.  
 
 ### CRITERIA
 The hypothesis holds if over 50% of students say that custom planning reduces their graduation worries.
@@ -78,8 +78,8 @@ We believe that students want preference filters in planning, such as reserving 
 Ask students about how they currently arrange courses, focusing on how they balance study with internships, part-time work, or free days, and whether preference filters would make planning easier.
 
 ### METRIC
-- At least 65% of students mention difficulties in balancing study with work or personal time.  
-- At least 57% confirm they would actively use preference filters, such as keeping free days, reducing workload, or avoiding timetable clashes.  
+- At least 60% of students mention difficulties in balancing study with work or personal time.  
+- At least 55% confirm they would actively use preference filters, such as keeping free days, reducing workload, or avoiding timetable clashes.  
 - At least 60% say they would use at least one specific filter, such as planning a light semester, reserving time for internships, or avoiding Friday classes.  
 
 ### CRITERIA
@@ -102,9 +102,9 @@ We believe that students think core courses only partially match workplace skill
 Ask students about how well core courses prepare them for jobs, focusing on whether required courses are too theoretical, and how electives contribute to their career readiness.
 
 ### METRIC
-- At least 65% of students state that core courses alone are too theoretical and do not fully prepare them for career skills.  
-- At least 60% believe that electives provide the practical skills needed for employment or industry relevance, making them more helpful for career preparation.
-- At least 36% are able to identify a specific elective that directly improved their career readiness or professional skills.  
+- At least 60% of students state that core courses alone are too theoretical and do not fully prepare them for career skills.  
+- At least 55% believe that electives provide the practical skills needed for employment or industry relevance, making them more helpful for career preparation.
+- At least 35% are able to identify a specific elective that directly improved their career readiness or professional skills.  
 
 ### CRITERIA
 The hypothesis holds if over 60% of students say electives prepare them better for jobs than core courses alone.
@@ -126,9 +126,9 @@ We believe that most students link electives to future study or career paths.
 Ask students about their reasons for choosing electives, focusing on whether they link electives to career relevance, graduate study preparation, or personal interests.
 
 ### METRIC
-- At least 74% of students choose electives for career or academic relevance, often linking them to future employment or graduate study. 
-- At least 64% state that electives directly influence their preparation for future study or employment, shaping their long-term confidence and planning.  
-- At least 43% describe electives as a way to supplement missing skills from core courses, filling practical or applied knowledge gaps.  
+- At least 70% of students choose electives for career or academic relevance, often linking them to future employment or graduate study. 
+- At least 60% state that electives directly influence their preparation for future study or employment, shaping their long-term confidence and planning.  
+- At least 60% describe electives as a way to supplement missing skills from core courses, filling practical or applied knowledge gaps.  
 
 ### CRITERIA
 The hypothesis holds if over 70% of students say electives connect to their long-term goals.
