@@ -6,29 +6,33 @@
 - Care most about enrolling in the right courses without missing pre-/co-requisites and without being overwhelmed by unexpected workload mid-semester.  
 - Typical flow: read [official course profiles/outlines](https://my.uq.edu.au/programs-courses/) for basics and timing → verify “real workload” and teaching style with seniors, peer groups, or social platforms.  
 - Core pain: official info is too high-level to predict assignment cadence, exam weightings, and group work intensity, creating a gap between plans and reality. Interviews repeatedly mentioned “check official first, then ask peers,” confirming the need for aggregation plus trustworthy peer insight.  
+- (update)*Need*: Avoid pitfalls when choosing courses, want to know the real workload in advance (study hours, assignment intensity).
 
 **CS-2 Students Changing Discipline / Cross-track / Non-standard Progression**  
 - Need stronger personalization: some aim to accelerate, others slow down due to internships or part-time work, some explore cross-disciplinary interests or pivots.  
 - Pains: rigid [recommended study plans](https://my.uq.edu.au/programs-courses/) (faculty sequences), insufficient flexibility, frequent pre-req and timetable conflicts. Small mistakes can delay graduation and add cost.  
 - Interviews consistently voiced a desire to “reorder around internship or interests,” showing that personalized path-planning respecting individual constraints can improve experience and decision efficiency.  
+- (update) *Need*: Worried about graduation delays, want a personalized study path (e.g., adjust course order, finish faster, or complete flexibly).
 
 **CS-3 Career-oriented Students (incl. taught Master’s)**  
 - Treat courses as bridges to skills and roles, want clear mapping from learning to jobs.  
 - Open to recommendation tools only if explainable: why a course fits, which skill it adds, and how it links directly to job responsibilities.  
 - Without explanation, trust is low. Interviews showed adoption only if the tool clearly articulates “course → skills → roles.”  
-- Related resources: [UQ Career Services](https://careerhub.uq.edu.au/). 
+- Related resources: [UQ Career Services](https://careerhub.uq.edu.au/).
+- (update)*Need*: Want courses to directly connect to career skills, understand the “Course → Skills → Jobs” relationship.
 ---
 
 ## 2. Value Propositions (VP)
 
-**VP-1 One-stop Course Intelligence Aggregation**  
+(v0)**VP-1 One-stop Course Intelligence Aggregation**  
+(v1 update title)**VP-1 Information Aggregation & Transparency**  
 - Place official profiles/outlines alongside student-reported, tag-based experience in one view—“authoritative data + peer voice.”  
 - Students quickly grasp workload, teaching style, tools, assessment structure, reducing time spent chasing answers.  
 - Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.  
 - (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
 [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
 
-
+<!-- 更新原因：使用更概括的用词 -->
 
 
 **VP-2 Personalized Sequencing & Study Path Planning**  
@@ -92,30 +96,3 @@
 
 ---
 
-## 7. Key Activities
-
-- Ongoing customer discovery & validation (interviews, prototype walk-throughs, HYP-1~HYP-7).  
-- Extracting/cleaning external and user-contributed data.  
-- Label governance/versioning.  
-- Prototype design & usability testing for core scenarios.  
-- Prioritize validating explanations for clarity and trustworthiness.  
-- Enforce compliance: consent, anonymization, accountability, appeals.  
-
----
-
-## 8. Key Partners
-
-- Faculties/course teams for terminology, rule validation, pilots ([EAIT Faculty](https://eait.uq.edu.au/)).  
-- Student societies/peer-mentoring teams for reach, feedback, community (example: ).  
-- [UQ Career Services](https://careerhub.uq.edu.au/) and industry partners for role profiles and skill frameworks.  
-- Tech vendors (e.g., [AWS](https://aws.amazon.com/), [Azure](https://azure.microsoft.com/)) for cost and risk control.  
-
----
-
-## 9. Cost Structure
-
-- Cloud resources ([AWS pricing](https://calculator.aws/#/), [Azure pricing](https://azure.microsoft.com/en-us/pricing/calculator/)), transcription, system maintenance/monitoring.  
-- Staffing: data cleaning, label moderation, risk control.  
-- R&D: prototyping, usability testing, iteration.  
-- Go-to-campus: [UQ Union](https://www.uqu.com.au/) events, materials, partnerships.  
-- Track balance between governance/support spend and subscription/partnership revenue for sustainability.  
