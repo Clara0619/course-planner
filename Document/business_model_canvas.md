@@ -77,12 +77,12 @@
 - Later, explore embedding into faculty pages/advising to reduce friction.  
 ---
 ### (v1)Different customer groups are reached through different channels:
--Core delivery channel: Web application as the main entry point, supporting frequent searches, comparisons, and semester planning.
--International students: WeChat / Xiaohongshu / Instagram / WhatsApp / Facebook
--Local students: Reddit / Discord / Instagram
--First-year students: Student societies, Orientation activities
--University and Faculty websites: Orientation and Advising
--Partnerships with the university: Provide official course data, single sign-on, and related integrations
+- Core delivery channel: Web application as the main entry point, supporting frequent searches, comparisons, and semester planning.
+- International students: WeChat / Xiaohongshu / Instagram / WhatsApp / Facebook
+- Local students: Reddit / Discord / Instagram
+- First-year students: Student societies, Orientation activities
+- University and Faculty websites: Orientation and Advising
+- Partnerships with the university: Provide official course data, single sign-on, and related integrations
 (notes)Reason: The new channel strategy is more targeted. It’s no longer just “have a website + post in student communities,” but rather first identify the different groups and then reach them through the right entry points. For example, international students, local students, and first-year students focus on different platforms, so we reach them where they already are. The main entry point is still the web application, used for search, comparison, and semester planning. At the same time, we also bring in the university side: connecting to official course data, supporting campus account logins, and embedding key functions into faculty/program pages when needed—fewer redirects, fewer new accounts. The direct effect is that students see us in familiar places and can use the platform with fewer barriers; because the data has official endorsement and the process is smoother, trust and adoption become more stable. In short: “find the right audience, place the right entry points, and lower barriers.” 
 
 ## 4. Customer Relationships
