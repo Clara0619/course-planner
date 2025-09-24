@@ -30,26 +30,6 @@
 - **[StudentVIP Competitor Report](Competitor_Analyses/analyses_report/PengxiaoYang.md)**
 
 ###
-# Prototype
-- **[Prototype overview](Prototype/prototype.md)**
-
-## Images
-- **![Login Page](Prototype/images/login.png)**
-- **![Home Dashboard – Course Selection Assistant Overview](Prototype/images/search.png)**
-- **![Search Courses – Browse & Add to Planner](Prototype/images/search_courses1.png)**
-- **![My Semester Planner – Drag & Drop Courses](Prototype/images/my_planner.png)**
-- **![Career Mapping Dashboard](Prototype/images/career.png)**
-- **![Career Path Explorer – Technology](Prototype/images/career_1.png)**
-- **![Course Review Form](Prototype/images/add_comment.png)**
-- **![Course Details](prototype/images/course_details.png)**
-- **![Course Reviews(Form Students)](Prototype/images/students_reviews.png)**
-- **![Interest & Background Survey - Step 1: Select Interests(1)](Prototype/images/interest_survey1.png)**
-- **![Interest & Background Survey – Step 1: Select Interests(2)](Prototype/images/interest_survey2.png)**
-- **![Interest & Background Survey – Step 2: Set Career Goals](Prototype/images/interest_survey3.png)**
-- **![Interest & Background Survey – Step 3: Academic Background](Prototype/images/interest_survey4.png)**
-- **![Interest & Background Survey – Step 4: Learning Preferences](Prototype/images/interest_survey5.png)**
-
-###
 # Interview
 # Interview – Iteration 1
 ## Jiajin Yi
@@ -144,6 +124,26 @@
 - **[pengxiao yang 2025-9-20 11:20](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_20_1120_3.md)**
 - **[pengxiao yang 2025-9-20 20:30](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_20_2030_4.md)** 
 - **[pengxiao yang 2025-9-21 10:20](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_21_1020_5.md)** 
+
+###
+# Prototype
+- **[Prototype overview](Prototype/prototype.md)**
+
+## Images
+| **Login Page** | ![Login Page](Prototype/images/login.png) |
+| **Home Dashboard – Course Selection Assistant Overview** | ![Home Dashboard](Prototype/images/search.png) |
+| **Search Courses – Browse & Add to Planner** | ![Search Courses](Prototype/images/search_courses1.png) |
+| **My Semester Planner – Drag & Drop Courses** | ![My Planner](Prototype/images/my_planner.png) |
+| **Career Mapping Dashboard** | ![Career Mapping](Prototype/images/career.png) |
+| **Career Path Explorer – Technology** | ![Career Path Explorer](Prototype/images/career_1.png) |
+| **Course Review Form** | ![Course Review Form](Prototype/images/add_comment.png) |
+| **Course Details** | ![Course Details](Prototype/images/course_details.png) |
+| **Course Reviews (From Students)** | ![Course Reviews](Prototype/images/students_reviews.png) |
+| **Interest & Background Survey - Step 1: Select Interests (1)** | ![Survey Step 1-1](Prototype/images/interest_survey1.png) |
+| **Interest & Background Survey - Step 1: Select Interests (2)** | ![Survey Step 1-2](Prototype/images/interest_survey2.png) |
+| **Interest & Background Survey - Step 2: Set Career Goals** | ![Survey Step 2](Prototype/images/interest_survey3.png) |
+| **Interest & Background Survey - Step 3: Academic Background** | ![Survey Step 3](Prototype/images/interest_survey4.png) |
+| **Interest & Background Survey - Step 4: Learning Preferences** | ![Survey Step 4](Prototype/images/interest_survey5.png) |
 
 ### Team Member Information
 **KeCai s47990058 Kkriver k.cai1@student.uq.edu.au**
