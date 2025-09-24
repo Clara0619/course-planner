@@ -63,11 +63,11 @@
 - (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))
 ***(notes)Reason for update: More simplified + visualized***
----
 
 **(v1 add)VP-5 Senior Experience-guided Elective Selection (HYP6)** 
-  Present clear evidence like “this elective impacts postgraduate study / career outcomes” to help students select with confidence rather than guesswork.
+- Present clear evidence like “this elective impacts postgraduate study / career outcomes” to help students select with confidence rather than guesswork.
 ***(notes)Reason for addition: Functional value proposition***
+---
 
 ## 3. Channels
 ### (v0)
