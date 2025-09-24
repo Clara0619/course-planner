@@ -55,6 +55,7 @@
 
 **(v0)VP-4 Career Mapping & Explainable Recommendations- (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))** 
+
 **(v1 update)VP-4 Course → Skills → Career Mapping [HYP5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-5)---`Accepted`(Problem Validated)[LC5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-5-the-skill-gap-between-core-curriculum-and-career-readiness)**  
 - Build a course → skill → role map around target positions.  
 - Every recommendation includes reasons: pre-req chains, skill gaps, role responsibility match, and capability bundles.  
