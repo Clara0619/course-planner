@@ -10,8 +10,7 @@
 ## Value Propositions
 1. **Extensive study material library**: Covers lecture notes, study guides, past exam papers, and practice tools, with content closely aligned to specific courses.  
 2. **Quick access to course insights**: Enables students to understand assessment focus and course depth, reducing uncertainty in learning.  
-3. **Community-driven updates**: Relies on student uploads and sharing, ensuring the resource pool continues to expand dynamically.  
-4. **Freemium model**: Offers free basic access while unlocking premium study materials through subscription, balancing accessibility and monetization.  
+3. **Community-driven updates**: Relies on student uploads and sharing, ensuring the resource pool continues to expand dynamically.   
 
 ---
 
