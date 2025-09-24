@@ -31,7 +31,7 @@
 - Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.  
 - (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
 [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
-(notes)Reason for update: Use more general terminology 
+***(notes)Reason for update: Use more general terminology***
 
 **(v0)VP-2 Personalized Sequencing & Study Path Planning**  
 **(v1 update)VP-2 Intelligent Path Planning & Preference Setting (HYP3, HYP4)**  
@@ -42,7 +42,7 @@
 [HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))
 - Related link: [UQ Timetable Planner](https://timetable.my.uq.edu.au/) 
 
-(notes)Reason for update: Stronger emphasis on preference setting
+***(notes)Reason for update: Stronger emphasis on preference setting***
 
 **(v0)VP-3 Real Workload & Assessment-Style Labels**  
 **(v1 update)VP-3 Workload Labels & Assessment Transparency (HYP2)**  
@@ -53,7 +53,7 @@
 - (Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))
 - Resource: [Course Profiles](https://course-profiles.uq.edu.au/student_section_loader/)  
 
-(notes)Reason for update: More simplified + visualized
+***(notes)Reason for update: More simplified + visualized***
 
 **(v0)VP-4 Career Mapping & Explainable Recommendations** 
 **(v1 update)VP-4 Course → Skills → Career Mapping (HYP5)**  
@@ -62,12 +62,12 @@
 - Explainability is key to trust and helps students choose among multiple viable paths.  
 - (Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))
-(notes)Reason for update: More simplified + visualized
+***(notes)Reason for update: More simplified + visualized***
 ---
 
 **(v1 add)VP-5 Senior Experience-guided Elective Selection (HYP6)** 
   Present clear evidence like “this elective impacts postgraduate study / career outcomes” to help students select with confidence rather than guesswork.
-(notes)Reason for addition: Functional value proposition
+***(notes)Reason for addition: Functional value proposition***
 
 ## 3. Channels
 ### (v0)
@@ -114,7 +114,7 @@
 ### 5)Support is low-touch
 robust FAQs, surge response during peak enrolment, and alerts for critical changes (capacity/time shifts).  
 ---
-(notes)Reason: Greater focus on lowering entry barriers for newcomers and improving onboarding tutorials; stronger emphasis on introducing incentive mechanisms to maintain community engagement
+***(notes)Reason: Greater focus on lowering entry barriers for newcomers and improving onboarding tutorials; stronger emphasis on introducing incentive mechanisms to maintain community engagement***
 ## 5. Revenue Streams
 
 - **Freemium**: aggregation, basic comparisons, subset of labels.  
@@ -126,7 +126,7 @@ robust FAQs, surge response during peak enrolment, and alerts for critical chang
 - **University partnerships**: Data support or feature licensing (e.g., single sign-on with institutional accounts).
 
 ---
-(notes)Reason: Removed the B2B/B2C model as it is not practical; wording is more precise
+***(notes)Reason: Removed the B2B/B2C model as it is not practical; wording is more precise***
 ## 6. Key Resources
 ### (v0)
 - Continuously updated structured course data (descriptions, timetables, pre-req chains, historical offerings).  
@@ -141,6 +141,6 @@ robust FAQs, surge response during peak enrolment, and alerts for critical chang
 -Explainable recommendation and rules engine for handling constraints and study path trade-offs;
 -Label governance and moderation mechanism (ensuring data quality and credibility);
 -Infrastructure: cloud storage, logging/monitoring, access control, ensuring compliance and stability during peak enrolment periods and community input.
-(notes)Reason: Focus on data quality and authenticity
+***(notes)Reason: Focus on data quality and authenticity***
 ---
 ## notes: Key Activities (7–9), Key Partners, and Cost Structure are not the main focus of this course, so they are removed.
