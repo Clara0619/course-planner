@@ -1,28 +1,28 @@
 ## File Structure Overview
 
 ###
-### Document
+# Document
 - **[Business Model Canvas](Document/business_model_canvas.md)**
 - **[Value Proposition Canvas](Document/Value_Proposition_Canvas.md)**
 
-# Iteration 1
+## Iteration 1
 - **[Interview Analysis](Document/Iteration_1/interview_analysis.md)**
 - **[Learning Cards](Document/Iteration_1/learning_card.md)**
 - **[Test Cards](Document/Iteration_1/test_card.md)**
 
-# Iteration 2
+## Iteration 2
 - **[Hypothesess](Document/Iteration_2/Hypotheses.md)**
 - **[Learning Cards](Document/Iteration_2/learning_card.md)**
 - **[Test Cards](Document/Iteration_2/test_card.md)**
 
 ###
-### Competitor Analyses
+# Competitor Analyses
 - **[Competitor Table](Competitor_Analyses/competitor_table.md)**
 - **[Insight Table](Competitor_Analyses/insight_table.md)**
 - **[Links Table](Competitor_Analyses/links_table.md)**
 - **[SWOT Table](Competitor_Analyses/SWOT_table.md)**
 
-# Analyses Report
+## Analyses Report
 - **[RateMyProfessors Competitor Report](Competitor_Analyses/analyses_report/JiajinYi.md)**
 - **[Coursicle Competitor Report](Competitor_Analyses/analyses_report/JiayiZhang.md)**
 - **[Course Hero Competitor Report](Competitor_Analyses/analyses_report/KeCai.md)**
@@ -30,27 +30,27 @@
 - **[StudentVIP Competitor Report](Competitor_Analyses/analyses_report/PengxiaoYang.md)**
 
 ###
-### Prototype
+# Prototype
 - **[Prototype overview](Prototype/prototype.md)**
 
-# Images
-- **![Login Page](prototype/images/login.png)**
-- **![Home Dashboard – Course Selection Assistant Overview](prototype/images/search.png)**
-- **![Search Courses – Browse & Add to Planner](prototype/images/search_courses1.png)**
-- **![My Semester Planner – Drag & Drop Courses](prototype/images/my_planner.png)**
-- **![Career Mapping Dashboard](prototype/images/career.png)**
-- **![Career Path Explorer – Technology](prototype/images/career_1.png)**
+## Images
+- **![Login Page](Prototype/images/login.png)**
+- **![Home Dashboard – Course Selection Assistant Overview](Prototype/images/search.png)**
+- **![Search Courses – Browse & Add to Planner](Prototype/images/search_courses1.png)**
+- **![My Semester Planner – Drag & Drop Courses](Prototype/images/my_planner.png)**
+- **![Career Mapping Dashboard](Prototype/images/career.png)**
+- **![Career Path Explorer – Technology](Prototype/images/career_1.png)**
 - **![Course Review Form](Prototype/images/add_comment.png)**
 - **![Course Details](prototype/images/course_details.png)**
-- **![Course Reviews(Form Students)](prototype/images/students_reviews.png)**
-- **![Interest & Background Survey - Step 1: Select Interests(1)](prototype/images/interest_survey1.png)**
-- **![Interest & Background Survey – Step 1: Select Interests(2)](prototype/images/interest_survey2.png)**
-- **![Interest & Background Survey – Step 2: Set Career Goals](prototype/images/interest_survey3.png)**
-- **![Interest & Background Survey – Step 3: Academic Background](prototype/images/interest_survey4.png)**
-- **![Interest & Background Survey – Step 4: Learning Preferences](prototype/images/interest_survey5.png)**
+- **![Course Reviews(Form Students)](Prototype/images/students_reviews.png)**
+- **![Interest & Background Survey - Step 1: Select Interests(1)](Prototype/images/interest_survey1.png)**
+- **![Interest & Background Survey – Step 1: Select Interests(2)](Prototype/images/interest_survey2.png)**
+- **![Interest & Background Survey – Step 2: Set Career Goals](Prototype/images/interest_survey3.png)**
+- **![Interest & Background Survey – Step 3: Academic Background](Prototype/images/interest_survey4.png)**
+- **![Interest & Background Survey – Step 4: Learning Preferences](Prototype/images/interest_survey5.png)**
 
 ###
-### Interview
+# Interview
 # Interview – Iteration 1
 ## Jiajin Yi
 - **Week 3**
@@ -138,7 +138,7 @@
 - **[Lei Guo 2025-09-20 20:10](Interview/Iteration_2/LeiGuo/LeiGuo_2025_09_20_2010_4.md)**
 - **[Lei Guo 2025-09-21 21:45](Interview/Iteration_2/LeiGuo/LeiGuo_2025_09_21_2145_5.md)**
 
-### Pengxiao Yang
+## Pengxiao Yang
 - **[Pengxiao Yang 2025-9-17 13:20](Interview/Iteration_2/PengxiaoYang/PengxiaoYang_2025_9_17_1320_1.md)**  
 - **[pengxiao yang 2025-9-18 18:40](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_18_1840_2.md)**
 - **[pengxiao yang 2025-9-20 11:20](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_20_1120_3.md)**
