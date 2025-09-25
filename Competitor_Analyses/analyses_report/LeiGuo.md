@@ -43,22 +43,7 @@
 2. **Paywall barriers**: Access to critical content often requires subscription, discouraging some users.  
 3. **Academic integrity and copyright risks**: Some materials may involve plagiarism or copyright violations, creating reputational risks.  
 4. **Lack of structured support**: Provides raw materials without standardized tags, classifications, or explanatory insights, limiting usefulness for course planning.  
-
----
-
-## Opportunities
-1. **Partnerships with courses or universities**: Deliver compliant, officially recognized study resources.  
-2. **Quality verification mechanisms**: Peer reviews, rating systems, or expert validation to improve reliability.  
-3. **Data transformation**: Convert usage patterns into insights on course workload and difficulty to support enrollment decisions.  
-4. **Compliance-oriented course index**: Build structured and legal course-based repositories to enhance value as formal study support.  
-
----
-
-## Threats
-1. **Tighter academic integrity regulations**: Universities may block or restrict access to the platform.  
-2. **Copyright and legal risks**: Stricter global copyright enforcement could lead to takedowns or lawsuits.  
-3. **Declining willingness to pay**: As free-sharing trends grow and alternatives emerge, the sustainability of Studocu’s Freemium model may be challenged.  
-
+ 
 ---
 
 ## Australia Context & Comparison with Our MVP
