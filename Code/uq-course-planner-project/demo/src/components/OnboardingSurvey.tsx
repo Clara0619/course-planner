@@ -2,9 +2,7 @@ import { useState } from 'react';
 import { Button } from './ui/button';
 import { Card } from './ui/card';
 import { Label } from './ui/label';
-import { Input } from './ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
-import { Badge } from './ui/badge';
 import { Progress } from './ui/progress';
 import { 
   ChevronRight, 
@@ -30,8 +28,8 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
   const [formData, setFormData] = useState({
     // Step 1: Basic Info
     degree: '',
-    startYear: new Date().getFullYear() - 2,
-    currentYear: 2,
+    startYear: 2025,
+    currentYear: 1,
     
     // Step 2: Goals
     gradSemester: '',
@@ -85,7 +83,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
   };
 
   const handleComplete = () => {
-    toast.success('个人资料设置完成！正在生成智能推荐...');
+    toast.success('Profile setup complete! Generating smart recommendations...');
     
     setTimeout(() => {
       onComplete({
@@ -125,17 +123,17 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
               <GraduationCap className="w-10 h-10 text-white" />
             </div>
           </div>
-          <h2 className="text-gray-900 mb-2">欢迎使用 UQ Course Planner</h2>
+          <h2 className="text-gray-900 mb-2">Welcome to UQ Course Planner</h2>
           <p className="text-gray-600">
-            让我们花 2 分钟了解你，为你生成个性化推荐
+            Let us spend 2 minutes getting to know you to generate personalized recommendations
           </p>
         </div>
 
         {/* Progress */}
         <div className="mb-8">
           <div className="flex items-center justify-between mb-2 text-sm text-gray-600">
-            <span>步骤 {step} / {totalSteps}</span>
-            <span>{Math.round(progressPercent)}% 完成</span>
+            <span>Step {step} / {totalSteps}</span>
+            <span>{Math.round(progressPercent)}% Complete</span>
           </div>
           <Progress value={progressPercent} className="h-2" />
         </div>
@@ -150,17 +148,17 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                   <BookOpen className="w-6 h-6 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="text-gray-900">基本信息</h3>
-                  <p className="text-sm text-gray-600">告诉我们你的专业和年级</p>
+                  <h3 className="text-gray-900">Basic Information</h3>
+                  <p className="text-sm text-gray-600">Tell us about your major and year level</p>
                 </div>
               </div>
 
               <div className="space-y-4">
                 <div className="space-y-2">
-                  <Label>专业 *</Label>
+                  <Label>Major *</Label>
                   <Select value={formData.degree} onValueChange={(v) => updateField('degree', v)}>
                     <SelectTrigger>
-                      <SelectValue placeholder="选择你的专业" />
+                      <SelectValue placeholder="Select your major" />
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="Bachelor of Computer Science">
@@ -170,13 +168,10 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                         Bachelor of Information Technology
                       </SelectItem>
                       <SelectItem value="Bachelor of Engineering">
-                        Bachelor of Engineering (Software)
+                        Bachelor of Engineering
                       </SelectItem>
                       <SelectItem value="Bachelor of Science">
                         Bachelor of Science
-                      </SelectItem>
-                      <SelectItem value="Bachelor of Business">
-                        Bachelor of Business
                       </SelectItem>
                     </SelectContent>
                   </Select>
@@ -184,17 +179,26 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
 
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-2">
-                    <Label>入学年份 *</Label>
-                    <Input
-                      type="number"
-                      value={formData.startYear}
-                      onChange={(e) => updateField('startYear', parseInt(e.target.value))}
-                      min="2020"
-                      max={new Date().getFullYear()}
-                    />
+                    <Label>Enrollment Year *</Label>
+                    <Select
+                      value={formData.startYear.toString()}
+                      onValueChange={(v) => updateField('startYear', parseInt(v))}
+                    >
+                      <SelectTrigger>
+                        <SelectValue placeholder="Select enrollment year" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        <SelectItem value="2023">2023</SelectItem>
+                        <SelectItem value="2024">2024</SelectItem>
+                        <SelectItem value="2025">2025</SelectItem>
+                        <SelectItem value="2026">2026</SelectItem>
+                        <SelectItem value="2027">2027</SelectItem>
+                        <SelectItem value="2028">2028</SelectItem>
+                      </SelectContent>
+                    </Select>
                   </div>
                   <div className="space-y-2">
-                    <Label>当前年级 *</Label>
+                    <Label>Current Year *</Label>
                     <Select 
                       value={formData.currentYear.toString()} 
                       onValueChange={(v) => updateField('currentYear', parseInt(v))}
@@ -203,10 +207,10 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="1">第一年</SelectItem>
-                        <SelectItem value="2">第二年</SelectItem>
-                        <SelectItem value="3">第三年</SelectItem>
-                        <SelectItem value="4">第四年+</SelectItem>
+                        <SelectItem value="1">First Year</SelectItem>
+                        <SelectItem value="2">Second Year</SelectItem>
+                        <SelectItem value="3">Third Year</SelectItem>
+                        <SelectItem value="4">Fourth Year+</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>
@@ -223,20 +227,20 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                   <Target className="w-6 h-6 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="text-gray-900">毕业目标</h3>
-                  <p className="text-sm text-gray-600">设定你的学习计划</p>
+                  <h3 className="text-gray-900">Graduation Goals</h3>
+                  <p className="text-sm text-gray-600">Set your study plan</p>
                 </div>
               </div>
 
               <div className="space-y-4">
                 <div className="space-y-2">
-                  <Label>目标毕业学期 *</Label>
+                  <Label>Target Graduation Semester *</Label>
                   <Select 
                     value={formData.gradSemester} 
                     onValueChange={(v) => updateField('gradSemester', v)}
                   >
                     <SelectTrigger>
-                      <SelectValue placeholder="选择目标毕业学期" />
+                      <SelectValue placeholder="Select target graduation semester" />
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="2025-S2">2025 Semester 2</SelectItem>
@@ -250,7 +254,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
 
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">
-                    <Label>每周可学习小时数</Label>
+                    <Label>Weekly Study Hours Available</Label>
                     <span className="text-purple-600">{formData.weeklyCapacity}h</span>
                   </div>
                   <input
@@ -263,13 +267,13 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                     className="w-full"
                   />
                   <div className="flex justify-between text-xs text-gray-500">
-                    <span>15h (轻松)</span>
-                    <span>50h (高强度)</span>
+                    <span>15h (Light)</span>
+                    <span>50h (High Intensity)</span>
                   </div>
                 </div>
 
                 <div className="space-y-3 pt-4 border-t">
-                  <Label>特殊计划</Label>
+                  <Label>Special Plans</Label>
                   <div className="space-y-2">
                     <label className="flex items-center gap-3 cursor-pointer p-3 rounded-lg hover:bg-gray-50">
                       <input
@@ -279,8 +283,8 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                         className="w-4 h-4 rounded border-gray-300"
                       />
                       <div>
-                        <p className="text-sm text-gray-900">计划实习/Gap Year</p>
-                        <p className="text-xs text-gray-500">会为你预留学期</p>
+                        <p className="text-sm text-gray-900">Planned Internship/Gap Year</p>
+                        <p className="text-xs text-gray-500">Will reserve semesters for you</p>
                       </div>
                     </label>
                     <label className="flex items-center gap-3 cursor-pointer p-3 rounded-lg hover:bg-gray-50">
@@ -291,8 +295,8 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                         className="w-4 h-4 rounded border-gray-300"
                       />
                       <div>
-                        <p className="text-sm text-gray-900">计划海外交换</p>
-                        <p className="text-xs text-gray-500">推荐提前修完先修课</p>
+                        <p className="text-sm text-gray-900">Planned Overseas Exchange</p>
+                        <p className="text-xs text-gray-500">Recommend completing prerequisites early</p>
                       </div>
                     </label>
                   </div>
@@ -309,18 +313,18 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                   <Zap className="w-6 h-6 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="text-gray-900">学习偏好</h3>
-                  <p className="text-sm text-gray-600">帮助我们推荐更适合你的课程</p>
+                  <h3 className="text-gray-900">Learning Preferences</h3>
+                  <p className="text-sm text-gray-600">Help us recommend courses that better suit you</p>
                 </div>
               </div>
 
               <div className="space-y-6">
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">
-                    <Label>课程类型偏好</Label>
+                    <Label>Course Type Preference</Label>
                     <span className="text-sm text-gray-600">
-                      {formData.theoryVsPractice < 40 ? '偏理论' : 
-                       formData.theoryVsPractice > 60 ? '偏实践' : '均衡'}
+                      {formData.theoryVsPractice < 40 ? 'Theory-focused' : 
+                       formData.theoryVsPractice > 60 ? 'Practice-focused' : 'Balanced'}
                     </span>
                   </div>
                   <input
@@ -333,13 +337,13 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                     className="w-full"
                   />
                   <div className="flex justify-between text-xs text-gray-500">
-                    <span>📚 纯理论</span>
-                    <span>💻 纯实践</span>
+                    <span>📚 Pure Theory</span>
+                    <span>💻 Pure Practice</span>
                   </div>
                 </div>
 
                 <div className="space-y-2">
-                  <Label>工作量承受能力</Label>
+                    <Label>Workload Tolerance</Label>
                   <div className="grid grid-cols-3 gap-3">
                     {['low', 'medium', 'high'].map(level => (
                       <button
@@ -358,7 +362,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                             {level === 'low' ? '🌱' : level === 'medium' ? '⚡' : '🚀'}
                           </div>
                           <p className="text-sm">
-                            {level === 'low' ? '轻松' : level === 'medium' ? '中等' : '高强度'}
+                            {level === 'low' ? 'Light' : level === 'medium' ? 'Medium' : 'High Intensity'}
                           </p>
                         </div>
                       </button>
@@ -367,7 +371,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                 </div>
 
                 <div className="space-y-2">
-                  <Label>组队项目态度</Label>
+                    <Label>Group Project Attitude</Label>
                   <div className="grid grid-cols-3 gap-3">
                     {['avoid', 'neutral', 'prefer'].map(pref => (
                       <button
@@ -386,7 +390,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                             {pref === 'avoid' ? '🙅' : pref === 'neutral' ? '🤷' : '🤝'}
                           </div>
                           <p className="text-sm">
-                            {pref === 'avoid' ? '避免' : pref === 'neutral' ? '无所谓' : '喜欢'}
+                            {pref === 'avoid' ? 'Avoid' : pref === 'neutral' ? 'Neutral' : 'Prefer'}
                           </p>
                         </div>
                       </button>
@@ -405,20 +409,20 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                   <Target className="w-6 h-6 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="text-gray-900">职业目标</h3>
-                  <p className="text-sm text-gray-600">帮我们推荐对职业发展有帮助的课程</p>
+                  <h3 className="text-gray-900">Career Goals</h3>
+                  <p className="text-sm text-gray-600">Help us recommend courses that benefit career development</p>
                 </div>
               </div>
 
               <div className="space-y-4">
                 <div className="space-y-2">
-                  <Label>目标职位 *</Label>
+                  <Label>Target Position *</Label>
                   <Select 
                     value={formData.careerRole} 
                     onValueChange={(v) => updateField('careerRole', v)}
                   >
                     <SelectTrigger>
-                      <SelectValue placeholder="选择你的目标职位" />
+                      <SelectValue placeholder="Select your target position" />
                     </SelectTrigger>
                     <SelectContent>
                       <SelectItem value="software-engineer">Software Engineer</SelectItem>
@@ -428,27 +432,27 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                       <SelectItem value="product-manager">Product Manager</SelectItem>
                       <SelectItem value="researcher">Research Scientist</SelectItem>
                       <SelectItem value="consultant">IT Consultant</SelectItem>
-                      <SelectItem value="unsure">还不确定</SelectItem>
+                      <SelectItem value="unsure">Not sure yet</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
 
                 <div className="space-y-2">
-                  <Label>目标行业</Label>
+                  <Label>Target Industry</Label>
                   <Select 
                     value={formData.careerIndustry} 
                     onValueChange={(v) => updateField('careerIndustry', v)}
                   >
                     <SelectTrigger>
-                      <SelectValue placeholder="选择目标行业" />
+                      <SelectValue placeholder="Select target industry" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="tech">科技公司</SelectItem>
-                      <SelectItem value="finance">金融科技</SelectItem>
-                      <SelectItem value="consulting">咨询</SelectItem>
-                      <SelectItem value="startup">创业公司</SelectItem>
-                      <SelectItem value="research">学术研究</SelectItem>
-                      <SelectItem value="government">政府/公共部门</SelectItem>
+                      <SelectItem value="tech">Technology Companies</SelectItem>
+                      <SelectItem value="finance">Fintech</SelectItem>
+                      <SelectItem value="consulting">Consulting</SelectItem>
+                      <SelectItem value="startup">Startups</SelectItem>
+                      <SelectItem value="research">Academic Research</SelectItem>
+                      <SelectItem value="government">Government/Public Sector</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -464,8 +468,8 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                   <Calendar className="w-6 h-6 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="text-gray-900">兴趣领域</h3>
-                  <p className="text-sm text-gray-600">选择你感兴趣的方向（多选）</p>
+                  <h3 className="text-gray-900">Interest Areas</h3>
+                  <p className="text-sm text-gray-600">Select areas of interest (multiple selection)</p>
                 </div>
               </div>
 
@@ -504,14 +508,14 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                 {formData.interests.length > 0 && (
                   <div className="p-4 bg-purple-50 rounded-lg">
                     <p className="text-sm text-purple-900">
-                      ✨ 已选择 {formData.interests.length} 个兴趣方向，我们会据此推荐相关课程！
+                      ✨ Selected {formData.interests.length} interest areas, we will recommend relevant courses based on this!
                     </p>
                   </div>
                 )}
               </div>
 
               <div className="pt-4 border-t space-y-3">
-                <Label>已完成的核心课程（可选）</Label>
+                <Label>Completed Core Courses (Optional)</Label>
                 <div className="flex flex-wrap gap-2">
                   {['CSSE1001', 'MATH1051', 'INFS1200', 'CSSE2010', 'MATH1061'].map(course => (
                     <button
@@ -542,7 +546,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                 className="flex-1"
               >
                 <ChevronLeft className="w-4 h-4 mr-2" />
-                上一步
+                Previous
               </Button>
             )}
             <Button
@@ -553,11 +557,11 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
               {step === totalSteps ? (
                 <>
                   <Check className="w-4 h-4 mr-2" />
-                  完成设置
+                  Complete Setup
                 </>
               ) : (
                 <>
-                  下一步
+                  Next
                   <ChevronRight className="w-4 h-4 ml-2" />
                 </>
               )}
@@ -571,7 +575,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
             onClick={handleComplete}
             className="text-sm text-gray-500 hover:text-gray-700"
           >
-            跳过，稍后设置
+            Skip, set up later
           </button>
         </div>
       </div>

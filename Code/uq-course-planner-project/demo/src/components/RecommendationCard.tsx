@@ -2,6 +2,8 @@ import { Card } from './ui/card';
 import { Badge } from './ui/badge';
 import { Button } from './ui/button';
 import { Lightbulb, Plus } from 'lucide-react';
+import { toast } from 'sonner';
+import { addToPlanningInbox } from '../lib/planBridge';
 import type { Course } from '../lib/mockData';
 
 interface RecommendationCardProps {
@@ -19,7 +21,7 @@ export function RecommendationCard({ course, fillsSkills, targetRole }: Recommen
             <h4 className="text-gray-900">{course.code}</h4>
             <p className="text-sm text-gray-600">{course.name}</p>
           </div>
-          <Badge variant="outline">{course.credits} 学分</Badge>
+          <Badge variant="outline">{course.credits} credits</Badge>
         </div>
 
         <div className="p-3 bg-purple-50 border border-purple-200 rounded-lg">
@@ -27,15 +29,15 @@ export function RecommendationCard({ course, fillsSkills, targetRole }: Recommen
             <Lightbulb className="w-4 h-4 text-purple-600 mt-0.5 flex-shrink-0" />
             <div className="text-sm space-y-1">
               <p className="text-purple-900">
-                <strong>为什么学:</strong>
+                <strong>Why study:</strong>
               </p>
               <ul className="text-purple-700 space-y-0.5 ml-4 list-disc">
-                <li>填补 {fillsSkills.length} 项技能缺口: {fillsSkills.slice(0, 2).join(', ')}</li>
+                <li>Fills {fillsSkills.length} skill gaps: {fillsSkills.slice(0, 2).join(', ')}</li>
                 {course.impactIndex && (
-                  <li>历届 {course.impactIndex}% 学长任职 {targetRole}</li>
+                  <li>Previous {course.impactIndex}% of peers work as {targetRole}</li>
                 )}
                 {course.prerequisites.length > 0 && (
-                  <li>是后续高阶课程的先修</li>
+                  <li>Prerequisite for advanced courses</li>
                 )}
               </ul>
             </div>
@@ -50,9 +52,22 @@ export function RecommendationCard({ course, fillsSkills, targetRole }: Recommen
           ))}
         </div>
 
-        <Button className="w-full" variant="outline" size="sm">
+        <Button 
+          className="w-full" 
+          variant="outline" 
+          size="sm"
+          onClick={() => {
+            if (addToPlanningInbox(course)) {
+              toast.success('Added to planning inbox', {
+                description: 'Go to planning page to view and assign'
+              });
+            } else {
+              toast.error('Failed to add, please try again');
+            }
+          }}
+        >
           <Plus className="w-4 h-4 mr-2" />
-          添加到学习计划
+          Add to Study Plan
         </Button>
       </div>
     </Card>

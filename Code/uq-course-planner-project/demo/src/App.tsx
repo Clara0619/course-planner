@@ -1,48 +1,128 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { LoginPage } from './components/LoginPage';
 import { OnboardingSurvey } from './components/OnboardingSurvey';
-import { CourseExplorer } from './components/CourseExplorer';
-import { PathPlanner } from './components/PathPlanner';
-import { CareerMapper } from './components/CareerMapper';
-import { UserProfile } from './components/UserProfile';
-import { SmartRecommendations } from './components/SmartRecommendations';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './components/ui/tabs';
-import { GraduationCap, Map, Target, User, Sparkles } from 'lucide-react';
+import { Button } from './components/ui/button';
+import { GraduationCap, Map, Target, User, Sparkles, LogOut, Loader2 } from 'lucide-react';
 import { Toaster } from './components/ui/sonner';
+import { toast } from 'sonner';
+
+// Lazy load large components to improve initial loading performance
+const CourseExplorer = lazy(() => import('./components/CourseExplorer').then(m => ({ default: m.CourseExplorer })));
+const PathPlanner = lazy(() => import('./components/PathPlanner').then(m => ({ default: m.PathPlanner })));
+const CareerMapper = lazy(() => import('./components/CareerMapper').then(m => ({ default: m.CareerMapper })));
+const UserProfile = lazy(() => import('./components/UserProfile').then(m => ({ default: m.UserProfile })));
+const SmartRecommendations = lazy(() => import('./components/SmartRecommendations').then(m => ({ default: m.SmartRecommendations })));
+
+// Loading indicator component
+const LoadingFallback = () => (
+  <div className="flex items-center justify-center min-h-[400px]">
+    <div className="text-center">
+      <Loader2 className="w-8 h-8 text-purple-600 animate-spin mx-auto mb-2" />
+      <p className="text-gray-600">Loading...</p>
+    </div>
+  </div>
+);
 
 export default function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [hasCompletedSurvey, setHasCompletedSurvey] = useState(false);
   const [activeTab, setActiveTab] = useState('recommendations');
   const [userProfile, setUserProfile] = useState<any>(null);
+  const [isLoading, setIsLoading] = useState(true);
+  const [currentPath, setCurrentPath] = useState<any>(null);
 
-  // Check for existing session
+  // Auto login - restore session from localStorage
   useEffect(() => {
-    const savedProfile = localStorage.getItem('uq_planner_profile');
-    if (savedProfile) {
-      const profile = JSON.parse(savedProfile);
-      setUserProfile(profile);
-      setIsLoggedIn(true);
-      setHasCompletedSurvey(true);
+    try {
+      const savedProfile = localStorage.getItem('uq_planner_profile');
+      if (savedProfile) {
+        const profile = JSON.parse(savedProfile);
+        setUserProfile(profile);
+        setIsLoggedIn(true);
+        setHasCompletedSurvey(true);
+        // Initialize default path
+        setCurrentPath({
+          semesters: [
+            { name: '2025 Semester 1', courses: [] },
+            { name: '2025 Semester 2', courses: [] },
+            { name: '2026 Semester 1', courses: [] },
+            { name: '2026 Semester 2', courses: [] }
+          ]
+        });
+      }
+    } catch (error) {
+      console.error('Failed to restore session:', error);
+      // Clean up corrupted data
+      localStorage.removeItem('uq_planner_profile');
+    } finally {
+      setIsLoading(false);
     }
   }, []);
 
   const handleLogin = (email: string, studentId: string) => {
     setIsLoggedIn(true);
     setUserProfile({ email, studentId });
+    // 初始化默认路径
+    setCurrentPath({
+      semesters: [
+        { name: '2025 Semester 1', courses: [] },
+        { name: '2025 Semester 2', courses: [] },
+        { name: '2026 Semester 1', courses: [] },
+        { name: '2026 Semester 2', courses: [] }
+      ]
+    });
   };
 
   const handleSurveyComplete = (profile: any) => {
     setUserProfile(profile);
     setHasCompletedSurvey(true);
+    // 初始化默认路径
+    setCurrentPath({
+      semesters: [
+        { name: '2025 Semester 1', courses: [] },
+        { name: '2025 Semester 2', courses: [] },
+        { name: '2026 Semester 1', courses: [] },
+        { name: '2026 Semester 2', courses: [] }
+      ]
+    });
     // Save to localStorage
     localStorage.setItem('uq_planner_profile', JSON.stringify(profile));
   };
 
   const handleProfileUpdate = (updatedProfile: any) => {
-    setUserProfile(updatedProfile);
-    localStorage.setItem('uq_planner_profile', JSON.stringify(updatedProfile));
+    try {
+      setUserProfile(updatedProfile);
+      localStorage.setItem('uq_planner_profile', JSON.stringify(updatedProfile));
+    } catch (error) {
+      console.error('Failed to save profile:', error);
+      toast.error('Save failed, please try again');
+    }
   };
+
+  const handleLogout = () => {
+    // Clear localStorage
+    localStorage.removeItem('uq_planner_profile');
+    // Reset state
+    setIsLoggedIn(false);
+    setHasCompletedSurvey(false);
+    setUserProfile(null);
+    setActiveTab('recommendations');
+    // Show success message
+    toast.success('Successfully logged out');
+  };
+
+  // Show loading state
+  if (isLoading) {
+    return (
+      <div className="flex items-center justify-center min-h-screen bg-gray-50">
+        <div className="text-center">
+          <Loader2 className="w-12 h-12 text-purple-600 animate-spin mx-auto mb-4" />
+          <p className="text-gray-600">Loading...</p>
+        </div>
+      </div>
+    );
+  }
 
   // Show login page
   if (!isLoggedIn) {
@@ -91,6 +171,15 @@ export default function App() {
                   {userProfile.email.charAt(0).toUpperCase()}
                 </span>
               </div>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={handleLogout}
+                className="flex items-center gap-2"
+              >
+                <LogOut className="w-4 h-4" />
+                <span className="hidden sm:inline">Logout</span>
+              </Button>
             </div>
           </div>
         </div>
@@ -102,47 +191,65 @@ export default function App() {
           <TabsList className="grid w-full max-w-3xl mx-auto grid-cols-5">
             <TabsTrigger value="recommendations" className="flex items-center gap-2">
               <Sparkles className="w-4 h-4" />
-              <span className="hidden sm:inline">推荐</span>
+              <span className="hidden sm:inline">Recommendations</span>
             </TabsTrigger>
             <TabsTrigger value="explore" className="flex items-center gap-2">
               <GraduationCap className="w-4 h-4" />
-              <span className="hidden sm:inline">探索</span>
+              <span className="hidden sm:inline">Explore</span>
             </TabsTrigger>
             <TabsTrigger value="planner" className="flex items-center gap-2">
               <Map className="w-4 h-4" />
-              <span className="hidden sm:inline">规划</span>
+              <span className="hidden sm:inline">Planner</span>
             </TabsTrigger>
             <TabsTrigger value="career" className="flex items-center gap-2">
               <Target className="w-4 h-4" />
-              <span className="hidden sm:inline">职业</span>
+              <span className="hidden sm:inline">Career</span>
             </TabsTrigger>
             <TabsTrigger value="profile" className="flex items-center gap-2">
               <User className="w-4 h-4" />
-              <span className="hidden sm:inline">设置</span>
+              <span className="hidden sm:inline">Settings</span>
             </TabsTrigger>
           </TabsList>
 
           <TabsContent value="recommendations" className="space-y-6">
-            <SmartRecommendations userProfile={userProfile} />
+            <Suspense fallback={<LoadingFallback />}>
+              <SmartRecommendations userProfile={userProfile} />
+            </Suspense>
           </TabsContent>
 
           <TabsContent value="explore" className="space-y-6">
-            <CourseExplorer completedCourses={userProfile.completedCourses || []} />
+            <Suspense fallback={<LoadingFallback />}>
+              <CourseExplorer 
+                completedCourses={userProfile.completedCourses || []} 
+                userProfile={userProfile}
+                currentPath={currentPath}
+              />
+            </Suspense>
           </TabsContent>
 
           <TabsContent value="planner" className="space-y-6">
-            <PathPlanner userProfile={userProfile} />
+            <Suspense fallback={<LoadingFallback />}>
+              <PathPlanner 
+                userProfile={userProfile} 
+                onPathChange={setCurrentPath}
+              />
+            </Suspense>
           </TabsContent>
 
           <TabsContent value="career" className="space-y-6">
-            <CareerMapper completedCourses={userProfile.completedCourses || []} />
+            <Suspense fallback={<LoadingFallback />}>
+              <CareerMapper completedCourses={userProfile.completedCourses || []} />
+            </Suspense>
           </TabsContent>
 
           <TabsContent value="profile" className="space-y-6">
-            <UserProfile 
-              profile={userProfile} 
-              onUpdate={handleProfileUpdate}
-            />
+            <Suspense fallback={<LoadingFallback />}>
+              <UserProfile 
+                profile={userProfile} 
+                onUpdate={handleProfileUpdate}
+                onLogout={handleLogout}
+              />
+            </Suspense>
           </TabsContent>
         </Tabs>
       </main>

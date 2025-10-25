@@ -19,12 +19,12 @@ export function CourseFilters({ filters, onFiltersChange }: FiltersProps) {
   return (
     <Card className="p-4 space-y-6 sticky top-24">
       <div>
-        <h3 className="text-gray-900 mb-4">筛选条件</h3>
+        <h3 className="text-gray-900 mb-4">Filter Conditions</h3>
       </div>
 
       {/* Semester */}
       <div className="space-y-2">
-        <Label>开设学期</Label>
+        <Label>Offering Semester</Label>
         <Select 
           value={filters.semester} 
           onValueChange={(value) => onFiltersChange({ ...filters, semester: value })}
@@ -33,7 +33,7 @@ export function CourseFilters({ filters, onFiltersChange }: FiltersProps) {
             <SelectValue />
           </SelectTrigger>
           <SelectContent>
-            <SelectItem value="all">全部</SelectItem>
+            <SelectItem value="all">All</SelectItem>
             <SelectItem value="S1">Semester 1</SelectItem>
             <SelectItem value="S2">Semester 2</SelectItem>
             <SelectItem value="Summer">Summer</SelectItem>
@@ -44,7 +44,7 @@ export function CourseFilters({ filters, onFiltersChange }: FiltersProps) {
       {/* Weekly Hours */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <Label>周学时</Label>
+          <Label>Weekly Hours</Label>
           <span className="text-sm text-gray-600">
             {filters.weeklyHours[0]}h - {filters.weeklyHours[1]}h
           </span>
@@ -61,7 +61,7 @@ export function CourseFilters({ filters, onFiltersChange }: FiltersProps) {
       {/* Assignment Density */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <Label>作业密度</Label>
+          <Label>Assignment Density</Label>
           <span className="text-sm text-gray-600">
             {filters.assignmentDensity[0]} - {filters.assignmentDensity[1]} ⭐
           </span>
@@ -78,7 +78,7 @@ export function CourseFilters({ filters, onFiltersChange }: FiltersProps) {
       {/* Exam Weight */}
       <div className="space-y-3">
         <div className="flex items-center justify-between">
-          <Label>考试占比</Label>
+          <Label>Exam Weight</Label>
           <span className="text-sm text-gray-600">
             {filters.examWeight[0]}% - {filters.examWeight[1]}%
           </span>
@@ -102,7 +102,7 @@ export function CourseFilters({ filters, onFiltersChange }: FiltersProps) {
           }
         />
         <Label htmlFor="prereqs" className="cursor-pointer">
-          仅显示已满足先修的课程
+          Only show courses with prerequisites met
         </Label>
       </div>
     </Card>

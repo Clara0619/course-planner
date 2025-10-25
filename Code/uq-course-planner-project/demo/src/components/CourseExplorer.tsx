@@ -7,9 +7,11 @@ import { mockCourses } from '../lib/mockData';
 
 interface CourseExplorerProps {
   completedCourses: string[];
+  userProfile?: any;
+  currentPath?: { semesters: Array<{ name: string; courses: Array<{ code: string; name: string }> }> };
 }
 
-export function CourseExplorer({ completedCourses }: CourseExplorerProps) {
+export function CourseExplorer({ completedCourses, userProfile, currentPath }: CourseExplorerProps) {
   const [searchQuery, setSearchQuery] = useState('');
   const [filters, setFilters] = useState({
     semester: 'all',
@@ -51,9 +53,9 @@ export function CourseExplorer({ completedCourses }: CourseExplorerProps) {
     <div className="space-y-6">
       {/* Header */}
       <div>
-        <h2 className="text-gray-900 mb-2">课程探索</h2>
+        <h2 className="text-gray-900 mb-2">Course Explorer</h2>
         <p className="text-gray-600">
-          浏览课程信息，对比官方数据与学长反馈
+          Browse course information, compare official data with peer feedback
         </p>
       </div>
 
@@ -62,7 +64,7 @@ export function CourseExplorer({ completedCourses }: CourseExplorerProps) {
         <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5" />
         <Input
           type="text"
-          placeholder="搜索课程代码或名称..."
+          placeholder="Search course code or name..."
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           className="pl-10"
@@ -78,7 +80,7 @@ export function CourseExplorer({ completedCourses }: CourseExplorerProps) {
         <div className="lg:col-span-3 space-y-4">
           <div className="flex items-center justify-between">
             <p className="text-gray-600">
-              找到 <span className="text-purple-600">{filteredCourses.length}</span> 门课程
+              Found <span className="text-purple-600">{filteredCourses.length}</span> courses
             </p>
             <p className="text-sm text-gray-500">
               0.{Math.floor(Math.random() * 3)}s
@@ -91,14 +93,16 @@ export function CourseExplorer({ completedCourses }: CourseExplorerProps) {
                 key={course.code} 
                 course={course}
                 isCompleted={completedCourses.includes(course.code)}
+                userProfile={userProfile}
+                currentPath={currentPath}
               />
             ))}
           </div>
 
           {filteredCourses.length === 0 && (
             <div className="text-center py-12">
-              <p className="text-gray-500">没有找到符合条件的课程</p>
-              <p className="text-sm text-gray-400 mt-2">试试调整筛选条件</p>
+              <p className="text-gray-500">No courses found matching the criteria</p>
+              <p className="text-sm text-gray-400 mt-2">Try adjusting the filter conditions</p>
             </div>
           )}
         </div>
