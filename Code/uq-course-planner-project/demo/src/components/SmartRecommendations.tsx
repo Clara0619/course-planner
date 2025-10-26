@@ -52,8 +52,12 @@ export function SmartRecommendations({
         const workloadTolerance = userProfile.workloadTolerance || "medium";
         const theoryPractice = userProfile.theoryVsPractice ?? 50;
         const groupworkPref = userProfile.groupworkPreference || "neutral";
-        const currentYear = userProfile.currentYear || 1;
-        const weeklyCapacity = userProfile.weeklyCapacity || 30;
+        // Convert currentYear to number (handle both string "Year 1" and number 1)
+        const currentYearRaw = userProfile.currentYear || 1;
+        const currentYear = typeof currentYearRaw === 'number' 
+            ? currentYearRaw 
+            : parseInt(currentYearRaw.toString().match(/\d+/)?.[0] || "1");
+        const weeklyCapacity = userProfile.weeklyCapacity || 55;
         const degree = userProfile.degree || "";
         const gradSemester = userProfile.gradSemester || "";
 
@@ -363,7 +367,7 @@ export function SmartRecommendations({
                             ⏰ Weekly Study Hours
                         </p>
                         <p className="text-[13px] text-gray-900 font-semibold">
-                            {userProfile.weeklyCapacity || 25}h/week
+                            {userProfile.weeklyCapacity || 55}h/week
                         </p>
                     </div>
                 </div>

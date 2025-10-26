@@ -33,7 +33,7 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
     
     // Step 2: Goals
     gradSemester: '',
-    weeklyCapacity: 30,
+    weeklyCapacity: 55,
     hasInternship: false,
     hasExchange: false,
     
@@ -259,16 +259,16 @@ export function OnboardingSurvey({ userEmail, onComplete }: OnboardingSurveyProp
                   </div>
                   <input
                     type="range"
-                    min="15"
-                    max="50"
+                    min="30"
+                    max="80"
                     step="5"
                     value={formData.weeklyCapacity}
                     onChange={(e) => updateField('weeklyCapacity', parseInt(e.target.value))}
                     className="w-full"
                   />
                   <div className="flex justify-between text-xs text-gray-500">
-                    <span>15h (Light)</span>
-                    <span>50h (High Intensity)</span>
+                    <span>30h (Light)</span>
+                    <span>80h (High Intensity)</span>
                   </div>
                 </div>
 
