@@ -19,14 +19,14 @@ export function SkillGapRadar({ requiredSkills, acquiredSkills }: SkillGapRadarP
         <PolarAngleAxis dataKey="skill" tick={{ fontSize: 11 }} />
         <PolarRadiusAxis angle={90} domain={[0, 100]} tick={false} />
         <Radar
-          name="所需技能"
+          name="Required Skills"
           dataKey="required"
           stroke="#8b5cf6"
           fill="#8b5cf6"
           fillOpacity={0.3}
         />
         <Radar
-          name="已掌握"
+          name="Acquired"
           dataKey="acquired"
           stroke="#10b981"
           fill="#10b981"

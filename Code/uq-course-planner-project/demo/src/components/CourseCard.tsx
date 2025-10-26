@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Card } from './ui/card';
 import { Badge } from './ui/badge';
 import { Button } from './ui/button';
 import { Progress } from './ui/progress';
+import { Alert, AlertDescription } from './ui/alert';
 import { 
   Clock, 
   FileText, 
@@ -13,25 +14,92 @@ import {
   Star,
   AlertCircle,
   CheckCircle2,
-  TrendingUp
+  TrendingUp,
+  Plus,
+  AlertTriangle
 } from 'lucide-react';
 import { WorkloadTagWidget } from './WorkloadTagWidget';
 import { AssessmentVisualization } from './AssessmentVisualization';
+import { checkCourseConflicts, getRecommendedSemesters } from '../lib/conflictDetector';
+import { addToPlanningInbox } from '../lib/planBridge';
+import { toast } from 'sonner';
 import type { Course } from '../lib/mockData';
 
 interface CourseCardProps {
   course: Course;
   isCompleted?: boolean;
+  userProfile?: any;
+  currentPath?: { semesters: Array<{ name: string; courses: Array<{ code: string; name: string }> }> };
 }
 
-export function CourseCard({ course, isCompleted }: CourseCardProps) {
+export function CourseCard({ course, isCompleted, userProfile, currentPath }: CourseCardProps) {
   const [isExpanded, setIsExpanded] = useState(false);
   const [showTagWidget, setShowTagWidget] = useState(false);
   const [showPeerDataDetails, setShowPeerDataDetails] = useState(false);
   const [userExperiences, setUserExperiences] = useState<any[]>([]);
+  const [showAddToPlan, setShowAddToPlan] = useState(false);
+  const [conflictCheck, setConflictCheck] = useState<any>(null);
+  const [selectedSemester, setSelectedSemester] = useState<string>('');
+
 
   const handleExperienceSubmit = (experience: any) => {
     setUserExperiences(prev => [experience, ...prev]);
+  };
+
+  const handleAddToPlan = () => {
+    console.log('Add to plan clicked:', {
+      courseCode: course.code,
+      isCompleted,
+      hasUserProfile: !!userProfile,
+      hasCurrentPath: !!currentPath
+    });
+
+    // If course is completed, show prompt
+    if (isCompleted) {
+      toast.info('This course is already completed, no need to add to plan');
+      return;
+    }
+
+    // Check conflicts (but don't prevent adding)
+    let conflicts = null;
+    if (userProfile && currentPath) {
+      const recommendedSemesters = getRecommendedSemesters(course, currentPath, userProfile.completedCourses || []);
+      if (recommendedSemesters.length > 0) {
+        const firstRecommended = recommendedSemesters[0];
+        conflicts = checkCourseConflicts(
+          course, 
+          firstRecommended, 
+          currentPath, 
+          userProfile.completedCourses || [], 
+          userProfile.weeklyCapacity || 40
+        );
+      }
+    }
+
+    setConflictCheck(conflicts);
+    setShowAddToPlan(true);
+  };
+
+  const confirmAddToPlan = () => {
+    if (!selectedSemester) {
+      toast.error('Please select a semester first');
+      return;
+    }
+
+    // Create course object with semester information
+    const courseWithSemester = {
+      ...course,
+      targetSemester: selectedSemester
+    };
+
+    if (addToPlanningInbox(courseWithSemester)) {
+      toast.success(`Added ${course.code} to ${selectedSemester}`);
+      setShowAddToPlan(false);
+      setConflictCheck(null);
+      setSelectedSemester('');
+    } else {
+      toast.error('Failed to add, please try again');
+    }
   };
 
   // Combine original experiences with user submitted ones
@@ -48,10 +116,10 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
               {isCompleted && (
                 <Badge variant="secondary" className="bg-green-100 text-green-700">
                   <CheckCircle2 className="w-3 h-3 mr-1" />
-                  已完成
+                  Completed
                 </Badge>
               )}
-              <Badge variant="outline">{course.credits} 学分</Badge>
+              <Badge variant="outline">{course.credits} credits</Badge>
             </div>
             <p className="text-gray-700 mb-2">{course.name}</p>
             <p className="text-sm text-gray-600">{course.description}</p>
@@ -62,19 +130,19 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 bg-gray-50 rounded-lg">
           {/* Official Data */}
           <div className="space-y-2">
-            <p className="text-sm text-gray-700">📋 官方数据</p>
+            <p className="text-sm text-gray-700">📋 Official Data</p>
             <div className="space-y-1 text-sm">
               <div className="flex items-center justify-between">
-                <span className="text-gray-600">学分</span>
+                <span className="text-gray-600">Credits</span>
                 <span className="text-gray-900">{course.credits}</span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-gray-600">开设学期</span>
+                <span className="text-gray-600">Offering Semesters</span>
                 <span className="text-gray-900">{course.offeringSemesters.join(', ')}</span>
               </div>
               {course.prerequisites.length > 0 && (
                 <div className="flex items-start justify-between">
-                  <span className="text-gray-600">先修</span>
+                  <span className="text-gray-600">Prerequisites</span>
                   <span className="text-gray-900 text-right">
                     {course.prerequisites.join(', ')}
                   </span>
@@ -86,7 +154,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
           {/* Peer Data */}
           <div className="space-y-2">
             <div className="flex items-center justify-between">
-              <p className="text-sm text-gray-700">👥 学长反馈</p>
+              <p className="text-sm text-gray-700">👥 Peer Feedback</p>
               <div className="flex items-center gap-2">
                 <Badge variant="secondary" className="text-xs">
                   n={course.peerData.sampleSize}
@@ -97,20 +165,20 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
                   onClick={() => setShowPeerDataDetails(!showPeerDataDetails)}
                   className="h-6 px-2 text-xs"
                 >
-                  {showPeerDataDetails ? '收起详情' : '查看详情'}
+                  {showPeerDataDetails ? 'Hide Details' : 'View Details'}
                 </Button>
               </div>
             </div>
             <div className="space-y-2">
               <div className="flex items-center gap-2">
                 <Clock className="w-4 h-4 text-gray-500" />
-                <span className="text-sm text-gray-600">周学时</span>
+                <span className="text-sm text-gray-600">Weekly Hours</span>
                 <span className="ml-auto text-sm">{course.peerData.weeklyHours}h</span>
                 <Progress value={course.peerData.weeklyHours * 2.5} className="w-16 h-2" />
               </div>
               <div className="flex items-center gap-2">
                 <FileText className="w-4 h-4 text-gray-500" />
-                <span className="text-sm text-gray-600">作业密度</span>
+                <span className="text-sm text-gray-600">Assignment Density</span>
                 <div className="ml-auto flex gap-0.5">
                   {[...Array(5)].map((_, i) => (
                     <Star 
@@ -122,7 +190,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
               </div>
               <div className="flex items-center gap-2">
                 <Users className="w-4 h-4 text-gray-500" />
-                <span className="text-sm text-gray-600">组工强度</span>
+                <span className="text-sm text-gray-600">Group Work Intensity</span>
                 <div className="ml-auto flex gap-0.5">
                   {[...Array(5)].map((_, i) => (
                     <Star 
@@ -134,7 +202,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
               </div>
               <div className="flex items-center gap-2">
                 <BookOpen className="w-4 h-4 text-gray-500" />
-                <span className="text-sm text-gray-600">理论/实践</span>
+                <span className="text-sm text-gray-600">Theory/Practice</span>
                 <span className="ml-auto text-sm">
                   {course.peerData.theoryPracticeRatio}%/{100 - course.peerData.theoryPracticeRatio}%
                 </span>
@@ -144,19 +212,19 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
             {/* Detailed Peer Data */}
             {showPeerDataDetails && (
               <div className="mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200">
-                <h4 className="text-sm font-medium text-gray-900 mb-3">📊 详细学长数据</h4>
+                <h4 className="text-sm font-medium text-gray-900 mb-3">📊 Detailed Peer Data</h4>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600">样本数量</span>
-                      <span className="font-medium">{course.peerData.sampleSize} 位学长</span>
+                      <span className="text-gray-600">Sample Size</span>
+                      <span className="font-medium">{course.peerData.sampleSize} peers</span>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600">数据更新时间</span>
+                      <span className="text-gray-600">Last Updated</span>
                       <span className="font-medium">{course.peerData.lastUpdated}</span>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600">周学时范围</span>
+                      <span className="text-gray-600">Weekly Hours Range</span>
                       <span className="font-medium">
                         {Math.max(0, course.peerData.weeklyHours - 5)}-{course.peerData.weeklyHours + 5}h
                       </span>
@@ -164,7 +232,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
                   </div>
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600">考试难度</span>
+                      <span className="text-gray-600">Exam Difficulty</span>
                       <div className="flex gap-0.5">
                         {[...Array(5)].map((_, i) => (
                           <Star 
@@ -175,7 +243,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
                       </div>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600">理论实践比例</span>
+                      <span className="text-gray-600">Theory/Practice Ratio</span>
                       <div className="flex items-center gap-2">
                         <div className="w-16 h-2 bg-gray-200 rounded-full overflow-hidden">
                           <div 
@@ -184,15 +252,15 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
                           />
                         </div>
                         <span className="text-xs text-gray-500">
-                          {course.peerData.theoryPracticeRatio}% 理论
+                          {course.peerData.theoryPracticeRatio}% Theory
                         </span>
                       </div>
                     </div>
                     <div className="flex items-center justify-between">
-                      <span className="text-gray-600">作业密度评级</span>
+                      <span className="text-gray-600">Assignment Density Rating</span>
                       <span className="font-medium">
-                        {course.peerData.assignmentDensity <= 2 ? '轻松' : 
-                         course.peerData.assignmentDensity <= 3 ? '中等' : '繁重'}
+                        {course.peerData.assignmentDensity <= 2 ? 'Light' : 
+                         course.peerData.assignmentDensity <= 3 ? 'Medium' : 'Heavy'}
                       </span>
                     </div>
                   </div>
@@ -200,22 +268,22 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
                 
                 {/* Additional Insights */}
                 <div className="mt-4 pt-3 border-t border-blue-200">
-                  <h5 className="text-xs font-medium text-gray-700 mb-2">💡 学长建议</h5>
+                  <h5 className="text-xs font-medium text-gray-700 mb-2">💡 Peer Suggestions</h5>
                   <div className="space-y-1 text-xs text-gray-600">
                     {course.peerData.weeklyHours > 20 && (
-                      <p>• 建议提前开始作业，每周需要投入较多时间</p>
+                      <p>• Recommend starting assignments early, requires significant weekly time</p>
                     )}
                     {course.peerData.groupworkIntensity >= 4 && (
-                      <p>• 组队项目较多，建议找靠谱的队友</p>
+                      <p>• Many group projects, recommend finding reliable teammates</p>
                     )}
                     {course.peerData.examDifficulty >= 4 && (
-                      <p>• 考试难度较高，需要充分准备</p>
+                      <p>• High exam difficulty, requires thorough preparation</p>
                     )}
                     {course.peerData.theoryPracticeRatio > 70 && (
-                      <p>• 理论性较强，需要多花时间理解概念</p>
+                      <p>• Theory-heavy, requires more time to understand concepts</p>
                     )}
                     {course.peerData.theoryPracticeRatio < 30 && (
-                      <p>• 实践性较强，建议多动手练习</p>
+                      <p>• Practice-heavy, recommend more hands-on exercises</p>
                     )}
                   </div>
                 </div>
@@ -229,7 +297,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
           <div className="flex items-center gap-2 p-3 bg-amber-50 border border-amber-200 rounded-lg">
             <AlertCircle className="w-4 h-4 text-amber-600" />
             <p className="text-sm text-amber-700">
-              样本过少 (n={course.peerData.sampleSize})，数据可能不够准确
+              Insufficient sample size (n={course.peerData.sampleSize}), data may be inaccurate
             </p>
           </div>
         )}
@@ -239,7 +307,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
           <div className="flex items-center gap-2 p-3 bg-purple-50 border border-purple-200 rounded-lg">
             <TrendingUp className="w-4 h-4 text-purple-600" />
             <p className="text-sm text-purple-700">
-              <strong>{course.impactIndex}%</strong> 的学长选修后达成了目标职业
+              <strong>{course.impactIndex}%</strong> of peers achieved their target career after taking this course
             </p>
           </div>
         )}
@@ -255,12 +323,12 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
             {isExpanded ? (
               <>
                 <ChevronUp className="w-4 h-4 mr-2" />
-                收起详情
+                Hide Details
               </>
             ) : (
               <>
                 <ChevronDown className="w-4 h-4 mr-2" />
-                查看详情
+                View Details
               </>
             )}
           </Button>
@@ -271,7 +339,17 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
             className="flex-1"
           >
             <Star className="w-4 h-4 mr-2" />
-            提交标签
+            Submit Tags
+          </Button>
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={handleAddToPlan}
+            className="flex-1"
+            disabled={isCompleted}
+          >
+            <Plus className="w-4 h-4 mr-2" />
+            {isCompleted ? 'Completed' : 'Add to Plan'}
           </Button>
         </div>
 
@@ -282,7 +360,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
             
             {course.skills.length > 0 && (
               <div>
-                <p className="text-sm text-gray-700 mb-3">🎯 涵盖技能</p>
+                <p className="text-sm text-gray-700 mb-3">🎯 Skills Covered</p>
                 <div className="flex flex-wrap gap-2">
                   {course.skills.map(skill => (
                     <Badge key={skill} variant="secondary">
@@ -295,7 +373,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
 
             {allExperiences.length > 0 && (
               <div>
-                <p className="text-sm text-gray-700 mb-3">💬 学长经验 (点赞最高)</p>
+                <p className="text-sm text-gray-700 mb-3">💬 Peer Experiences (Most Liked)</p>
                 <div className="space-y-3">
                   {allExperiences.slice(0, 3).map((exp, idx) => (
                     <div key={idx} className={`p-3 rounded-lg ${
@@ -307,7 +385,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
                         <p className="text-sm text-gray-700 flex-1">{exp.content}</p>
                         {exp.isUserSubmitted && (
                           <span className="ml-2 px-2 py-1 bg-blue-100 text-blue-700 text-xs rounded-full">
-                            我的
+                            Mine
                           </span>
                         )}
                       </div>
@@ -316,7 +394,7 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
                         <span>{exp.semester}</span>
                         {exp.outcome && <span className="text-purple-600">→ {exp.outcome}</span>}
                         {exp.isUserSubmitted && (
-                          <span className="text-blue-600">• 刚刚提交</span>
+                          <span className="text-blue-600">• Just submitted</span>
                         )}
                       </div>
                     </div>
@@ -334,6 +412,107 @@ export function CourseCard({ course, isCompleted }: CourseCardProps) {
             onClose={() => setShowTagWidget(false)}
             onExperienceSubmit={handleExperienceSubmit}
           />
+        )}
+
+        {/* Add to Plan Confirmation Dialog */}
+        {showAddToPlan && (
+          <div className="pt-4 border-t space-y-4">
+            <div className="p-4 bg-blue-50 border border-blue-200 rounded-lg">
+              <h4 className="font-medium text-blue-900 mb-2">Add to Plan Confirmation</h4>
+              <p className="text-sm text-blue-700 mb-3">
+                About to add <strong>{course.code}</strong> to your study plan
+              </p>
+
+              {/* Semester Selection */}
+              {userProfile && currentPath && (
+                <div className="mb-4">
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    Select Semester:
+                  </label>
+                  <select 
+                    className="w-full p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                    value={selectedSemester}
+                    onChange={(e) => {
+                      const semester = e.target.value;
+                      setSelectedSemester(semester);
+                      if (semester && userProfile && currentPath) {
+                        const conflicts = checkCourseConflicts(
+                          course, 
+                          semester, 
+                          currentPath, 
+                          userProfile.completedCourses || [], 
+                          userProfile.weeklyCapacity || 40
+                        );
+                        setConflictCheck(conflicts);
+                      }
+                    }}
+                  >
+                    <option value="">Please select a semester</option>
+                    {currentPath.semesters.map((semester, index) => (
+                      <option key={index} value={semester.name}>
+                        {semester.name}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              )}
+              
+              {/* Conflict Warning */}
+              {conflictCheck?.hasConflicts && (
+                <Alert variant="destructive" className="mb-3">
+                  <AlertTriangle className="h-4 w-4" />
+                  <AlertDescription>
+                    <p className="mb-2">The following conflicts detected:</p>
+                    <ul className="list-disc list-inside space-y-1 text-sm">
+                      {conflictCheck.conflicts.map((conflict: any, idx: number) => (
+                        <li key={idx}>
+                          <strong>{conflict.course}</strong>: {conflict.message}
+                        </li>
+                      ))}
+                    </ul>
+                  </AlertDescription>
+                </Alert>
+              )}
+
+              {/* Warning Information */}
+              {conflictCheck?.warnings?.length > 0 && (
+                <Alert className="mb-3">
+                  <AlertCircle className="h-4 w-4" />
+                  <AlertDescription>
+                    <p className="mb-2">Please note the following:</p>
+                    <ul className="list-disc list-inside space-y-1 text-sm">
+                      {conflictCheck.warnings.map((warning: any, idx: number) => (
+                        <li key={idx}>
+                          <strong>{warning.course}</strong>: {warning.message}
+                        </li>
+                      ))}
+                    </ul>
+                  </AlertDescription>
+                </Alert>
+              )}
+
+              {/* Action Buttons */}
+              <div className="flex gap-2">
+                <Button
+                  variant="outline"
+                  size="sm"
+                  onClick={() => {
+                    setShowAddToPlan(false);
+                    setConflictCheck(null);
+                  }}
+                >
+                  Cancel
+                </Button>
+                <Button
+                  variant="default"
+                  size="sm"
+                  onClick={confirmAddToPlan}
+                >
+                  {conflictCheck?.hasConflicts ? 'Confirm Add (with conflicts)' : 'Confirm Add'}
+                </Button>
+              </div>
+            </div>
+          </div>
         )}
       </div>
     </Card>

@@ -1,4 +1,4 @@
-import { PieChart, Pie, Cell, ResponsiveContainer, Legend, Tooltip } from 'recharts';
+import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
 
 interface AssessmentVisualizationProps {
   assessment: {
@@ -7,6 +7,7 @@ interface AssessmentVisualizationProps {
     projectWeight: number;
     quizWeight: number;
   };
+  showPieLabels?: boolean;
 }
 
 const COLORS = {
@@ -26,7 +27,7 @@ export function AssessmentVisualization({ assessment }: AssessmentVisualizationP
 
   return (
     <div className="space-y-3">
-      <p className="text-sm text-gray-700">📊 评估结构</p>
+      <p className="text-sm text-gray-700">📊 Assessment Structure</p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="h-48">
           <ResponsiveContainer width="100%" height="100%">

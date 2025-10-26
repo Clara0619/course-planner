@@ -21,7 +21,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
       const mockEmail = 'student@uq.edu.au';
       const mockStudentId = 's4512345';
       
-      toast.success('登录成功！');
+      toast.success('Login successful!');
       onLogin(mockEmail, mockStudentId);
       setIsLoading(false);
     }, 1500);
@@ -31,7 +31,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
     const demoEmail = email || 'demo@uq.edu.au';
     const demoId = 's' + Math.floor(4000000 + Math.random() * 999999);
     
-    toast.success('使用演示账号登录');
+    toast.success('Logged in with demo account');
     onLogin(demoEmail, demoId);
   };
 
@@ -48,7 +48,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
           <div>
             <h1 className="text-gray-900">UQ Course Planner</h1>
             <p className="text-gray-600 mt-2">
-              智能选课规划，助你轻松毕业
+              Smart course planning to help you graduate easily
             </p>
           </div>
         </div>
@@ -56,9 +56,9 @@ export function LoginPage({ onLogin }: LoginPageProps) {
         {/* Login Card */}
         <Card className="p-8 space-y-6 shadow-xl">
           <div className="space-y-2">
-            <h2 className="text-gray-900 text-center">登录账户</h2>
+            <h2 className="text-gray-900 text-center">Login Account</h2>
             <p className="text-sm text-gray-600 text-center">
-              使用 UQ 单点登录系统访问
+              Access using UQ Single Sign-On system
             </p>
           </div>
 
@@ -72,12 +72,12 @@ export function LoginPage({ onLogin }: LoginPageProps) {
             {isLoading ? (
               <>
                 <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin mr-2" />
-                正在验证...
+                Verifying...
               </>
             ) : (
               <>
                 <Lock className="w-5 h-5 mr-2" />
-                UQ SSO 登录
+                UQ SSO Login
               </>
             )}
           </Button>
@@ -87,7 +87,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
               <div className="w-full border-t border-gray-300" />
             </div>
             <div className="relative flex justify-center text-sm">
-              <span className="px-2 bg-white text-gray-500">或</span>
+              <span className="px-2 bg-white text-gray-500">or</span>
             </div>
           </div>
 
@@ -95,7 +95,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
           <div className="space-y-3">
             <Input
               type="email"
-              placeholder="输入邮箱 (可选)"
+              placeholder="Enter email (optional)"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               className="h-11"
@@ -106,7 +106,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
               className="w-full h-11"
             >
               <Mail className="w-4 h-4 mr-2" />
-              演示模式登录
+              Demo Mode Login
             </Button>
           </div>
 
@@ -115,15 +115,15 @@ export function LoginPage({ onLogin }: LoginPageProps) {
             <div className="space-y-2 text-xs text-gray-600">
               <p className="flex items-start gap-2">
                 <span>🔒</span>
-                <span>我们使用 UQ 官方单点登录确保账户安全</span>
+                <span>We use UQ official single sign-on to ensure account security</span>
               </p>
               <p className="flex items-start gap-2">
                 <span>🎯</span>
-                <span>自动同步你的课程记录，无需手动输入</span>
+                <span>Automatically sync your course records, no manual input required</span>
               </p>
               <p className="flex items-start gap-2">
                 <span>🤝</span>
-                <span>加入 2000+ UQ 学生的选课社区</span>
+                <span>Join 2000+ UQ students' course selection community</span>
               </p>
             </div>
           </div>
@@ -132,7 +132,7 @@ export function LoginPage({ onLogin }: LoginPageProps) {
         {/* Footer */}
         <p className="text-center text-xs text-gray-500">
           By UQ Students, For UQ Students<br />
-          <span className="text-purple-600">非官方工具 - 仅供学习参考</span>
+          <span className="text-purple-600">Unofficial tool - for learning reference only</span>
         </p>
       </div>
     </div>
