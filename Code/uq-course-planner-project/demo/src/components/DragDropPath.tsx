@@ -1,8 +1,7 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Card } from './ui/card';
 import { Badge } from './ui/badge';
 import { Button } from './ui/button';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { AlertCircle, Clock, GripVertical, Plus, X } from 'lucide-react';
 import { mockCourses } from '../lib/mockData';
 import { allocateHours, isOfferedInSemester, parsePlannedYear } from '../lib/allocator';
@@ -35,11 +34,33 @@ export function DragDropPath({
   onMoveAcrossSemesters
 }: DragDropPathProps) {
   const [dragState, setDragState] = useState<DragState>({});
+  const [addBySem, setAddBySem] = useState<Record<number, string>>({});
+  const [courseOptions, setCourseOptions] = useState<CourseLite[]>([]);
+
+  useEffect(() => {
+    const external: CourseLite[] = (typeof mockCourses !== "undefined" ? mockCourses : []) as any;
+    setCourseOptions(buildCourseCatalog(path.semesters ?? [], external));
+  }, [path.semesters]);
   const getRiskLevel = (hours: number) => {
     if (hours < 15) return { color: 'bg-green-500', label: 'Light' };
     if (hours < 25) return { color: 'bg-amber-500', label: 'Medium' };
     return { color: 'bg-red-500', label: 'High' };
   };
+
+  // Build course options from current semesters or mock catalog
+  type CourseLite = { code: string; name: string; credits?: number; difficulty?: number; yearOffered?: number };
+
+  function buildCourseCatalog(
+    semesters: Array<{ courses: any[] }>,
+    external?: CourseLite[]
+  ): CourseLite[] {
+    const map = new Map<string, CourseLite>();
+    (external ?? []).forEach(c => map.set(c.code, c));
+    (semesters ?? []).forEach(s => (s?.courses ?? []).forEach((c:any) => {
+      if (!map.has(c.code)) map.set(c.code, { code: c.code, name: c.name, credits: c.credits, difficulty: c.difficulty, yearOffered: c.yearOffered });
+    }));
+    return Array.from(map.values()).sort((a,b)=>a.code.localeCompare(b.code));
+  }
 
   const handleAddCourse = (semesterIndex: number, courseCode: string) => {
     if (!courseCode) return;
@@ -135,22 +156,41 @@ export function DragDropPath({
               
               {!readOnly && (
                 <div className="flex gap-2">
-                  <Select onValueChange={(value) => handleAddCourse(semIdx, value)}>
-                    <SelectTrigger className="w-[200px]" aria-label="Select course">
-                      <SelectValue placeholder="Select course to add" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      {availableCourses.map(course => (
-                        <SelectItem key={course.code} value={course.code}>
-                          {course.code} - {course.name}
-                        </SelectItem>
-                      ))}
-                    </SelectContent>
-                  </Select>
+                  <select
+                    aria-label="Select course to add"
+                    value={addBySem[semIdx] ?? ""}
+                    onChange={(e)=> setAddBySem(s => ({ ...s, [semIdx]: e.target.value }))}
+                    style={{ minWidth: 240 }}
+                    className="w-full p-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                  >
+                    <option value="" disabled>{courseOptions.length ? "Select a course" : "No courses available"}</option>
+                    {courseOptions.map(c => (
+                      <option key={c.code} value={c.code}>
+                        {c.code} — {c.name}
+                      </option>
+                    ))}
+                  </select>
                   <Button 
+                    type="button"
                     variant="outline" 
                     size="icon"
-                    onClick={() => handleAddCourse(semIdx, availableCourses[0]?.code)}
+                    onClick={() => {
+                      const code = addBySem[semIdx];
+                      if (!code) return;
+                      const c = courseOptions.find(x=>x.code===code);
+                      if (!c) return;
+                      if (semester.courses.some((x:any)=>x.code===code)) return;
+                      const plannedYear = Number(String(semester.name).match(/\b(20\d{2})\b/)?.[1] ?? new Date().getFullYear());
+                      const item = {
+                        id: `${code}-${Date.now()}`,
+                        code: c.code,
+                        name: c.name,
+                        credits: c.credits ?? 2,
+                        difficulty: c.difficulty ?? 3,
+                        yearOffered: c.yearOffered ?? plannedYear
+                      };
+                      handleAddCourse(semIdx, code);
+                    }}
                     data-testid="add-course-btn"
                     aria-label="Add course"
                   >
