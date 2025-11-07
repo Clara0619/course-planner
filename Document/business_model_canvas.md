@@ -144,20 +144,20 @@ Most consistent positive feedback across all interviews (8/8 mentioned it as "mo
 ---
 ### (v2 updates) Based on HYP-8 and HYP-11 validation results, strengthen the following aspects:
 - **Transparency mechanisms (HYP-8 validation)**:
-**(v2 add)** Every recommendation must show:
+- **(v2 add)** Every recommendation must show:
 Recommendation reason (e.g., "matches your UI/UX interest")
 Data source (e.g., "based on 78 peers, 2024-S1")
 Trigger logic (e.g., "because you selected 55h/week study intensity")
-**(v2 add)**All workload data must show:
+- **(v2 add)**All workload data must show:
 Quantitative information (e.g., "8-10 hrs/week, 3 assignments")
 Data source and timestamp (e.g., "based on 67 students, 2024-S1")
 Quality control for Senior Insights (HYP-11 validation):
-**(v2 add)** Content quality standards:
+- **(v2 add)** Content quality standards:
 Only allow genuine, useful reviews (filter out jokes or irrelevant content)
 Add timestamps to all reviews (e.g., "2024-S1")
 Show credibility indicators (e.g., "45 students found this helpful")
 Optional: Implement helpfulness ranking system
-**(v2 add)** Verification mechanism:
+- **(v2 add)** Verification mechanism:
 Only enrolled/completed students can review
 System flags outdated reviews (>2 years old)
 Community voting to surface most helpful insights
