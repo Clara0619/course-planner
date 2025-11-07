@@ -179,12 +179,12 @@ Community voting to surface most helpful insights
 
 ### (v2) Based on HYP-9 validation, adjust free/paid boundaries:
 - **Free version (must include to attract users):**
-Official course data + quantitative workload info (HYP-10)
-Senior Student Insights (HYP-11) - Core trust source, cannot be paywalled
-Basic Path Planner with timetable clash detection (HYP-9) - Must-have feature, cannot be paywalled
+Official course data + quantitative workload info
+Senior Student Insights  - Core trust source, cannot be paywalled
+Basic Path Planner with timetable clash detection  - Must-have feature, cannot be paywalled
 - **Pro subscription (future validation):**
 Advanced path simulation (multiple scenario comparison)
-Detailed career mapping with skill gap analysis (HYP-12)
+Detailed career mapping with skill gap analysis 
 ***Critical insights:Clash detection cannot be a paid feature, or users will consider the tool "incomplete" and abandon it;Senior Insights is the core differentiating value and must remain free to establish initial trust***
 ---
 ## 6. Key Resources
