@@ -1,7 +1,7 @@
 # MVP Function 
 # Login & Onboarding Survey
 
-![Login Page](login.png)
+![Login Page](image\login.png)
 
 **Secure Authentication**
 - UQ SSO Login for official access
@@ -13,7 +13,7 @@
 -  Automatically sync course records, no manual input required
 -  Join 2000+ UQ students' course selection community
 
-![Survey](loginsurvey1.png)
+![Survey](image\loginsurvey1.png)
 
 **Personalized Onboarding (5-Step Survey)**
 
@@ -27,7 +27,7 @@ Quick 2-minute setup to generate personalized recommendations based on your prof
 ---
 ## Recommendations - Personalized Course Suggestions
 
-![Recommendation Page](recommendationpage.png)
+![Recommendation Page](image\recommendationpage.png)
 
 **Your Learning Profile**
 Real-time personalized dashboard showing:
@@ -43,7 +43,7 @@ Real-time personalized dashboard showing:
 
 **Real-time Update**: Modify preferences in Settings page, recommendations recalculate instantly.
 
-![Smart Recommend](smartrecommend.png)
+![Smart Recommend](image\smartrecommend.png)
 
 **Highly Recommended - TOP 3**
 
@@ -56,7 +56,7 @@ Smart ranking cards displaying:
 - **Credits**: Course credit value
 - **Expandable Details**: View full course description and peer feedback
 
-![Worth Considering](worthconsider.png)
+![Worth Considering](image\worthconsider.png)
 
 **Worth Considering Section**
 
@@ -135,3 +135,90 @@ Helps future students make more informed course selection decisions.
 **Community-Driven**: Anonymous sharing, collective wisdom  
 **Intuitive Visualization**: Clear assessment structure and workload display  
 **Career-Oriented**: Shows course impact on career development (e.g., "62% of peers achieved their target career after taking this course")
+# Planner - Study Path Planning
+
+![Planner Page](image/planner.png)
+
+**Intelligent Course Path Generation**
+
+Automatically generates course paths that meet prerequisite requirements with drag-and-drop adjustment capability.
+
+**Planning Overview Dashboard**:
+- Major & Target Graduation
+- Weekly Study Hours (e.g., 55h)
+- Completed Courses (0 courses)
+- **Planning Modes**:
+  - Fastest Graduation
+  - Balanced
+
+**Study Plan Summary**:
+- Expected completion: 8 semesters
+- Total workload: 171h
+- Export options: Calendar & PDF
+
+**Study Intensity Settings**:
+- Current intensity: Standard (55h/week)
+- Balanced Allocation mode
+
+**Academic Year Alignment**:
+- Toggle to align with real academic year (2025)
+
+---
+
+## Course Management Features
+
+### Select and Add Courses
+
+![Select and Add](image/selectandadd.png)
+
+**Dropdown Course Selection**:
+- Comprehensive course list with code and title
+- Searchable dropdown menu
+- Click to select from available courses (e.g., COMP4702 - Machine Learning)
+- Add button (+) to insert into semester plan
+
+**Course Display**:
+- Course code and credits
+- Full course title
+- Estimated weekly hours (e.g., ~12h, ~14h, ~10h)
+- Remove button (×) for each course
+
+---
+
+### Drag and Drop Reordering
+
+![Drag and Drop](image/draganddrop.png)
+
+**Flexible Course Arrangement**:
+- Drag handle (⋮⋮) on each course card
+- Reorder courses within semester by dragging
+- Move courses between semesters
+- Real-time workload recalculation
+
+**Semester Overview**:
+- Total courses count
+- Total weekly hours with intensity indicator
+- Light (Green) / High (Red) workload badges
+
+---
+
+### Conflict Detection and Warnings
+
+![Course Conflicts](image/courseaddconflicts.png)
+
+**Smart Conflict Alerts**:
+- **Course Conflict** warning in red
+- Duplicate course detection (e.g., CSSE2002 appears twice)
+- Detailed conflict information with course ID
+- Visual highlighting of conflicting courses
+
+**Conflict Types Detected**:
+- Course offering year mismatch with academic year
+- Duplicate course enrollment
+- Prerequisite violations
+- Semester availability conflicts
+
+**User Actions**:
+- Remove duplicate courses (× button)
+- Adjust semester placement
+- View detailed conflict explanation
