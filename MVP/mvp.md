@@ -222,3 +222,225 @@ Automatically generates course paths that meet prerequisite requirements with dr
 - Remove duplicate courses (× button)
 - Adjust semester placement
 - View detailed conflict explanation
+---
+# Career - Career Skill Mapping
+
+![Career Mapping](image/careermapping.png)
+
+**Compare target career skills, identify gaps and get course recommendations**
+
+## Select Target Career
+
+![Select Target](image/selecttarget.png)
+
+**Three-Dimensional Career Selection**:
+- **Position**: Dropdown menu with options including:
+  - Software Engineer
+  - Data Scientist
+  - Product Designer
+  - DevOps Engineer
+  - Product Manager
+  - Research Scientist
+  - IT Consultant
+- **Industry**: Technology, Finance, Healthcare, etc.
+- **Experience Level**: Entry/0-2 years, 2-5 years, 5+ years
+
+**Dynamic Career Targeting**: Select your desired career path to generate personalized skill gap analysis.
+
+---
+
+## Skill Gap Analysis
+
+**Skill Gap Radar Chart**:
+- Visual comparison of required vs acquired skills
+- Multi-dimensional skill mapping:
+  - Programming languages (Java, Python)
+  - Version control (Git)
+  - Testing
+  - OOP (Object-Oriented Programming)
+  - Data Structures
+  - Algorithms
+- Purple overlay shows required skills
+- Green fill shows acquired skills
+
+**Skill Coverage Overview**:
+-  **Acquired Skills**: 0 (with upward trend icon)
+-  **Skill Gaps**: 7 (with target icon)
+- **Skills to Master**: Tag display showing missing skills
+  - Java, Python, Algorithms, Data Structures, OOP, Testing, Git
+
+---
+
+## Course Recommendations
+
+![Add to Plan](image/addtoplan.png)
+
+**Skill Gap-Based Course Suggestions**
+
+"5 courses to help fill skill gaps"
+
+**Course Cards Display**:
+
+Each recommended course shows:
+- Course code and title (e.g., CSSE2002 - Programming in the Large)
+- Credits (2 credits)
+- **Why study**:
+  - Fills X skill gaps (e.g., "Fills 4 skill gaps: Java, OOP")
+  - Previous peer success rate (e.g., "Previous 68% of peers work as Software Engineer")
+  - Prerequisite information
+- **Skill tags**: Visual skill badges (Java, OOP, Git, Algorithms, Data Structures, Python)
+- **Add to Study Plan** button
+
+**Smart Recommendation Features**:
+- Prioritizes courses that fill multiple skill gaps
+- Shows career relevance statistics
+- Displays prerequisite pathways
+- One-click addition to study plan
+
+**Success Confirmation**:
+ "Added to planning inbox - Go to planning page to review and assign"
+
+**Example Courses**:
+- CSSE2002: Fills 4 skill gaps (Java, OOP)
+- COMP3506: Fills 3 skill gaps (Algorithms, Data Structures)
+- CSSE1001: Introduction to Software Engineering
+- COMP4702: Machine Learning
+---
+# Settings - Personal Settings
+
+![Settings Page](image/setting.png)
+
+**Manage your learning goals and preferences**
+
+## User Profile & Level System
+
+**Membership Status Display**:
+- **Gold Member** badge with Lv.4 indicator
+- **104 Points** - Large prominent display
+- Progress bar: "8% Complete" toward Platinum Member
+- "Need 46 more points to reach Platinum Member"
+- **Daily Check-in** button for earning points
+
+**Visual Progress Tracking**:
+- Horizontal progress bar showing Gold Member → Platinum Member journey
+- Clear percentage completion indicator
+
+---
+
+## Contribution Records & Badges
+
+![Badge System](image/badge.png)
+
+**Three Badge Categories**:
+
+**1. Tag Submissions** (15 submissions)
+- Bronze Badge: **Junior Tagger** Unlocked
+  - "You've taken the first step in contributing!"
+  - Unlock at: ≥ 10 times
+- Silver Badge: **Senior Tagger** (Locked)
+  - "You're using data to help more people."
+  - Unlock at: ≥ 50 times (Need 35 more)
+- Gold Badge: **Tag Master** (Locked)
+  - "Your tags have become the foundation of system learning!"
+  - Unlock at: ≥ 200 times (Need 185 more)
+
+**2. Error Reports** (5 reports)
+- Bronze Badge: **Issue Finder** Unlocked
+  - "Eyes that spot the details."
+- Silver Badge: **Quality Guardian** (Locked)
+  - "Your feedback is improving system quality."
+- Gold Badge: **System Inspector** (Locked)
+  - "You are the guardian of the platform!"
+
+**3. Experience Shares** (15 shares)
+- 🔊 Silver Badge: **Popular Creator** Unlocked
+  - "Your experiences resonate with others."
+
+---
+
+## Points, Levels & Privileges
+
+![Points and Privileges](image/pointslevelandpivileges.png)
+
+**Complete community contribution tasks to earn points and unlock advanced features**
+
+**Level Progression System**:
+
+**Lv.1 - Novice** (0-29 pts)  Unlocked
+-  Unlocked Privileges:
+  - ✓ Course Search
+  - ✓ Basic Info View
+
+**Lv.2 - Bronze Member** (30-49 pts)  Unlocked
+-  Unlocked Privileges:
+  - ✓ Peer Feedback Data
+  - ✓ Course Filters
+  - ✓ Assessment Ratio
+
+**Lv.3 - Silver Member** (50-99 pts)  Unlocked
+- Unlocked Privileges:
+  - ✓ Smart Recommendations
+
+**Progressive Feature Unlocking**: Higher levels unlock more advanced planning and analysis features.
+
+---
+
+## Learning Goals Setup
+
+![Goal Setup 1](image/goalsetup1.png)
+
+**Academic Information**:
+- **Degree**: Dropdown selection
+- **Start Year**: e.g., 2025
+- **Current Year**: e.g., Year 1 (First Year)
+- **Target Graduation Semester**: e.g., 2025-S2
+
+**Study Preferences**:
+- **Weekly Study Hours**: Slider (30h - 80h) → Currently 55h
+- **Theory vs Practice Preference**: Slider with visual indicator
+  - Theory Practice
+  - Current: **Balanced**
+- **Workload Tolerance**: Dropdown
+  - Options: Light, Medium - Standard full-time study, Heavy
+- **Group Project Preference**: Dropdown
+  - Options: Avoid, Neutral, Prefer
+
+![Goal Setup 2](image/goalsetup2.png)
+
+**Interest Areas** (Multiple Select):
+- ☐ Web Development
+- ☐ Mobile Apps
+- ☐ Machine Learning
+- ☐ Data Science
+- ☐ Cybersecurity
+- ☐ Cloud Computing
+- ☐ Systems Programming
+- ☐ Databases
+- ☐ Networks
+
+**Completed Core Courses** (Multiple Select):
+- ☐ CSSE1001
+- ☐ MATH1051
+- ☐ INFS1200
+- ☐ CSSE2010
+- ☐ MATH1061
+- "Selected 0 courses"
+
+**Special Plans**:
+- ☐ Planning Internship/Gap Year
+- ☐ Planning Exchange Program
+
+**Save Settings** button
+
+---
+
+## Account Information
+
+**User Details Display**:
+- **Email**: demo@uq.edu.au
+- **Student ID**: s4512345
+- **Login Method**: UQ SSO
+
+**Log Out** button
+
+**All settings sync in real-time** to personalize recommendations and planning across the platform.
