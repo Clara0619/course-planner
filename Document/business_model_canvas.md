@@ -30,19 +30,20 @@
 **(v0)VP-1 One-stop Course Intelligence Aggregation- (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
 [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**  
  **(v1 update title) VP-1 Information Aggregation & Transparency [HYP1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-1) [HYP2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-2)----`Accepted`[LC-1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-1-the-two-step-verification-process-in-course-selection)[LC-2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-2-the-demand-for-consolidated-and-transparent-information)**  
- (v2 update) VP-1 Information Aggregation & Transparency (Visualization-first + Quantitative Focus)
-[HYP7] Visualization is the effective carrier of transparency: Use charts (pie charts, radar charts) + visual tags instead of pure text. Students can "immediately understand the assignment/exam ratio" through visual elements (8/8 interviewees confirmed high effectiveness: "the pie chart is easy to read," "visuals were super clear").
- [HYP10] Quantitative > Qualitative: Replace vague labels with "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments, 1 final exam". Qualitative labels like "Medium/Heavy" are considered "basically useless" and "too subjective" by students.
+ (v2 update) VP-1 Information Aggregation & Transparency (Visualization-first + Quantitative Focus)[HYP7](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-7-visual-presentation-is-an-effective-carrier-for-information-transparency)[HYP10][https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-10-quantitative-workload-information-supports-decision-making-better-than-qualitative-labels]
+ 
 - Place official profiles/outlines alongside student-reported, tag-based experience in one view—“authoritative data + peer voice.”  
 - Students quickly grasp workload, teaching style, tools, assessment structure, reducing time spent chasing answers.  
 - Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.
+- (v2)Use charts (pie charts, radar charts) + visual tags instead of pure text. Students can "immediately understand the assignment/exam ratio" through visual elements (8/8 interviewees confirmed high effectiveness: "the pie chart is easy to read," "visuals were super clear").
+- (v2)Replace vague labels with "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments, 1 final exam". Qualitative labels like "Medium/Heavy" are considered "basically useless" and "too subjective" by students.
 --
 ***(notes)Reason for update: Use more general terminology***
 
 **(v0)VP-2 Personalized Sequencing & Study Path Planning(Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))**  
 **(v1 update)VP-2 Intelligent Path Planning & Preference Setting [HYP3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-3) [HYP4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-4)-----`Accepted`[LC3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-3-the-need-for-dynamic-and-adaptive-study-planning-graduation)[LC4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-4-personalization-driven-by-life-context-and-goals-timetable)**  
-(v2 update) VP-2 Intelligent Path Planning with Conflict Detection (Make-or-Break Feature)
+(v2 update) VP-2 Intelligent Path Planning with Conflict Detection (Make-or-Break Feature)[HYP9](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-9-time-conflict-detection-is-a-make-or-break-feature-for-the-path-planner)
 - On top of the official sequence, add pre-/co-req validation, clash detection, workload estimation to auto-generate adjustable paths.  
 - Supports acceleration, cross-track electives, internship-aligned reordering, offering options with trade-off notes.  
 - Students make plans fitting goals and constraints without breaking faculty rules, reducing graduation risk and email back-and-forth.  
@@ -53,15 +54,14 @@
 
 **(v0)VP-3 Real Workload & Assessment-Style Labels- (Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**  
 **(v1 update)VP-3 Workload Labels & Assessment Transparency [HYP2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-2)---`Accepted`[LC2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-2-the-demand-for-consolidated-and-transparent-information)**  
-(v2 update) VP-3 Quantitative Workload & Assessment Transparency
-HYP-2 HYP-10 --- 
-(v2 major revision - HYP-10) Replace qualitative labels with quantitative data:
-Rejected approach: "Medium workload", "Heavy", "Light" → Students' feedback: "basically useless", "means nothing to me", "too subjective"
-Required approach: "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments, 1 final exam"
+(v2 update) VP-3 Quantitative Workload & Assessment Transparency [HYP10](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-10-quantitative-workload-information-supports-decision-making-better-than-qualitative-labels)
 
 - Standardized labels: assignment/exam/project ratios, heavy group work, practice vs theory leaning, common toolchains.  
 - Lightweight moderation/correction loop keeps labels reliable.  
-- Students can estimate effort before enrolling and balance study with work, avoiding surprises mid-semester.  
+- Students can estimate effort before enrolling and balance study with work, avoiding surprises mid-semester.
+- (v2 major revision ) Replace qualitative labels with quantitative data:
+Rejected approach: "Medium workload", "Heavy", "Light" → Students' feedback: "basically useless", "means nothing to me", "too subjective"
+Required approach: "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments, 1 final exam"
 - Resource: [Course Profiles](https://course-profiles.uq.edu.au/student_section_loader/)  
 --
 ***(notes)Reason for update: More simplified + visualized***
@@ -70,21 +70,17 @@ Required approach: "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments
 [HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))** 
 
 **(v1 update)VP-4 Course → Skills → Career Mapping [HYP5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-5)---`Accepted`(Problem Validated)[LC5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-5-the-skill-gap-between-core-curriculum-and-career-readiness)**  
-**(v2 update) VP-4 Course → Skills → Career Mapping (Specificity-driven)
-HYP-5 HYP-8 HYP-12 --- 
-Build a course → skill → role map around target positions.
-(v2 critical update - HYP-8) Recommendation explainability is the key mechanism for trust:
-Must include: recommendation reason (e.g., "matches your AI interest + 55h/week study intensity") + data source (e.g., "based on 73 students, 2024-S1") + trigger logic (e.g., "because you selected...")
+**(v2 update) VP-4 Course → Skills → Career Mapping (Specificity-driven)[HYP8](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-8-explainability-of-recommendations-is-a-key-mechanism-for-building-trust)[HYP12](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-12-career-mapping-requires-specificity-rather-than-generality-to-drive-action)--accepted
 
 - Build a course → skill → role map around target positions.  
-- Every recommendation includes reasons: pre-req chains, skill gaps, role responsibility match, and capability bundles.  
+- Every recommendation includes reasons: pre-req chains, skill gaps, role responsibility match, and capability bundles. (*update* Recommendation explainability is the key mechanism for trust:
+Must include: recommendation reason (e.g., "matches your AI interest + 55h/week study intensity") + data source (e.g., "based on 73 students, 2024-S1") + trigger logic (e.g., "because you selected...")
 - Explainability is key to trust and helps students choose among multiple viable paths.  
 --
 ***(notes)Reason for update: More simplified + visualized***
 
 **(v1 add)VP-5 Senior Experience-guided Elective Selection [HYP6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-6)---`Accepted`[LC6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-6-the-profound-impact-of-electives-on-future-trajectories)** 
-(v2 update) VP-5 Senior Experience-guided Selection (Most Trusted Module)
-HYP-6 HYP-11 --- Accepted LC-6
+(v2 update) VP-5 Senior Experience-guided Selection (Most Trusted Module)[HYP11](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-11-senior-student-insights-is-the-most-effective-content-module-for-building-trust)---Accepted
 Present clear evidence like "this elective impacts postgraduate study / career outcomes" to help students select with confidence rather than guesswork.
 (v2 CRITICAL update - HYP-11) Senior Student Insights is the most effective trust-building module:
 Most consistent positive feedback across all interviews (8/8 mentioned it as "most helpful," "most valuable," or "only truly useful part")
