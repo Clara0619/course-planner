@@ -6,20 +6,23 @@
 - Care most about enrolling in the right courses without missing pre-/co-requisites and without being overwhelmed by unexpected workload mid-semester.  
 - Typical flow: read [official course profiles/outlines](https://my.uq.edu.au/programs-courses/) for basics and timing → verify “real workload” and teaching style with seniors, peer groups, or social platforms.  
 - Core pain: official info is too high-level to predict assignment cadence, exam weightings, and group work intensity, creating a gap between plans and reality. Interviews repeatedly mentioned “check official first, then ask peers,” confirming the need for aggregation plus trustworthy peer insight.  
-- `(update)`*Need*: Avoid pitfalls when choosing courses, want to know the real workload in advance (study hours, assignment intensity).
+- `(update v1)`*Need*: Avoid pitfalls when choosing courses, want to know the real workload in advance (study hours, assignment intensity).
+- `(update v2)`*New insight*: Students specifically reject vague labels like "Medium workload" (considered "basically useless") and strongly prefer quantitative information (e.g., "8-10 hrs/week, 3 assignments, 1 final exam"). Senior Student Insights emerged as the most trusted information source, repeatedly described as "the most helpful part" and "the only truly useful part" across all interviews.
 
 **CS-2 Students Changing Discipline / Cross-track / Non-standard Progression**  
 - Need stronger personalization: some aim to accelerate, others slow down due to internships or part-time work, some explore cross-disciplinary interests or pivots.  
 - Pains: rigid [recommended study plans](https://my.uq.edu.au/programs-courses/) (faculty sequences), insufficient flexibility, frequent pre-req and timetable conflicts. Small mistakes can delay graduation and add cost.  
 - Interviews consistently voiced a desire to “reorder around internship or interests,” showing that personalized path-planning respecting individual constraints can improve experience and decision efficiency.  
-- `(update)` *Need*: Worried about graduation delays, want a personalized study path (e.g., adjust course order, finish faster, or complete flexibly).
+- `(update v1)` *Need*: Worried about graduation delays, want a personalized study path (e.g., adjust course order, finish faster, or complete flexibly).
+- `(update v2)`*New insight*: Timetable conflict detection is the #1 feature that determines whether students will actually use the planning tool instead of spreadsheets. All 8 interviewees (100%) emphasized this as a "must-have feature," stating it is "the key feature that justifies using this over a simple spreadsheet" and "the number one reason people don't trust planning tools" when absent.
 
 **CS-3 Career-oriented Students (incl. taught Master’s)**  
 - Treat courses as bridges to skills and roles, want clear mapping from learning to jobs.  
 - Open to recommendation tools only if explainable: why a course fits, which skill it adds, and how it links directly to job responsibilities.  
 - Without explanation, trust is low. Interviews showed adoption only if the tool clearly articulates “course → skills → roles.”  
 - Related resources: [UQ Career Services](https://careerhub.uq.edu.au/).
-- `(update)`*Need*: Want courses to directly connect to career skills, understand the “Course → Skills → Jobs” relationship.
+- `(update v1)`*Need*: Want courses to directly connect to career skills, understand the “Course → Skills → Jobs” relationship.
+- `(update v2)`*New insight*: Students reject generic career suggestions (e.g., "suitable for Data Analyst") without explanation, calling them "too generic" or "filler content." They need specific skill chains with data support (e.g., "COMP3702 → Python ML → Data Scientist's 'model training' responsibility → 72% of students entered this field"). Explainability is the key to trust – without it, recommendations are perceived as "random" or "unreliable."
 ---
 
 ## 2. Value Propositions (VP)
@@ -27,6 +30,9 @@
 **(v0)VP-1 One-stop Course Intelligence Aggregation- (Linked hypotheses: [HYP-1](./test_card.md#hypothesis-1-official-course-information-as-a-key-basis-for-student-subject-choices), 
 [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**  
  **(v1 update title) VP-1 Information Aggregation & Transparency [HYP1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-1) [HYP2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-2)----`Accepted`[LC-1](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-1-the-two-step-verification-process-in-course-selection)[LC-2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-2-the-demand-for-consolidated-and-transparent-information)**  
+ (v2 update) VP-1 Information Aggregation & Transparency (Visualization-first + Quantitative Focus)
+[HYP7] Visualization is the effective carrier of transparency: Use charts (pie charts, radar charts) + visual tags instead of pure text. Students can "immediately understand the assignment/exam ratio" through visual elements (8/8 interviewees confirmed high effectiveness: "the pie chart is easy to read," "visuals were super clear").
+ [HYP10] Quantitative > Qualitative: Replace vague labels with "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments, 1 final exam". Qualitative labels like "Medium/Heavy" are considered "basically useless" and "too subjective" by students.
 - Place official profiles/outlines alongside student-reported, tag-based experience in one view—“authoritative data + peer voice.”  
 - Students quickly grasp workload, teaching style, tools, assessment structure, reducing time spent chasing answers.  
 - Addresses the pain that official info lacks specificity and helps newcomers set realistic expectations.
@@ -36,15 +42,22 @@
 **(v0)VP-2 Personalized Sequencing & Study Path Planning(Linked hypotheses: [HYP-2](./test_card.md#hypothesis-2-students-willingness-to-use-a-course-recommendation-app), 
 [HYP-3](./test_card.md#hypothesis-3-course-sequence-advice-as-a-limited-guide-for-subject-selection))**  
 **(v1 update)VP-2 Intelligent Path Planning & Preference Setting [HYP3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-3) [HYP4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-4)-----`Accepted`[LC3](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-3-the-need-for-dynamic-and-adaptive-study-planning-graduation)[LC4](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-4-personalization-driven-by-life-context-and-goals-timetable)**  
+(v2 update) VP-2 Intelligent Path Planning with Conflict Detection (Make-or-Break Feature)
 - On top of the official sequence, add pre-/co-req validation, clash detection, workload estimation to auto-generate adjustable paths.  
 - Supports acceleration, cross-track electives, internship-aligned reordering, offering options with trade-off notes.  
 - Students make plans fitting goals and constraints without breaking faculty rules, reducing graduation risk and email back-and-forth.  
+
 - Related link: [UQ Timetable Planner](https://timetable.my.uq.edu.au/) 
 --
 ***(notes)Reason for update: Stronger emphasis on preference setting***
 
 **(v0)VP-3 Real Workload & Assessment-Style Labels- (Linked hypotheses: [HYP-6](./test_card.md#hypothesis-6-course-profiles-dont-always-match-reality))**  
 **(v1 update)VP-3 Workload Labels & Assessment Transparency [HYP2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-2)---`Accepted`[LC2](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-2-the-demand-for-consolidated-and-transparent-information)**  
+(v2 update) VP-3 Quantitative Workload & Assessment Transparency
+HYP-2 HYP-10 --- 
+(v2 major revision - HYP-10) Replace qualitative labels with quantitative data:
+Rejected approach: "Medium workload", "Heavy", "Light" → Students' feedback: "basically useless", "means nothing to me", "too subjective"
+Required approach: "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments, 1 final exam"
 
 - Standardized labels: assignment/exam/project ratios, heavy group work, practice vs theory leaning, common toolchains.  
 - Lightweight moderation/correction loop keeps labels reliable.  
@@ -57,6 +70,12 @@
 [HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))** 
 
 **(v1 update)VP-4 Course → Skills → Career Mapping [HYP5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-5)---`Accepted`(Problem Validated)[LC5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-5-the-skill-gap-between-core-curriculum-and-career-readiness)**  
+**(v2 update) VP-4 Course → Skills → Career Mapping (Specificity-driven)
+HYP-5 HYP-8 HYP-12 --- 
+Build a course → skill → role map around target positions.
+(v2 critical update - HYP-8) Recommendation explainability is the key mechanism for trust:
+Must include: recommendation reason (e.g., "matches your AI interest + 55h/week study intensity") + data source (e.g., "based on 73 students, 2024-S1") + trigger logic (e.g., "because you selected...")
+
 - Build a course → skill → role map around target positions.  
 - Every recommendation includes reasons: pre-req chains, skill gaps, role responsibility match, and capability bundles.  
 - Explainability is key to trust and helps students choose among multiple viable paths.  
@@ -64,6 +83,11 @@
 ***(notes)Reason for update: More simplified + visualized***
 
 **(v1 add)VP-5 Senior Experience-guided Elective Selection [HYP6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-6)---`Accepted`[LC6](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-6-the-profound-impact-of-electives-on-future-trajectories)** 
+(v2 update) VP-5 Senior Experience-guided Selection (Most Trusted Module)
+HYP-6 HYP-11 --- Accepted LC-6
+Present clear evidence like "this elective impacts postgraduate study / career outcomes" to help students select with confidence rather than guesswork.
+(v2 CRITICAL update - HYP-11) Senior Student Insights is the most effective trust-building module:
+Most consistent positive feedback across all interviews (8/8 mentioned it as "most helpful," "most valuable," or "only truly useful part")
 - Present clear evidence like “this elective impacts postgraduate study / career outcomes” to help students select with confidence rather than guesswork.
 --
 ***(notes)Reason for addition: Functional value proposition***
@@ -118,6 +142,28 @@
 ---
 ***(notes)Reason: Greater focus on lowering entry barriers for newcomers and improving onboarding tutorials; stronger emphasis on introducing incentive mechanisms to maintain community engagement***
 ---
+### (v2 updates) Based on HYP-8 and HYP-11 validation results, strengthen the following aspects:
+- **Transparency mechanisms (HYP-8 validation)**:
+- **(v2 add)** Every recommendation must show:
+Recommendation reason (e.g., "matches your UI/UX interest")
+Data source (e.g., "based on 78 peers, 2024-S1")
+Trigger logic (e.g., "because you selected 55h/week study intensity")
+- **(v2 add)**All workload data must show:
+Quantitative information (e.g., "8-10 hrs/week, 3 assignments")
+Data source and timestamp (e.g., "based on 67 students, 2024-S1")
+Quality control for Senior Insights (HYP-11 validation):
+- **(v2 add)** Content quality standards:
+Only allow genuine, useful reviews (filter out jokes or irrelevant content)
+Add timestamps to all reviews (e.g., "2024-S1")
+Show credibility indicators (e.g., "45 students found this helpful")
+Optional: Implement helpfulness ranking system
+- **(v2 add)** Verification mechanism:
+Only enrolled/completed students can review
+System flags outdated reviews (>2 years old)
+Community voting to surface most helpful insights
+
+***Implementation note: Transparency and quality control are the two core mechanisms for building trust. The quality of Senior Insights directly determines platform credibility.***
+
 ## 5. Revenue Streams
 
 - **Freemium**: aggregation, basic comparisons, subset of labels.  
@@ -130,6 +176,16 @@
 
 
 ***(notes)Reason: Removed the B2B/B2C model as it is not practical; wording is more precise***
+
+### (v2) Based on HYP-9 validation, adjust free/paid boundaries:
+- **Free version (must include to attract users):**
+Official course data + quantitative workload info
+Senior Student Insights  - Core trust source, cannot be paywalled
+Basic Path Planner with timetable clash detection  - Must-have feature, cannot be paywalled
+- **Pro subscription (future validation):**
+Advanced path simulation (multiple scenario comparison)
+Detailed career mapping with skill gap analysis 
+***Critical insights:Clash detection cannot be a paid feature, or users will consider the tool "incomplete" and abandon it;Senior Insights is the core differentiating value and must remain free to establish initial trust***
 ---
 ## 6. Key Resources
 ### (v0)
@@ -146,5 +202,13 @@
 - Label governance and moderation mechanism (ensuring data quality and credibility);
 - Infrastructure: cloud storage, logging/monitoring, access control, ensuring compliance and stability during peak enrolment periods and community input.
 ***(notes)Reason: Focus on data quality and authenticity***
-
+### (v2)
+**(v2) Based on iteration 3 validation results, add key resources:**
+- Quantitative workload database: Student-reported hour ranges, assignment counts, exam details with timestamps and sample sizes (e.g., "based on 67 students, 2024-S1");
+- High-quality Senior Insights corpus:Verified review system (only enrolled/completed students can contribute);
+Timestamped reviews with helpfulness rankings;Content moderation to filter low-quality or outdated insights
+- Visualization components library: Reusable charts (pie charts, radar charts, bar charts) with clear legends and unified visual language;
+- Timetable conflict detection engine: Real-time validation of time clashes, prerequisite checks, semester offering checks;
+- Explainability engine: Generates recommendation reasons, data source citations, and skill-to-career mappings for every suggestion;
+***Implementation note: Data quality and explainability are the foundation of core competitiveness. The timetable conflict detection engine is the infrastructure that must be prioritized for development.***
 ## notes: Key Activities (7–9), Key Partners, and Cost Structure are not the main focus of this course, so they are removed.
