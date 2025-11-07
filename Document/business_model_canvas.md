@@ -7,14 +7,14 @@
 - Typical flow: read [official course profiles/outlines](https://my.uq.edu.au/programs-courses/) for basics and timing → verify “real workload” and teaching style with seniors, peer groups, or social platforms.  
 - Core pain: official info is too high-level to predict assignment cadence, exam weightings, and group work intensity, creating a gap between plans and reality. Interviews repeatedly mentioned “check official first, then ask peers,” confirming the need for aggregation plus trustworthy peer insight.  
 - `(update v1)`*Need*: Avoid pitfalls when choosing courses, want to know the real workload in advance (study hours, assignment intensity).
-- `(update v2)` New insight from HYP-7, HYP-10, HYP-11: Students specifically reject vague labels like "Medium workload" (considered "basically useless") and strongly prefer quantitative information (e.g., "8-10 hrs/week, 3 assignments, 1 final exam"). Senior Student Insights emerged as the most trusted information source, repeatedly described as "the most helpful part" and "the only truly useful part" across all interviews.
+- `(update v2)`*New insight*: Students specifically reject vague labels like "Medium workload" (considered "basically useless") and strongly prefer quantitative information (e.g., "8-10 hrs/week, 3 assignments, 1 final exam"). Senior Student Insights emerged as the most trusted information source, repeatedly described as "the most helpful part" and "the only truly useful part" across all interviews.
 
 **CS-2 Students Changing Discipline / Cross-track / Non-standard Progression**  
 - Need stronger personalization: some aim to accelerate, others slow down due to internships or part-time work, some explore cross-disciplinary interests or pivots.  
 - Pains: rigid [recommended study plans](https://my.uq.edu.au/programs-courses/) (faculty sequences), insufficient flexibility, frequent pre-req and timetable conflicts. Small mistakes can delay graduation and add cost.  
 - Interviews consistently voiced a desire to “reorder around internship or interests,” showing that personalized path-planning respecting individual constraints can improve experience and decision efficiency.  
 - `(update v1)` *Need*: Worried about graduation delays, want a personalized study path (e.g., adjust course order, finish faster, or complete flexibly).
-- `(update v2)`New insight from HYP-9: Timetable conflict detection is the #1 feature that determines whether students will actually use the planning tool instead of spreadsheets. All 8 interviewees (100%) emphasized this as a "must-have feature," stating it is "the key feature that justifies using this over a simple spreadsheet" and "the number one reason people don't trust planning tools" when absent.
+- `(update v2)`*New insight*: Timetable conflict detection is the #1 feature that determines whether students will actually use the planning tool instead of spreadsheets. All 8 interviewees (100%) emphasized this as a "must-have feature," stating it is "the key feature that justifies using this over a simple spreadsheet" and "the number one reason people don't trust planning tools" when absent.
 
 **CS-3 Career-oriented Students (incl. taught Master’s)**  
 - Treat courses as bridges to skills and roles, want clear mapping from learning to jobs.  
@@ -22,7 +22,7 @@
 - Without explanation, trust is low. Interviews showed adoption only if the tool clearly articulates “course → skills → roles.”  
 - Related resources: [UQ Career Services](https://careerhub.uq.edu.au/).
 - `(update v1)`*Need*: Want courses to directly connect to career skills, understand the “Course → Skills → Jobs” relationship.
-- `(update v2)`New insight from HYP-8, HYP-12: Students reject generic career suggestions (e.g., "suitable for Data Analyst") without explanation, calling them "too generic" or "filler content." They need specific skill chains with data support (e.g., "COMP3702 → Python ML → Data Scientist's 'model training' responsibility → 72% of students entered this field"). Explainability is the key to trust – without it, recommendations are perceived as "random" or "unreliable."
+- `(update v2)`*New insight*: Students reject generic career suggestions (e.g., "suitable for Data Analyst") without explanation, calling them "too generic" or "filler content." They need specific skill chains with data support (e.g., "COMP3702 → Python ML → Data Scientist's 'model training' responsibility → 72% of students entered this field"). Explainability is the key to trust – without it, recommendations are perceived as "random" or "unreliable."
 ---
 
 ## 2. Value Propositions (VP)
