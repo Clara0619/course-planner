@@ -1,7 +1,7 @@
 # MVP Function 
 # Login & Onboarding Survey
 
-![Login Page](image\login.png)
+![Login Page](image/login.png)
 
 **Secure Authentication**
 - UQ SSO Login for official access
@@ -13,7 +13,7 @@
 -  Automatically sync course records, no manual input required
 -  Join 2000+ UQ students' course selection community
 
-![Survey](image\loginsurvey1.png)
+![Survey](image/loginsurvey1.png)
 
 **Personalized Onboarding (5-Step Survey)**
 
@@ -27,7 +27,7 @@ Quick 2-minute setup to generate personalized recommendations based on your prof
 ---
 ## Recommendations - Personalized Course Suggestions
 
-![Recommendation Page](image\recommendationpage.png)
+![Recommendation Page](image/recommendationpage.png)
 
 **Your Learning Profile**
 Real-time personalized dashboard showing:
@@ -43,7 +43,7 @@ Real-time personalized dashboard showing:
 
 **Real-time Update**: Modify preferences in Settings page, recommendations recalculate instantly.
 
-![Smart Recommend](image\smartrecommend.png)
+![Smart Recommend](image/smartrecommend.png)
 
 **Highly Recommended - TOP 3**
 
@@ -56,7 +56,7 @@ Smart ranking cards displaying:
 - **Credits**: Course credit value
 - **Expandable Details**: View full course description and peer feedback
 
-![Worth Considering](image\worthconsider.png)
+![Worth Considering](image/worthconsider.png)
 
 **Worth Considering Section**
 
@@ -82,7 +82,7 @@ Prerequisites Filter
 Displays both official data and peer feedback to help students gain comprehensive 
 
 # Explore - Course Discovery
-![Course Explorer](image\explore.png)
+![Course Explorer](image/explore.png)
 Intelligent course search system with multi-dimensional filtering:
 - **Filter by Semester**: S1, S2, Summer
 - **Weekly Hours**: Adjustable range from 0-40 hours
@@ -92,7 +92,7 @@ Intelligent course search system with multi-dimensional filtering:
 Displays both official data and peer feedback to help students gain comprehensive course insights.
 ---
 ## View Details - Detailed Course Information
-![Detail View](image\detailview.png)
+![Detail View](image/detailview.png)
 **Official Data**
 - Course code, credits, offering semesters
 - Course description and skills covered (e.g., Calculus, Linear Algebra)
@@ -108,7 +108,7 @@ Displays both official data and peer feedback to help students gain comprehensiv
 **Peer Reviews**: Real learning experiences and advice from previous students, with semester tags and like counts.
 ---
 ## Add to Plan - Course Planning & Conflict Detection
-![Course Conflicts](image\courseconflicts.png)
+![Course Conflicts](image/courseconflicts.png)
 Smart course addition to study plan:
 - Select target semester
 - **Automatic Conflict Detection**:
@@ -118,7 +118,7 @@ Smart course addition to study plan:
 Prevents enrollment mistakes and ensures smooth study plan execution.
 ---
 ## Submit Tags - Peer Feedback Submission
-![Submit Comments](image\submitcomments.png)
+![Submit Comments](image/ubmitcomments.png)
 Anonymous course experience tag submission:
 - **Weekly Hours**: Slider input (5h-40h)
 - **Assignment Density**: 5-star rating
