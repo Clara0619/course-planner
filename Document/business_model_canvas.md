@@ -144,7 +144,7 @@ Most consistent positive feedback across all interviews (8/8 mentioned it as "mo
 Recommendation reason (e.g., "matches your UI/UX interest")
 Data source (e.g., "based on 78 peers, 2024-S1")
 Trigger logic (e.g., "because you selected 55h/week study intensity")
-- **(v2 add)**All workload data must show:
+- **(v2 add)** All workload data must show:
 Quantitative information (e.g., "8-10 hrs/week, 3 assignments")
 Data source and timestamp (e.g., "based on 67 students, 2024-S1")
 Quality control for Senior Insights (HYP-11 validation):
@@ -198,8 +198,7 @@ Detailed career mapping with skill gap analysis
 - Label governance and moderation mechanism (ensuring data quality and credibility);
 - Infrastructure: cloud storage, logging/monitoring, access control, ensuring compliance and stability during peak enrolment periods and community input.
 ***(notes)Reason: Focus on data quality and authenticity***
-### (v2)
-**(v2) Based on iteration 3 validation results, add key resources:**
+### (v2) Based on iteration 3 validation results, add key resources:**
 - Quantitative workload database: Student-reported hour ranges, assignment counts, exam details with timestamps and sample sizes (e.g., "based on 67 students, 2024-S1");
 - High-quality Senior Insights corpus:Verified review system (only enrolled/completed students can contribute);
 Timestamped reviews with helpfulness rankings;Content moderation to filter low-quality or outdated insights
