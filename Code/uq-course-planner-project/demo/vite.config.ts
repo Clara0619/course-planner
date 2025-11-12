@@ -4,6 +4,8 @@ import path from "path";
 
 export default defineConfig({
     plugins: [react()],
+    // 使用相对路径，便于 GitHub Pages 或任意子路径静态托管
+    base: './',
     resolve: {
         extensions: [".js", ".jsx", ".ts", ".tsx", ".json"],
         alias: {
