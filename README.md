@@ -23,19 +23,16 @@
 -   **[Learning Cards](Document/Iteration_3/Learning_card.md)**
 -   **[Test Cards](Document/Iteration_3/Test_card.md)**
 
----
 
 ## Competitor Analyses
 
 -   **[Competitor Analyses Overview](Competitor_Analyses/competitor_analyses.md)**
 
----
 
 ## Code
 
 -   **[Code Overview](Code/README.md)**
 
----
 
 ## Prototype
 
@@ -60,7 +57,6 @@
 -   **[Interest & Background Survey – Step 4](Prototype/images/interest_survey5.png)**
 </details>
 
----
 
 ## MVP
 
@@ -92,7 +88,6 @@
 -   **[Worth considering list](MVP/image/worthconsider.png)**
 </details>
 
----
 
 ## Interview
 
@@ -108,7 +103,6 @@
 
 -   **[Iteration-3 Interview Overview](Interview/Iteration_3/inerview_iteration3.md)**
 
----
 
 ## Team
 
@@ -120,10 +114,7 @@
 | Pengxiao Yang | 49254213   | s4925421  | pengxiao.yang@student.uq.edu.au |
 | Jiajin Yi     | s4945048   | Lily-yi77 | jiajin.yi@student.uq.edu.au     |
 
----
 
 ## Team Meeting
 
 -   **[Team Meeting Overview](meeting/meeting%20_index.md)**
-
----
