@@ -64,7 +64,7 @@
             "build": "vite build",
             "preview": "vite preview",
             "lint": "tsc --noEmit",
-            "clean": "rm -rf build node_modules/.vite",
+            "clean": "node -e \"try{require('fs').rmSync('build',{recursive:true,force:true})}catch(e){};try{require('fs').rmSync('node_modules/.vite',{recursive:true,force:true})}catch(e){}\"",
             "build:analyze": "vite build --mode analyze"
       }
 }

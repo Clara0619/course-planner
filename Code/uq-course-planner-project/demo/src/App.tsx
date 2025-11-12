@@ -8,13 +8,21 @@ import { Toaster } from './components/ui/sonner';
 import { toast } from 'sonner';
 import { safeGetItem, safeSetItem, safeRemoveItem } from './lib/storage';
 import { validateUserProfile } from './lib/validation';
+import { usePrefetchOnHover } from './hooks/usePrefetchOnHover';
+import { NetworkStatusBanner } from './components/NetworkStatusBanner';
 
 // Lazy load large components to improve initial loading performance
-const CourseExplorer = lazy(() => import('./components/CourseExplorer').then(m => ({ default: m.CourseExplorer })));
-const PathPlanner = lazy(() => import('./components/PathPlanner').then(m => ({ default: m.PathPlanner })));
-const CareerMapper = lazy(() => import('./components/CareerMapper').then(m => ({ default: m.CareerMapper })));
-const UserProfile = lazy(() => import('./components/UserProfile').then(m => ({ default: m.UserProfile })));
-const SmartRecommendations = lazy(() => import('./components/SmartRecommendations').then(m => ({ default: m.SmartRecommendations })));
+const importCourseExplorer = () => import('./components/CourseExplorer').then(m => ({ default: m.CourseExplorer }));
+const importPathPlanner = () => import('./components/PathPlanner').then(m => ({ default: m.PathPlanner }));
+const importCareerMapper = () => import('./components/CareerMapper').then(m => ({ default: m.CareerMapper }));
+const importUserProfile = () => import('./components/UserProfile').then(m => ({ default: m.UserProfile }));
+const importSmartRecommendations = () => import('./components/SmartRecommendations').then(m => ({ default: m.SmartRecommendations }));
+
+const CourseExplorer = lazy(importCourseExplorer);
+const PathPlanner = lazy(importPathPlanner);
+const CareerMapper = lazy(importCareerMapper);
+const UserProfile = lazy(importUserProfile);
+const SmartRecommendations = lazy(importSmartRecommendations);
 
 // Loading indicator component
 const LoadingFallback = () => (
@@ -228,29 +236,50 @@ export default function App() {
             </div>
           </div>
         </div>
+        <NetworkStatusBanner />
       </header>
 
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
           <TabsList className="grid w-full max-w-3xl mx-auto grid-cols-5">
-            <TabsTrigger value="recommendations" className="flex items-center gap-2">
+            <TabsTrigger
+              value="recommendations"
+              className="flex items-center gap-2"
+              {...usePrefetchOnHover(importSmartRecommendations)}
+            >
               <Sparkles className="w-4 h-4" />
               <span className="hidden sm:inline">Recommendations</span>
             </TabsTrigger>
-            <TabsTrigger value="explore" className="flex items-center gap-2">
+            <TabsTrigger
+              value="explore"
+              className="flex items-center gap-2"
+              {...usePrefetchOnHover(importCourseExplorer)}
+            >
               <GraduationCap className="w-4 h-4" />
               <span className="hidden sm:inline">Explore</span>
             </TabsTrigger>
-            <TabsTrigger value="planner" className="flex items-center gap-2">
+            <TabsTrigger
+              value="planner"
+              className="flex items-center gap-2"
+              {...usePrefetchOnHover(importPathPlanner)}
+            >
               <Map className="w-4 h-4" />
               <span className="hidden sm:inline">Planner</span>
             </TabsTrigger>
-            <TabsTrigger value="career" className="flex items-center gap-2">
+            <TabsTrigger
+              value="career"
+              className="flex items-center gap-2"
+              {...usePrefetchOnHover(importCareerMapper)}
+            >
               <Target className="w-4 h-4" />
               <span className="hidden sm:inline">Career</span>
             </TabsTrigger>
-            <TabsTrigger value="profile" className="flex items-center gap-2">
+            <TabsTrigger
+              value="profile"
+              className="flex items-center gap-2"
+              {...usePrefetchOnHover(importUserProfile)}
+            >
               <User className="w-4 h-4" />
               <span className="hidden sm:inline">Settings</span>
             </TabsTrigger>
