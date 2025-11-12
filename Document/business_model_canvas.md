@@ -70,7 +70,7 @@ Required approach: "8-10 hrs/week (based on 67 students, 2024-S1), 3 assignments
 [HYP-4](./test_card.md#hypothesis-4-electives-can-shape-students-careers))** 
 
 **(v1 update)VP-4 Course → Skills → Career Mapping [HYP5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Hypotheses.md#hyp-5)---`Accepted`(Problem Validated)[LC5](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_2/Learning_Card.md#learning-card-5-the-skill-gap-between-core-curriculum-and-career-readiness)**  
-**(v2 update)VP-4 Course → Skills → Career Mapping (Specificity-driven)[HYP8](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-8-explainability-of-recommendations-is-a-key-mechanism-for-building-trust)[HYP12](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-12-career-mapping-requires-specificity-rather-than-generality-to-drive-action)----`Accepted`[LC-8](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Learning_Card.md#learning-card-8-explainable-recommendations-build-trust)[LC-12](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Learning_Card.md#learning-card-12-specific-career-mapping-drives-action)
+**(v2 update)VP-4 Course → Skills → Career Mapping (Specificity-driven)[HYP8](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-8-explainability-of-recommendations-is-a-key-mechanism-for-building-trust)[HYP12](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Hypotheses.md#hyp-12-career-mapping-requires-specificity-rather-than-generality-to-drive-action)----`Accepted`[LC-8](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Learning_Card.md#learning-card-8-explainable-recommendations-build-trust)[LC-12](https://github.com/COMP1100-7110-2025-s2/Wed_08am_Team_12/blob/main/Document/Iteration_3/Learning_Card.md#learning-card-12-specific-career-mapping-drives-action)**
 
 - Build a course → skill → role map around target positions.  
 - Every recommendation includes reasons: pre-req chains, skill gaps, role responsibility match, and capability bundles. (*update* Recommendation explainability is the key mechanism for trust:
@@ -144,7 +144,7 @@ Most consistent positive feedback across all interviews (8/8 mentioned it as "mo
 Recommendation reason (e.g., "matches your UI/UX interest")
 Data source (e.g., "based on 78 peers, 2024-S1")
 Trigger logic (e.g., "because you selected 55h/week study intensity")
-- **(v2 add)**All workload data must show:
+- **(v2 add)** All workload data must show:
 Quantitative information (e.g., "8-10 hrs/week, 3 assignments")
 Data source and timestamp (e.g., "based on 67 students, 2024-S1")
 Quality control for Senior Insights (HYP-11 validation):
@@ -198,8 +198,7 @@ Detailed career mapping with skill gap analysis
 - Label governance and moderation mechanism (ensuring data quality and credibility);
 - Infrastructure: cloud storage, logging/monitoring, access control, ensuring compliance and stability during peak enrolment periods and community input.
 ***(notes)Reason: Focus on data quality and authenticity***
-### (v2)
-**(v2) Based on iteration 3 validation results, add key resources:**
+### (v2) Based on iteration 3 validation results, add key resources:**
 - Quantitative workload database: Student-reported hour ranges, assignment counts, exam details with timestamps and sample sizes (e.g., "based on 67 students, 2024-S1");
 - High-quality Senior Insights corpus:Verified review system (only enrolled/completed students can contribute);
 Timestamped reviews with helpfulness rankings;Content moderation to filter low-quality or outdated insights
