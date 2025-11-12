@@ -1,100 +1,129 @@
-## File Structure Overview
+# File Structure Overview
 
-###
-# Document
-- **[Business Model Canvas](Document/business_model_canvas.md)**
-- **[Value Proposition Canvas](Document/Value_Proposition_Canvas.md)**
+## Documents
 
-## Iteration 1
-- **[Interview Analysis](Document/Iteration_1/interview_analysis.md)**
-- **[Learning Cards](Document/Iteration_1/learning_card.md)**
-- **[Test Cards](Document/Iteration_1/test_card.md)**
+-   **[Business Model Canvas](Document/business_model_canvas.md)**
+-   **[Value Proposition Canvas](Document/Value_Proposition_Canvas.md)**
 
-## Iteration 2
-- **[Hypothesess](Document/Iteration_2/Hypotheses.md)**
-- **[Learning Cards](Document/Iteration_2/learning_card.md)**
-- **[Test Cards](Document/Iteration_2/test_card.md)**
+### Iteration 1
 
-###
-# Competitor Analyses
-- **[Competitor Table](Competitor_Analyses/competitor_table.md)**
-- **[Insight Table](Competitor_Analyses/insight_table.md)**
-- **[Links Table](Competitor_Analyses/links_table.md)**
-- **[SWOT Table](Competitor_Analyses/SWOT_table.md)**
+-   **[Interview Analysis](Document/Iteration_1/interview_analysis.md)**
+-   **[Learning Cards](Document/Iteration_1/learning_card.md)**
+-   **[Test Cards](Document/Iteration_1/test_card.md)**
 
-## Analyses Report
-- **[RateMyProfessors Competitor Report](Competitor_Analyses/analyses_report/JiajinYi.md)**
-- **[Coursicle Competitor Report](Competitor_Analyses/analyses_report/JiayiZhang.md)**
-- **[Course Hero Competitor Report](Competitor_Analyses/analyses_report/KeCai.md)**
-- **[Studocu Competitor Report](Competitor_Analyses/analyses_report/LeiGuo.md)**
-- **[StudentVIP Competitor Report](Competitor_Analyses/analyses_report/PengxiaoYang.md)**
+### Iteration 2
 
-###
-# Prototype
-- **[Prototype overview](Prototype/prototype.md)**
+-   **[Hypotheses](Document/Iteration_2/Hypotheses.md)**
+-   **[Learning Cards](Document/Iteration_2/learning_card.md)**
+-   **[Test Cards](Document/Iteration_2/test_card.md)**
 
-## Images
-- **[Login Page](Prototype/images/login.png)**
-- **[Home Dashboard – Course Selection Assistant Overview](Prototype/images/search.png)**
-- **[Search Courses – Browse & Add to Planner](Prototype/images/search_courses1.png)**
-- **[My Semester Planner – Drag & Drop Courses](Prototype/images/my_planner.png)**
-- **[Career Mapping Dashboard](Prototype/images/career.png)**
-- **[Career Path Explorer – Technology](Prototype/images/career_1.png)**
-- **[Course Review Form](Prototype/images/add_comment.png)**
-- **[Course Details](Prototype/images/course_details.png)**
-- **[Course Reviews (From Students)](Prototype/images/students_reviews.png)**
-- **[Interest & Background Survey - Step 1: Select Interests (1)](Prototype/images/interest_survey1.png)**
-- **[Interest & Background Survey - Step 1: Select Interests (2)](Prototype/images/interest_survey2.png)**
-- **[Interest & Background Survey - Step 2: Set Career Goals](Prototype/images/interest_survey3.png)**
-- **[Interest & Background Survey - Step 3: Academic Background](Prototype/images/interest_survey4.png)**
-- **[Interest & Background Survey - Step 4: Learning Preferences](Prototype/images/interest_survey5.png)**
+### Iteration 3
 
-###
-# Interview
-# Interview – Iteration 1
-  - **[Iteration-1 Interview Overview](./Interview/Iteration_1/inerview_iteration1.md)**
+-   **[Hypotheses](Document/Iteration_3/Hypotheses.md)**
+-   **[Learning Cards](Document/Iteration_3/Learning_card.md)**
+-   **[Test Cards](Document/Iteration_3/Test_card.md)**
 
-# Interview – Iteration 2
-## Jiajin Yi
-  - **[Jiajin Yi 2025-09-22 20:00](./Interview/Iteration_2/Jiajin%20Yi/[Jiajin%20Yi_2025_09_22_2000]_[1].md)**
-  - **[Jiajin Yi 2025-09-23 13:00](./Interview/Iteration_2/Jiajin%20Yi/[Jiajin%20Yi_2025_09_23_1300]_[2].md)**
-  - **[Jiajin Yi 2025-09-23 16:00](./Interview/Iteration_2/Jiajin%20Yi/[Jiajin%20Yi_2025_09_23_1600]_[3].md)**
-  - **[Jiajin Yi 2025-09-23 20:00](./Interview/Iteration_2/Jiajin%20Yi/[Jiajin%20Yi_2025_09_23_2000]_[4].md)**
-  - **[Jiajin Yi 2025-09-23 23:00](./Interview/Iteration_2/Jiajin%20Yi/[Jiajin%20Yi_2025_09_23_2300]_[5].md)**
+---
 
-## Jiayi Zhang
-  - **[Zhangjia Yi 2025-09-19 12:00](./Interview/Iteration_2/JiayiZhang/Zhangjiayi_2025_09_19_1200_1.md)**
-  - **[Zhangjia Yi 2025-09-19 12:50](./Interview/Iteration_2/JiayiZhang/Zhangjiayi_2025_09_19_1250_2.md)**
-  - **[Zhangjia Yi 2025-09-19 13:30](./Interview/Iteration_2/JiayiZhang/Zhangjiayi_2025_09_19_1330_3.md)**
-  - **[Zhangjia Yi 2025-09-19 15:00](./Interview/Iteration_2/JiayiZhang/Zhangjiayi_2025_09_19_1500_4.md)**
-  - **[Zhangjia Yi 2025-09-19 17:00](./Interview/Iteration_2/JiayiZhang/Zhangjiayi_2025_09_19_1700_5.md)**
+## Competitor Analyses
 
-## KeCai
-  - **[Ke Cai 2025-09-20 16:00](./Interview/Iteration_2/KeCai/KeCai_2025_09_20_1600_1.md)**
-  - **[Ke Cai 2025-09-21 11:00](./Interview/Iteration_2/KeCai/KeCai_2025_09_21_1100_2.md)**
-  - **[Ke Cai 2025-09-21 13:30](./Interview/Iteration_2/KeCai/KeCai_2025_09_21_1330_3.md)**
-  - **[Ke Cai 2025-09-22 14:50](./Interview/Iteration_2/KeCai/KeCai_2025_09_22_1450_4.md)**
-  - **[Ke Cai 2025-09-23 18:10](./Interview/Iteration_2/KeCai/KeCai_2025_09_23_1810_5.md)**
+-   **[Competitor Analyses Overview](Competitor_Analyses/competitor_analyses.md)**
 
-## Lei Guo
-- **[Lei Guo 2025-09-18 18:25](Interview/Iteration_2/LeiGuo/LeiGuo_2025_09_18_1825_1.md)**
-- **[Lei Guo 2025-09-19 13:45](Interview/Iteration_2/LeiGuo/LeiGuo_2025_09_19_1345_2.md)**
-- **[Lei Guo 2025-09-20 19:30](Interview/Iteration_2/LeiGuo/LeiGuo_2025_09_20_1930_3.md)**
-- **[Lei Guo 2025-09-20 20:10](Interview/Iteration_2/LeiGuo/LeiGuo_2025_09_20_2010_4.md)**
-- **[Lei Guo 2025-09-21 21:45](Interview/Iteration_2/LeiGuo/LeiGuo_2025_09_21_2145_5.md)**
+---
 
-## Pengxiao Yang
-- **[Pengxiao Yang 2025-9-17 13:20](Interview/Iteration_2/PengxiaoYang/PengxiaoYang_2025_9_17_1320_1.md)**  
-- **[pengxiao yang 2025-9-18 18:40](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_18_1840_2.md)**
-- **[pengxiao yang 2025-9-20 11:20](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_20_1120_3.md)**
-- **[pengxiao yang 2025-9-20 20:30](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_20_2030_4.md)** 
-- **[pengxiao yang 2025-9-21 10:20](Interview/Iteration_2/PengxiaoYang/pengxiaoyang_2025_9_21_1020_5.md)** 
+## Code
 
+-   **[Code Overview](Code/README.md)**
 
+---
 
-### Team Member Information
-**KeCai s47990058 Kkriver k.cai1@student.uq.edu.au**
-**Jiayi Zhang s4933935 Clara0619 s4933935@student.uq.edu.au**
-**Lei Guo s4919513 Guolei-ia l.guo3@student.uq.edu.au**
-**Pengxiao Yang 49254213 s4925421  pengxiao.yang@student.uq.edu.au**
-**Jiajin Yi s4945048 Lily-yi77 jiajin.yi@student.uq.edu.au**
+## Prototype
+
+-   **[Prototype Overview](Prototype/prototype.md)**
+
+<details>
+<summary><b>Prototype Images</b></summary>
+
+-   **[Login Page](Prototype/images/login.png)**
+-   **[Home Dashboard – Course Selection Assistant Overview](Prototype/images/search.png)**
+-   **[Search Courses – Browse & Add to Planner](Prototype/images/search_courses1.png)**
+-   **[My Semester Planner – Drag & Drop Courses](Prototype/images/my_planner.png)**
+-   **[Career Mapping Dashboard](Prototype/images/career.png)**
+-   **[Career Path Explorer – Technology](Prototype/images/career_1.png)**
+-   **[Course Review Form](Prototype/images/add_comment.png)**
+-   **[Course Details](Prototype/images/course_details.png)**
+-   **[Course Reviews (From Students)](Prototype/images/students_reviews.png)**
+-   **[Interest & Background Survey – Step 1 (1)](Prototype/images/interest_survey1.png)**
+-   **[Interest & Background Survey – Step 1 (2)](Prototype/images/interest_survey2.png)**
+-   **[Interest & Background Survey – Step 2](Prototype/images/interest_survey3.png)**
+-   **[Interest & Background Survey – Step 3](Prototype/images/interest_survey4.png)**
+-   **[Interest & Background Survey – Step 4](Prototype/images/interest_survey5.png)**
+</details>
+
+---
+
+## MVP
+
+-   **[MVP Overview](MVP/MVP.md)**
+
+<details>
+<summary><b>MVP Images</b></summary>
+
+-   **[Confirm add (conflicts)](MVP/image/addtoplan.png)**
+-   **[Achievements & levels](MVP/image/badge.png)**
+-   **[Career skill mapping](MVP/image/careermapping.png)**
+-   **[Add course – conflict alert](MVP/image/courseaddconflicts.png)**
+-   **[Planner – conflict flagged](MVP/image/courseconflicts.png)**
+-   **[Course details & insights](MVP/image/detailview.png)**
+-   **[Drag-and-drop planner](MVP/image/draganddrop.png)**
+-   **[Explore catalog & filters](MVP/image/explore.png)**
+-   **[Set study goals](MVP/image/goalssetup1.png)**
+-   **[Recommendations & skill gaps](MVP/image/goalssetup2.png)**
+-   **[Login screen](MVP/image/login.png)**
+-   **[Onboarding survey](MVP/image/loginsurvey1.png)**
+-   **[Semester plan overview](MVP/image/planner.png)**
+-   **[Points / levels / privileges](MVP/image/pointslevelandpivileges.png)**
+-   **[Recommended courses list](MVP/image/recommendationpage.png)**
+-   **[Select course to add](MVP/image/selectandadd.png)**
+-   **[Choose target career](MVP/image/selecttarget.png)**
+-   **[Account & settings](MVP/image/setting.png)**
+-   **[Smart recommend action](MVP/image/smartrecommend.png)**
+-   **[Submit course tags](MVP/image/submitcomments.png)**
+-   **[Worth considering list](MVP/image/worthconsider.png)**
+</details>
+
+---
+
+## Interview
+
+### Iteration 1
+
+-   **[Iteration-1 Interview Overview](Interview/Iteration_1/inerview_iteration1.md)**
+
+### Iteration 2
+
+-   **[Iteration-2 Interview Overview](Interview/Iteration_2/inerview_iteration2.md)**
+
+### Iteration 3
+
+-   **[Iteration-3 Interview Overview](Interview/Iteration_3/inerview_iteration3.md)**
+
+---
+
+## Team
+
+| Name          | Student ID | GitHub    | Email                           |
+| ------------- | ---------- | --------- | ------------------------------- |
+| KeCai         | s47990058  | Kkriver   | k.cai1@student.uq.edu.au        |
+| Jiayi Zhang   | s4933935   | Clara0619 | s4933935@student.uq.edu.au      |
+| Lei Guo       | s4919513   | Guolei-ia | l.guo3@student.uq.edu.au        |
+| Pengxiao Yang | 49254213   | s4925421  | pengxiao.yang@student.uq.edu.au |
+| Jiajin Yi     | s4945048   | Lily-yi77 | jiajin.yi@student.uq.edu.au     |
+
+---
+
+## Team Meeting
+
+-   **[Team Meeting Overview](meeting/meeting%20_index.md)**
+
+---
