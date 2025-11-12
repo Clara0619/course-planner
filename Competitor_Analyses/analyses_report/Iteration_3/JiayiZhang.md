@@ -1,4 +1,3 @@
-```markdown
 # Coursicle vs. Our MVP - Strategic Differentiation
 
 ## Coursicle's Core Strengths
