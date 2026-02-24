@@ -165,6 +165,13 @@ export default function App() {
     }
   }, []);
 
+  // Call all hooks unconditionally (before any early return) to avoid React #310
+  const prefetchRec = usePrefetchOnHover(importSmartRecommendations);
+  const prefetchExplore = usePrefetchOnHover(importCourseExplorer);
+  const prefetchPlanner = usePrefetchOnHover(importPathPlanner);
+  const prefetchCareer = usePrefetchOnHover(importCareerMapper);
+  const prefetchProfile = usePrefetchOnHover(importUserProfile);
+
   // Show loading state
   if (isLoading) {
     return (
@@ -246,7 +253,7 @@ export default function App() {
             <TabsTrigger
               value="recommendations"
               className="flex items-center gap-2"
-              {...usePrefetchOnHover(importSmartRecommendations)}
+              {...prefetchRec}
             >
               <Sparkles className="w-4 h-4" />
               <span className="hidden sm:inline">Recommendations</span>
@@ -254,7 +261,7 @@ export default function App() {
             <TabsTrigger
               value="explore"
               className="flex items-center gap-2"
-              {...usePrefetchOnHover(importCourseExplorer)}
+              {...prefetchExplore}
             >
               <GraduationCap className="w-4 h-4" />
               <span className="hidden sm:inline">Explore</span>
@@ -262,7 +269,7 @@ export default function App() {
             <TabsTrigger
               value="planner"
               className="flex items-center gap-2"
-              {...usePrefetchOnHover(importPathPlanner)}
+              {...prefetchPlanner}
             >
               <Map className="w-4 h-4" />
               <span className="hidden sm:inline">Planner</span>
@@ -270,7 +277,7 @@ export default function App() {
             <TabsTrigger
               value="career"
               className="flex items-center gap-2"
-              {...usePrefetchOnHover(importCareerMapper)}
+              {...prefetchCareer}
             >
               <Target className="w-4 h-4" />
               <span className="hidden sm:inline">Career</span>
@@ -278,7 +285,7 @@ export default function App() {
             <TabsTrigger
               value="profile"
               className="flex items-center gap-2"
-              {...usePrefetchOnHover(importUserProfile)}
+              {...prefetchProfile}
             >
               <User className="w-4 h-4" />
               <span className="hidden sm:inline">Settings</span>
