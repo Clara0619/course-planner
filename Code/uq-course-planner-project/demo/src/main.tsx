@@ -13,6 +13,6 @@ createRoot(document.getElementById("root")!).render(
   </StrictMode>
 );
 
-// Register a tiny service worker in production to improve stability offline.
-registerSimpleSW('/sw.js');
+// Register a tiny service worker in production (use base path for GitHub Pages).
+registerSimpleSW(import.meta.env.BASE_URL + 'sw.js');
   

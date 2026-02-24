@@ -48,9 +48,9 @@ export class ErrorBoundary extends Component<Props, State> {
               <p className="text-gray-600 mb-6">
                 The application encountered an unexpected error. Please refresh the page and try again.
               </p>
-              {process.env.NODE_ENV === 'development' && this.state.error && (
+              {this.state.error && (
                 <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-lg text-left">
-                  <p className="text-sm text-red-800 font-mono">
+                  <p className="text-sm text-red-800 font-mono break-all">
                     {this.state.error.message}
                   </p>
                 </div>
@@ -65,7 +65,7 @@ export class ErrorBoundary extends Component<Props, State> {
                   Retry
                 </Button>
                 <Button
-                  onClick={() => window.location.href = '/'}
+                  onClick={() => { window.location.href = import.meta.env.BASE_URL || '/'; }}
                   className="gap-2"
                 >
                   Back to Home
